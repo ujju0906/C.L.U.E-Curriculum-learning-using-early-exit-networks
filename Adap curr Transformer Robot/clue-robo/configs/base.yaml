@@ -1,0 +1,50 @@
+# Base config. Grids (main_grid.yaml, gate0.yaml, ...) override fields; every run gets a fully merged config.json.
+task: can                      # lift | can | square
+dataset_type: mh
+hdf5_name: low_dim_v15.hdf5    # robomimic v0.5 / robosuite v1.5.1 datasets (HF robomimic/robomimic_datasets)
+data_root: data
+cache_root: cache
+obs_keys: [robot0_eef_pos, robot0_eef_quat, robot0_gripper_qpos, object]
+T_obs: 2
+H: 8
+n_act: 4
+max_demos: null                # smoke tests only
+
+model: {d: 256, n_blocks: 4, heads: 8, mlp_ratio: 4, dropout: 0.1}
+
+train:
+  batch_size: 256
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  warmup_steps: 1000
+  grad_clip: null
+  amp: bf16                    # cuda only
+  # budget in robomimic epochs (1 epoch = 100 steps x batch 100 = 10k samples), identical samples for every arm
+  robomimic_epochs: {lift: 2000, can: 2000, square: 3000}
+  robomimic_samples_per_epoch: 10000
+  budget_scale: 1.0            # smoke tests / quick probes
+  val_every_epochs: 10
+  ckpt_every_epochs: 10
+
+depth:
+  tau_train: 0.1               # calibrated in Gate 0 on the shuffled arm, then frozen
+  refresh_every: 50            # epochs (ours: 1 epoch = N_train draws); ignored if refresh_every_frac is set
+  refresh_every_frac: null     # e.g. 0.025 = the spec's "every 50 of 2000 epochs", as a fraction of the run
+
+sampler:
+  kind: shuffled               # shuffled | uniform_wr | fixed_e2h | adaptive
+  floor: 0.5
+  warmup_frac: 0.1
+  eps: 1.0e-3
+
+e2h: {ref_frac: 0.25, lambda0: 0.25, grow_frac: 0.5}
+
+eval:
+  horizon: {lift: 500, can: 500, square: 500}   # robomimic DATASET_REGISTRY horizons for MH (spec said 400 for lift/can)
+  periodic_every_frac: 0.1
+  periodic_rollouts: 50
+  final_rollouts: 200
+  taus: [0, 0.02, 0.05, 0.1, 0.2, 0.4, .inf]
+  n_envs: 8
+  seed_base: 100000
+  record_traces: 5

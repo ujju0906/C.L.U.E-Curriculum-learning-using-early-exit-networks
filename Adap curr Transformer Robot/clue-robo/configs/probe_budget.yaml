@@ -1,0 +1,10 @@
+# Phase-1 tuning probe (shuffled arm only, as the spec allows): does a shorter budget stop the deep exits from
+# overfitting and restore exit 4 > exit 1? Separate results root so it never collides with gate0/main.
+name: probe_budget
+results_root: results/probe_budget
+tasks: [can]
+seeds: [0]
+overrides: {}
+arms:
+  shuffled_b025: {sampler: {kind: shuffled}, train: {budget_scale: 0.25}}
+  shuffled_b010: {sampler: {kind: shuffled}, train: {budget_scale: 0.10}}

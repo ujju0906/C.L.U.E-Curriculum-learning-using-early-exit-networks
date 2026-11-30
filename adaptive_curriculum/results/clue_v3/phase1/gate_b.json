@@ -1,0 +1,34 @@
+{
+ "reference": "e40/shuffled",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "rule": "negligible if mean oracle saving < 5.0% AND mean acc gain < 1.0 pp",
+ "oracle_rel_saving_pct": [
+  40.003863474598525,
+  43.80371565927053,
+  43.55821908679754
+ ],
+ "oracle_rel_saving_pct_mean": 42.45526607355553,
+ "oracle_acc_gain_pp_same_cost": [
+  10.460000000000003,
+  9.18000000000001,
+  9.320000000000006
+ ],
+ "oracle_acc_gain_pp_mean": 9.653333333333341,
+ "agree_oracle_rel_saving_pct": [
+  14.871965168145744,
+  22.11797252674197,
+  21.66688910370236
+ ],
+ "agree_oracle_rel_saving_pct_mean": 19.552275599530024,
+ "target_acc": [
+  0.7074,
+  0.7182,
+  0.7168
+ ],
+ "negligible": false,
+ "decision": "headroom exists: proceed to Phase 2 (upper bound only; not proof a gate can realise it)"
+}

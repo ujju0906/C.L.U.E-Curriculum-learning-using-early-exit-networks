@@ -1,0 +1,11 @@
+configs/generated/vit_resnet_scorer/run_0000.yaml
+configs/generated/vit_resnet_scorer/run_0001.yaml
+configs/generated/vit_resnet_scorer/run_0002.yaml
+configs/generated/vit_resnet_scorer/run_0003.yaml
+configs/generated/vit_resnet_scorer/run_0004.yaml
+configs/generated/vit_resnet_scorer/run_0005.yaml
+configs/generated/vit_resnet_scorer/run_0006.yaml configs/generated/vit_resnet_scorer/run_0007.yaml
+configs/generated/vit_resnet_scorer/run_0008.yaml configs/generated/vit_resnet_scorer/run_0009.yaml
+configs/generated/vit_resnet_scorer/run_0010.yaml configs/generated/vit_resnet_scorer/run_0011.yaml
+configs/generated/vit_resnet_scorer/run_0012.yaml configs/generated/vit_resnet_scorer/run_0013.yaml configs/generated/vit_resnet_scorer/run_0014.yaml configs/generated/vit_resnet_scorer/run_0015.yaml
+configs/generated/vit_resnet_scorer/run_0016.yaml configs/generated/vit_resnet_scorer/run_0017.yaml

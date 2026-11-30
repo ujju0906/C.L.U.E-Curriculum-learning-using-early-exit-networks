@@ -1,0 +1,38 @@
+data:
+  root: data
+  dataset: cifar100
+  val_size: 5000
+  split_seed: 0
+  num_workers: 8
+  eval_batch_size: 500
+train:
+  epochs: 40
+  batch_size: 128
+  lr: 0.1
+  momentum: 0.9
+  nesterov: true
+  weight_decay: 0.0005
+gate:
+  use_feats: false
+  history: false
+  hidden: 64
+  lr: 0.003
+  wd: 0.0001
+loss:
+  alpha: 1.0
+  beta: 1.0
+  lam_max: 1.0
+  schedule: constant
+curriculum:
+  kind: uniform
+  floor: 0.5
+  ramp_end: 0.5
+  lam_ref: 0.3
+target:
+  drop: 0.01
+  acc: 0.7168
+ckpt_every: 5
+name: joint_pilot/A/s2
+arm: A
+seed: 2
+out_dir: results/clue_v3/joint/pilot/A/s2

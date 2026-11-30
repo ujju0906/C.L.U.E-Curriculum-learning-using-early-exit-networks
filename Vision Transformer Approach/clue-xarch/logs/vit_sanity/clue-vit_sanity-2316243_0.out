@@ -1,0 +1,29 @@
+NVIDIA A100-SXM4-80GB, 595.91.07, 81920 MiB
+2.14.1+cu126 NVIDIA A100-SXM4-80GB
+task 0: configs/generated/vit_sanity/run_0000.yaml
+=== vit_small | baseline | b100 | s0 | dev cuda -> /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results/cifar10/vit_small/baseline/b100_s0
+{"arch": "vit_small", "dataset": "cifar10", "arm": "baseline", "budget": 100, "seed": 0, "scorer_arch": "vit_small", "ref_epochs": null, "score_seed": 0, "sigma": 1.0, "data_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data", "results_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results", "cache_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache", "num_workers": 8, "subset_train": null, "subset_test": null, "device": null, "recipe": {"opt": "adamw", "lr": 0.001, "weight_decay": 0.05, "betas": [0.9, 0.999], "sched": "cosine", "warmup_epochs": 5, "batch": 128, "label_smoothing": 0.1, "clip": 1.0, "amp": "bf16", "ref_epochs": null, "lambda0": 0.25, "grow_frac": 0.5}, "save_logits": true, "log_every": 5}
+    [vit_small baseline s0] epoch 1/100 loss 1.729 lr 0.0002005 (16s, last epoch 16.3s)
+    [vit_small baseline s0] epoch 5/100 loss 1.344 lr 0.001 (72s, last epoch 14.3s)
+    [vit_small baseline s0] epoch 10/100 loss 1.272 lr 0.0009932 (143s, last epoch 14.8s)
+    [vit_small baseline s0] epoch 15/100 loss 1.185 lr 0.0009729 (214s, last epoch 15.1s)
+    [vit_small baseline s0] epoch 20/100 loss 1.101 lr 0.0009397 (282s, last epoch 14.6s)
+    [vit_small baseline s0] epoch 25/100 loss 0.892 lr 0.0008946 (353s, last epoch 13.7s)
+    [vit_small baseline s0] epoch 30/100 loss 0.915 lr 0.0008386 (422s, last epoch 13.7s)
+    [vit_small baseline s0] epoch 35/100 loss 0.867 lr 0.0007735 (492s, last epoch 13.4s)
+    [vit_small baseline s0] epoch 40/100 loss 0.861 lr 0.0007008 (562s, last epoch 14.8s)
+    [vit_small baseline s0] epoch 45/100 loss 0.778 lr 0.0006227 (635s, last epoch 14.2s)
+    [vit_small baseline s0] epoch 50/100 loss 0.835 lr 0.0005413 (705s, last epoch 14.7s)
+    [vit_small baseline s0] epoch 55/100 loss 0.733 lr 0.0004587 (775s, last epoch 14.6s)
+    [vit_small baseline s0] epoch 60/100 loss 0.686 lr 0.0003773 (845s, last epoch 14.8s)
+    [vit_small baseline s0] epoch 65/100 loss 0.697 lr 0.0002992 (914s, last epoch 14.7s)
+    [vit_small baseline s0] epoch 70/100 loss 0.668 lr 0.0002265 (985s, last epoch 13.5s)
+    [vit_small baseline s0] epoch 75/100 loss 0.626 lr 0.0001614 (1055s, last epoch 14.0s)
+    [vit_small baseline s0] epoch 80/100 loss 0.604 lr 0.0001054 (1126s, last epoch 13.1s)
+    [vit_small baseline s0] epoch 85/100 loss 0.591 lr 6.026e-05 (1198s, last epoch 15.0s)
+    [vit_small baseline s0] epoch 90/100 loss 0.554 lr 2.709e-05 (1270s, last epoch 15.0s)
+    [vit_small baseline s0] epoch 95/100 loss 0.607 lr 6.819e-06 (1342s, last epoch 14.0s)
+    [vit_small baseline s0] epoch 100/100 loss 0.582 lr 0 (1413s, last epoch 15.1s)
+per-exit acc:  81.96%   83.89%   83.85%   83.94%
+agree_with_final: 0.879  0.972  0.991  1.000
+train time 1413s  mean epoch 14.1s

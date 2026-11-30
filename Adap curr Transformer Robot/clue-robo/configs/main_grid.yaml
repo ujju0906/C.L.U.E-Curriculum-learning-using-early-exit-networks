@@ -1,0 +1,19 @@
+# Phase 3: 5 arms x 3 seeds x 3 tasks = 45 runs. Task-major: indices 0-29 are Can + Square, 30-44 Lift.
+name: main
+results_root: results/main
+tasks: [can, square, lift]
+seeds: [0, 1, 2]
+# PROPOSED frozen recipe (2026-11-29, from shuffled-arm tuning only; NOT yet approved by Ujwal, NOT launched):
+#  - budget_scale 0.10: the only budget where training ends near the exit-4 val-L1 minimum on Can and Square
+#    (chosen on held-out val L1; shuffled rollouts agree: Can 96%, Square 57.5% vs 85.5% / 49.5% at x1.0)
+#  - tau_train 0.05: max-entropy depth histogram on Square b010, Square, Lift; near-max on Can b010 (H 0.84 vs 0.89)
+#  - refresh_every_frac 0.025: the spec's "every 50 of 2000 epochs", kept as a fraction when the budget shrinks
+overrides:
+  train: {budget_scale: 0.10, val_every_epochs: 2, ckpt_every_epochs: 5}
+  depth: {tau_train: 0.05, refresh_every_frac: 0.025}
+arms:
+  shuffled:     {sampler: {kind: shuffled}}
+  uniform_wr:   {sampler: {kind: uniform_wr}}
+  fixed_e2h:    {sampler: {kind: fixed_e2h}}
+  adaptive_f05: {sampler: {kind: adaptive, floor: 0.5}}
+  adaptive_f00: {sampler: {kind: adaptive, floor: 0.0}}

@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "host": "server1",
+  "python": "3.11.0",
+  "torch": "2.1.1",
+  "numpy": "1.26.4",
+  "code_sha1": "618ca0a5012e",
+  "slurm_job_id": null,
+  "gpu": null,
+  "torchvision": "0.16.1"
+ },
+ "precision": "bf16 autocast, channels_last",
+ "runs": [
+  {
+   "run": "results/clue_v3_smoke/lat_run",
+   "target": 0.02,
+   "gate_tau": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "conf_theta": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sim_gate": {
+    "cost": 0.29014379205456725,
+    "acc": 0.024
+   },
+   "sim_conf": {
+    "cost": 0.29014379205456725,
+    "acc": 0.024
+   },
+   "real_gate": {
+    "acc": 0.024,
+    "cost": 0.29014379205456725,
+    "exit_agreement_with_sim": 1.0
+   },
+   "real_conf": {
+    "acc": 0.024,
+    "cost": 0.29014379205456725,
+    "exit_agreement_with_sim": 1.0
+   },
+   "latency_full_depth": {
+    "median_ms": 8.222917036619037,
+    "p95_ms": 9.649804106447846,
+    "n": 60
+   },
+   "latency_gate": {
+    "median_ms": 1.919666479807347,
+    "p95_ms": 2.101630892138928,
+    "n": 60
+   },
+   "latency_conf": {
+    "median_ms": 1.8805205472745001,
+    "p95_ms": 2.291040972340852,
+    "n": 60
+   },
+   "throughput_full_depth_img_per_s": 91.34711903005042,
+   "throughput_gate_img_per_s": 422.1697817110595,
+   "throughput_conf_img_per_s": 408.74196887421965
+  }
+ ]
+}

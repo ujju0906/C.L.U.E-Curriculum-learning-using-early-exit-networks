@@ -1,0 +1,10 @@
+# Unity venv (/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue), built 2026-11-26 with
+#   module load python/3.12.3; pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1
+torchvision==0.29.1
+numpy
+scipy
+pyyaml
+pandas
+matplotlib
+fvcore

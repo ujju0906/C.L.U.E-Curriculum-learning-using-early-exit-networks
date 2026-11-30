@@ -1,0 +1,36 @@
+data:
+  root: data
+  num_workers: 0
+  eval_batch_size: 256
+  train_subset: 1000
+  test_subset: 256
+  dataset: cifar100
+  val_size: 5000
+  split_seed: 0
+model:
+  exit_emb: 128
+train:
+  epochs: 3
+  batch_size: 64
+  lr: 0.1
+  momentum: 0.9
+  nesterov: true
+  weight_decay: 0.0005
+sampler:
+  kind: systematic
+  uniform_frac: 0.0
+  beta: 1.0
+  eps: 0.001
+  ema_alpha: 0.5
+  depth_mode: strict
+  conf_thresh: 0.9
+  depth_source: refresh
+  permute_weights: false
+  frontier: rank
+eval_every: 1
+ckpt_every: 1
+name: adaptive_sys_0.0_s0
+arm: adaptive_sys_0.0
+seed: 0
+sweep: smoke_v3
+out_dir: results/smoke_v3/adaptive_sys_0.0/s0

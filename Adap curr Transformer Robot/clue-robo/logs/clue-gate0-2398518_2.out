@@ -1,0 +1,545 @@
+NVIDIA L40S, 580.178.04, 46068 MiB
+2.14.1+cu126 NVIDIA L40S
+task 2 on ials-gpu035: grid configs/gate0.yaml 
+  2  square  shuffled      s0  
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+{"host": "ials-gpu035", "code_sha1": "0dd8364bcfd2", "python": "3.10.14", "torch": "2.14.1+cu126", "numpy": "2.2.6", "robosuite": "1.5.1", "robomimic": "0.5.0", "mujoco": "3.3.0", "h5py": "3.16.0", "gpu": "NVIDIA L40S", "slurm_job_id": "2398518", "slurm_array_job_id": "2398518", "slurm_array_task_id": "2", "git": null, "N_train": 72707, "N_valid": 8024, "n_demos_train": 270, "obs_dim": 23, "epochs": 413, "steps_per_epoch": 285, "total_steps": 117705, "params": 3442204, "params_blocks": 3159040, "macs_per_exit": [8465920, 16920064, 25374208, 33828352], "fvcore_flops_per_exit": [8450560, 16889344, 25328128, 33766912]}
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+{"epoch": 0, "time_s": 3.7399, "mean_depth": 4.0, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.2217, 0.21, 0.2055, 0.1874]}
+{"epoch": 1, "time_s": 2.2936, "mean_depth": 3.7439, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.1321, 0.1231, 0.1207, 0.1184]}
+{"epoch": 2, "time_s": 3.6463, "mean_depth": 2.3268, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.1163, 0.1111, 0.1097, 0.1085]}
+{"epoch": 3, "time_s": 2.429, "mean_depth": 1.6976, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.1089, 0.104, 0.103, 0.1024]}
+Created environment with name NutAssemblySquare
+Created environment with name NutAssemblySquareCreated environment with name NutAssemblySquareCreated environment with name NutAssemblySquare
+
+
+Created environment with name NutAssemblySquareAction size is 7
+
+Action size is 7
+Action size is 7
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+{"epoch": 4, "time_s": 7.0388, "mean_depth": 1.5001, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.1041, 0.0999, 0.0991, 0.0987]}
+{"epoch": 5, "time_s": 7.6838, "mean_depth": 1.4442, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.1015, 0.0972, 0.0965, 0.0962]}
+{"epoch": 6, "time_s": 7.6797, "mean_depth": 1.4473, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.1, 0.0956, 0.0949, 0.0946]}
+{"epoch": 7, "time_s": 7.6794, "mean_depth": 1.4478, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0986, 0.0943, 0.0936, 0.0934]}
+{"epoch": 8, "time_s": 7.6836, "mean_depth": 1.44, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0977, 0.0933, 0.0926, 0.0923]}
+{"epoch": 9, "time_s": 7.677, "mean_depth": 1.4446, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0964, 0.0921, 0.0914, 0.0912], "val_l1": [0.1002, 0.0976, 0.0966, 0.0966]}
+{"epoch": 10, "time_s": 7.6654, "mean_depth": 1.452, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0958, 0.0914, 0.0906, 0.0905]}
+{"epoch": 11, "time_s": 7.6948, "mean_depth": 1.4432, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0947, 0.0903, 0.0894, 0.0892]}
+{"epoch": 12, "time_s": 7.6901, "mean_depth": 1.4593, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.094, 0.0895, 0.0886, 0.0884]}
+{"epoch": 13, "time_s": 7.685, "mean_depth": 1.4646, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0935, 0.089, 0.0881, 0.0879]}
+{"epoch": 14, "time_s": 7.6818, "mean_depth": 1.4704, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0927, 0.0881, 0.0871, 0.0869]}
+{"epoch": 15, "time_s": 7.6859, "mean_depth": 1.4675, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0922, 0.0876, 0.0865, 0.0864]}
+{"epoch": 16, "time_s": 7.6842, "mean_depth": 1.4767, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0919, 0.0872, 0.0861, 0.086]}
+{"epoch": 17, "time_s": 7.6858, "mean_depth": 1.4829, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0913, 0.0865, 0.0854, 0.0852]}
+{"epoch": 18, "time_s": 7.6829, "mean_depth": 1.4955, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.091, 0.0861, 0.0849, 0.0846]}
+{"epoch": 19, "time_s": 7.684, "mean_depth": 1.4932, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0903, 0.0856, 0.0843, 0.0841], "val_l1": [0.0958, 0.0934, 0.0934, 0.0922]}
+{"epoch": 20, "time_s": 7.677, "mean_depth": 1.5174, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0901, 0.0849, 0.0835, 0.0832]}
+{"epoch": 21, "time_s": 7.6888, "mean_depth": 1.5303, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.09, 0.0847, 0.0833, 0.083]}
+{"epoch": 22, "time_s": 7.6869, "mean_depth": 1.5476, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0892, 0.084, 0.0825, 0.0822]}
+{"epoch": 23, "time_s": 7.6886, "mean_depth": 1.5414, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0893, 0.0839, 0.0824, 0.0821]}
+{"epoch": 24, "time_s": 7.6895, "mean_depth": 1.5674, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0885, 0.0829, 0.0813, 0.081]}
+{"epoch": 25, "time_s": 7.6872, "mean_depth": 1.5625, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.088, 0.0824, 0.0808, 0.0805]}
+{"epoch": 26, "time_s": 7.6852, "mean_depth": 1.5818, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0878, 0.082, 0.0803, 0.0799]}
+{"epoch": 27, "time_s": 7.6814, "mean_depth": 1.5837, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0873, 0.0815, 0.0798, 0.0795]}
+{"epoch": 28, "time_s": 7.6879, "mean_depth": 1.5986, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0872, 0.0812, 0.0793, 0.079]}
+{"epoch": 29, "time_s": 7.6896, "mean_depth": 1.6226, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0883, 0.0823, 0.0804, 0.08], "val_l1": [0.0956, 0.0963, 0.098, 0.0976]}
+{"epoch": 30, "time_s": 7.6832, "mean_depth": 1.6265, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0869, 0.0812, 0.0794, 0.079]}
+{"epoch": 31, "time_s": 7.6504, "mean_depth": 1.6292, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0862, 0.08, 0.078, 0.0775]}
+{"epoch": 32, "time_s": 7.6895, "mean_depth": 1.6356, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0858, 0.0795, 0.0773, 0.0768]}
+{"epoch": 33, "time_s": 7.6914, "mean_depth": 1.6422, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0857, 0.0794, 0.0772, 0.0767]}
+{"epoch": 34, "time_s": 7.6816, "mean_depth": 1.6727, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0853, 0.0787, 0.0763, 0.0758]}
+{"epoch": 35, "time_s": 7.6802, "mean_depth": 1.6664, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0851, 0.0785, 0.0761, 0.0756]}
+{"epoch": 36, "time_s": 7.6633, "mean_depth": 1.6785, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0849, 0.0781, 0.0757, 0.0752]}
+{"epoch": 37, "time_s": 7.6941, "mean_depth": 1.6877, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0846, 0.0777, 0.0752, 0.0747]}
+{"epoch": 38, "time_s": 7.6873, "mean_depth": 1.6989, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0844, 0.0775, 0.075, 0.0744]}
+{"epoch": 39, "time_s": 7.6862, "mean_depth": 1.7125, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0853, 0.0783, 0.0757, 0.0751], "val_l1": [0.0917, 0.0929, 0.0932, 0.0933]}
+{"epoch": 40, "time_s": 7.6877, "mean_depth": 1.7086, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1427, "periodic_success": 0.26, "l1": [0.0844, 0.0774, 0.0749, 0.0743]}
+{"epoch": 41, "time_s": 7.6822, "mean_depth": 1.722, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0837, 0.0765, 0.0737, 0.0731]}
+{"epoch": 42, "time_s": 7.6974, "mean_depth": 1.7288, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0834, 0.076, 0.0732, 0.0726]}
+{"epoch": 43, "time_s": 7.6973, "mean_depth": 1.7412, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0833, 0.0758, 0.0728, 0.0722]}
+{"epoch": 44, "time_s": 7.6899, "mean_depth": 1.7512, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0831, 0.0757, 0.0727, 0.0721]}
+{"epoch": 45, "time_s": 7.6929, "mean_depth": 1.7597, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0827, 0.0752, 0.0721, 0.0715]}
+{"epoch": 46, "time_s": 7.6839, "mean_depth": 1.7704, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0825, 0.0748, 0.0717, 0.071]}
+{"epoch": 47, "time_s": 7.6848, "mean_depth": 1.7669, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.082, 0.0743, 0.0712, 0.0706]}
+{"epoch": 48, "time_s": 7.6775, "mean_depth": 1.777, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0823, 0.0745, 0.0714, 0.0707]}
+{"epoch": 49, "time_s": 7.6467, "mean_depth": 1.7814, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1434, "l1": [0.082, 0.0742, 0.071, 0.0704], "val_l1": [0.0924, 0.0941, 0.0946, 0.0952]}
+{"epoch": 50, "time_s": 7.5825, "mean_depth": 1.786, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0816, 0.0736, 0.0703, 0.0696]}
+{"epoch": 51, "time_s": 7.6429, "mean_depth": 1.7921, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0812, 0.0731, 0.0699, 0.0692]}
+{"epoch": 52, "time_s": 7.6475, "mean_depth": 1.8001, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0816, 0.0736, 0.0703, 0.0695]}
+{"epoch": 53, "time_s": 7.6477, "mean_depth": 1.804, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.081, 0.0729, 0.0696, 0.0688]}
+{"epoch": 54, "time_s": 7.6541, "mean_depth": 1.8091, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.081, 0.0729, 0.0695, 0.0688]}
+{"epoch": 55, "time_s": 7.6508, "mean_depth": 1.8193, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0806, 0.0723, 0.0688, 0.0681]}
+{"epoch": 56, "time_s": 7.6522, "mean_depth": 1.824, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0805, 0.0723, 0.0687, 0.068]}
+{"epoch": 57, "time_s": 7.6627, "mean_depth": 1.8227, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0807, 0.0723, 0.0688, 0.068]}
+{"epoch": 58, "time_s": 7.6568, "mean_depth": 1.8379, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0806, 0.0721, 0.0683, 0.0676]}
+{"epoch": 59, "time_s": 7.6543, "mean_depth": 1.8384, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0798, 0.0713, 0.0676, 0.0668], "val_l1": [0.0917, 0.094, 0.0956, 0.0959]}
+{"epoch": 60, "time_s": 7.6429, "mean_depth": 1.8424, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0799, 0.0712, 0.0676, 0.0668]}
+{"epoch": 61, "time_s": 7.6524, "mean_depth": 1.8541, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0799, 0.0712, 0.0674, 0.0667]}
+{"epoch": 62, "time_s": 7.6634, "mean_depth": 1.8567, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0797, 0.071, 0.0671, 0.0663]}
+{"epoch": 63, "time_s": 7.663, "mean_depth": 1.8643, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0792, 0.0703, 0.0664, 0.0656]}
+{"epoch": 64, "time_s": 7.6475, "mean_depth": 1.8633, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.079, 0.07, 0.0661, 0.0653]}
+{"epoch": 65, "time_s": 7.6229, "mean_depth": 1.8725, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0787, 0.0697, 0.0658, 0.0649]}
+{"epoch": 66, "time_s": 7.6519, "mean_depth": 1.8739, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0785, 0.0695, 0.0656, 0.0647]}
+{"epoch": 67, "time_s": 7.6379, "mean_depth": 1.8744, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0786, 0.0695, 0.0656, 0.0647]}
+{"epoch": 68, "time_s": 7.6371, "mean_depth": 1.8843, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.079, 0.0698, 0.0656, 0.0647]}
+{"epoch": 69, "time_s": 7.6414, "mean_depth": 1.8934, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0784, 0.0692, 0.0651, 0.0642], "val_l1": [0.0932, 0.0978, 0.0997, 0.1003]}
+{"epoch": 70, "time_s": 7.6342, "mean_depth": 1.8894, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0783, 0.069, 0.0649, 0.064]}
+{"epoch": 71, "time_s": 7.6597, "mean_depth": 1.884, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0781, 0.0689, 0.0649, 0.064]}
+{"epoch": 72, "time_s": 7.6475, "mean_depth": 1.8934, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0778, 0.0683, 0.0641, 0.0632]}
+{"epoch": 73, "time_s": 7.6499, "mean_depth": 1.9059, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0776, 0.0681, 0.0639, 0.0629]}
+{"epoch": 74, "time_s": 7.6609, "mean_depth": 1.9011, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0773, 0.0678, 0.0634, 0.0625]}
+{"epoch": 75, "time_s": 7.6771, "mean_depth": 1.9046, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0772, 0.0676, 0.0633, 0.0623]}
+{"epoch": 76, "time_s": 7.682, "mean_depth": 1.9152, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0775, 0.0678, 0.0635, 0.0625]}
+{"epoch": 77, "time_s": 7.6833, "mean_depth": 1.9101, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0768, 0.0672, 0.0629, 0.0619]}
+{"epoch": 78, "time_s": 7.6823, "mean_depth": 1.9193, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0768, 0.0671, 0.0626, 0.0616]}
+{"epoch": 79, "time_s": 7.6502, "mean_depth": 1.9221, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0767, 0.067, 0.0626, 0.0615], "val_l1": [0.0925, 0.0976, 0.0992, 0.099]}
+{"epoch": 80, "time_s": 7.6604, "mean_depth": 1.9224, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0764, 0.0666, 0.0622, 0.0612]}
+{"epoch": 81, "time_s": 7.6653, "mean_depth": 1.9234, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0761, 0.0662, 0.0618, 0.0608]}
+{"epoch": 82, "time_s": 7.6732, "mean_depth": 1.9289, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "periodic_success": 0.24, "l1": [0.0763, 0.0663, 0.0619, 0.0608]}
+{"epoch": 83, "time_s": 7.6665, "mean_depth": 1.937, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0763, 0.0664, 0.0619, 0.0608]}
+{"epoch": 84, "time_s": 7.6893, "mean_depth": 1.9408, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0761, 0.066, 0.0615, 0.0604]}
+{"epoch": 85, "time_s": 7.6593, "mean_depth": 1.9427, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.076, 0.0659, 0.0612, 0.0602]}
+{"epoch": 86, "time_s": 7.6526, "mean_depth": 1.9337, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0757, 0.0656, 0.061, 0.0599]}
+{"epoch": 87, "time_s": 7.6646, "mean_depth": 1.9484, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0757, 0.0655, 0.0607, 0.0596]}
+{"epoch": 88, "time_s": 7.6612, "mean_depth": 1.9527, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0754, 0.0654, 0.0607, 0.0597]}
+{"epoch": 89, "time_s": 7.6686, "mean_depth": 1.9533, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0753, 0.065, 0.0602, 0.0592], "val_l1": [0.094, 0.101, 0.1046, 0.1046]}
+{"epoch": 90, "time_s": 7.6611, "mean_depth": 1.9547, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0751, 0.0647, 0.06, 0.0589]}
+{"epoch": 91, "time_s": 7.6739, "mean_depth": 1.9505, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0749, 0.0645, 0.0598, 0.0586]}
+{"epoch": 92, "time_s": 7.6784, "mean_depth": 1.9611, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0751, 0.0646, 0.0597, 0.0586]}
+{"epoch": 93, "time_s": 7.6741, "mean_depth": 1.9667, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0749, 0.0645, 0.0596, 0.0585]}
+{"epoch": 94, "time_s": 7.6698, "mean_depth": 1.9695, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0746, 0.064, 0.0592, 0.058]}
+{"epoch": 95, "time_s": 7.6638, "mean_depth": 1.9655, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0746, 0.0641, 0.0592, 0.058]}
+{"epoch": 96, "time_s": 7.6563, "mean_depth": 1.9714, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0746, 0.0641, 0.0591, 0.0579]}
+{"epoch": 97, "time_s": 7.644, "mean_depth": 1.9762, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0747, 0.064, 0.0591, 0.058]}
+{"epoch": 98, "time_s": 7.6514, "mean_depth": 1.9791, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.075, 0.0643, 0.0593, 0.0582]}
+{"epoch": 99, "time_s": 7.6534, "mean_depth": 1.9806, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.142, "l1": [0.0742, 0.0634, 0.0583, 0.0571], "val_l1": [0.094, 0.0989, 0.1011, 0.1018]}
+{"epoch": 100, "time_s": 7.5448, "mean_depth": 1.9801, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.074, 0.0631, 0.058, 0.0568]}
+{"epoch": 101, "time_s": 7.6693, "mean_depth": 1.9837, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0738, 0.0631, 0.0581, 0.0569]}
+{"epoch": 102, "time_s": 7.6687, "mean_depth": 1.9885, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0737, 0.0628, 0.0577, 0.0565]}
+{"epoch": 103, "time_s": 7.6687, "mean_depth": 1.9894, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0735, 0.0626, 0.0575, 0.0563]}
+{"epoch": 104, "time_s": 7.6623, "mean_depth": 1.9825, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0737, 0.0627, 0.0575, 0.0563]}
+{"epoch": 105, "time_s": 7.6477, "mean_depth": 1.9866, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0742, 0.0633, 0.0583, 0.0571]}
+{"epoch": 106, "time_s": 7.6508, "mean_depth": 2.0051, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0736, 0.0627, 0.0576, 0.0563]}
+{"epoch": 107, "time_s": 7.6679, "mean_depth": 1.9981, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0734, 0.0623, 0.0572, 0.0559]}
+{"epoch": 108, "time_s": 7.666, "mean_depth": 1.9986, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0732, 0.0622, 0.0571, 0.0559]}
+{"epoch": 109, "time_s": 7.6747, "mean_depth": 2.002, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0732, 0.062, 0.0568, 0.0555], "val_l1": [0.0956, 0.102, 0.1051, 0.1059]}
+{"epoch": 110, "time_s": 7.6772, "mean_depth": 2.0053, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0731, 0.0618, 0.0566, 0.0553]}
+{"epoch": 111, "time_s": 7.6964, "mean_depth": 2.0027, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0726, 0.0615, 0.0562, 0.055]}
+{"epoch": 112, "time_s": 7.6942, "mean_depth": 2.0042, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0726, 0.0613, 0.056, 0.0548]}
+{"epoch": 113, "time_s": 7.6729, "mean_depth": 2.01, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0726, 0.0614, 0.0561, 0.0548]}
+{"epoch": 114, "time_s": 7.6749, "mean_depth": 2.0128, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0725, 0.0611, 0.0558, 0.0544]}
+{"epoch": 115, "time_s": 7.6982, "mean_depth": 2.0146, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0724, 0.0609, 0.0557, 0.0544]}
+{"epoch": 116, "time_s": 7.686, "mean_depth": 2.0163, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0725, 0.0611, 0.0558, 0.0545]}
+{"epoch": 117, "time_s": 7.68, "mean_depth": 2.0233, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0723, 0.0609, 0.0556, 0.0543]}
+{"epoch": 118, "time_s": 7.6889, "mean_depth": 2.0181, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0719, 0.0605, 0.0552, 0.0539]}
+{"epoch": 119, "time_s": 7.6816, "mean_depth": 2.0145, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.072, 0.0605, 0.0551, 0.0538], "val_l1": [0.0959, 0.1046, 0.1077, 0.1082]}
+{"epoch": 120, "time_s": 7.6925, "mean_depth": 2.0187, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0717, 0.0601, 0.0547, 0.0534]}
+{"epoch": 121, "time_s": 7.6656, "mean_depth": 2.0181, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.072, 0.0604, 0.055, 0.0537]}
+{"epoch": 122, "time_s": 7.6691, "mean_depth": 2.0313, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0735, 0.062, 0.0566, 0.0552]}
+{"epoch": 123, "time_s": 7.6645, "mean_depth": 2.0333, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "periodic_success": 0.34, "l1": [0.0723, 0.0606, 0.0551, 0.0537]}
+{"epoch": 124, "time_s": 7.6471, "mean_depth": 2.0365, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0718, 0.06, 0.0544, 0.0531]}
+{"epoch": 125, "time_s": 7.6733, "mean_depth": 2.0359, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0716, 0.0599, 0.0543, 0.0529]}
+{"epoch": 126, "time_s": 7.6747, "mean_depth": 2.0369, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0715, 0.0598, 0.0542, 0.0529]}
+{"epoch": 127, "time_s": 7.5178, "mean_depth": 2.0314, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0716, 0.0598, 0.0541, 0.0528]}
+{"epoch": 128, "time_s": 7.668, "mean_depth": 2.0423, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0715, 0.0597, 0.0542, 0.0528]}
+{"epoch": 129, "time_s": 7.6613, "mean_depth": 2.0445, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0714, 0.0596, 0.054, 0.0526], "val_l1": [0.0959, 0.1042, 0.1079, 0.1095]}
+{"epoch": 130, "time_s": 7.6847, "mean_depth": 2.0411, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0711, 0.0592, 0.0536, 0.0522]}
+{"epoch": 131, "time_s": 7.6825, "mean_depth": 2.0367, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.071, 0.0592, 0.0536, 0.0522]}
+{"epoch": 132, "time_s": 7.6963, "mean_depth": 2.0419, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0712, 0.059, 0.0534, 0.052]}
+{"epoch": 133, "time_s": 7.6449, "mean_depth": 2.0451, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0709, 0.0589, 0.0533, 0.0519]}
+{"epoch": 134, "time_s": 7.6433, "mean_depth": 2.0486, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0713, 0.0593, 0.0537, 0.0522]}
+{"epoch": 135, "time_s": 7.7018, "mean_depth": 2.0715, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0716, 0.06, 0.0543, 0.0528]}
+{"epoch": 136, "time_s": 7.6957, "mean_depth": 2.0497, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.071, 0.0589, 0.0531, 0.0516]}
+{"epoch": 137, "time_s": 7.6984, "mean_depth": 2.0615, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0711, 0.0592, 0.0535, 0.052]}
+{"epoch": 138, "time_s": 7.704, "mean_depth": 2.0585, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0707, 0.0587, 0.053, 0.0515]}
+{"epoch": 139, "time_s": 7.7067, "mean_depth": 2.0576, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0708, 0.059, 0.0534, 0.0519], "val_l1": [0.0961, 0.1034, 0.1062, 0.1064]}
+{"epoch": 140, "time_s": 7.6605, "mean_depth": 2.0552, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0704, 0.0584, 0.0527, 0.0512]}
+{"epoch": 141, "time_s": 7.6822, "mean_depth": 2.0559, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0702, 0.0583, 0.0525, 0.051]}
+{"epoch": 142, "time_s": 7.6796, "mean_depth": 2.0629, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0704, 0.0583, 0.0526, 0.0511]}
+{"epoch": 143, "time_s": 7.7027, "mean_depth": 2.0559, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0701, 0.0579, 0.0523, 0.0507]}
+{"epoch": 144, "time_s": 7.6961, "mean_depth": 2.062, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.07, 0.0578, 0.052, 0.0505]}
+{"epoch": 145, "time_s": 7.6982, "mean_depth": 2.0633, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0702, 0.058, 0.0522, 0.0507]}
+{"epoch": 146, "time_s": 7.6943, "mean_depth": 2.0606, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0699, 0.0579, 0.0522, 0.0507]}
+{"epoch": 147, "time_s": 7.6935, "mean_depth": 2.062, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0698, 0.0577, 0.052, 0.0506]}
+{"epoch": 148, "time_s": 7.6957, "mean_depth": 2.0601, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0697, 0.0574, 0.0517, 0.0502]}
+{"epoch": 149, "time_s": 7.6954, "mean_depth": 2.07, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1426, "l1": [0.0698, 0.0574, 0.0517, 0.0502], "val_l1": [0.0957, 0.104, 0.1066, 0.1074]}
+{"epoch": 150, "time_s": 7.5619, "mean_depth": 2.064, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0694, 0.0571, 0.0514, 0.0498]}
+{"epoch": 151, "time_s": 7.7066, "mean_depth": 2.0735, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0702, 0.058, 0.0522, 0.0506]}
+{"epoch": 152, "time_s": 7.6737, "mean_depth": 2.0705, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0702, 0.0581, 0.0523, 0.0508]}
+{"epoch": 153, "time_s": 7.7035, "mean_depth": 2.0669, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0696, 0.0573, 0.0515, 0.0499]}
+{"epoch": 154, "time_s": 7.7134, "mean_depth": 2.0702, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0696, 0.0572, 0.0513, 0.0498]}
+{"epoch": 155, "time_s": 7.7024, "mean_depth": 2.068, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0694, 0.0571, 0.0513, 0.0498]}
+{"epoch": 156, "time_s": 7.7067, "mean_depth": 2.0671, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0692, 0.057, 0.0511, 0.0495]}
+{"epoch": 157, "time_s": 7.7019, "mean_depth": 2.067, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0692, 0.0569, 0.0511, 0.0495]}
+{"epoch": 158, "time_s": 7.7084, "mean_depth": 2.0725, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0698, 0.0574, 0.0515, 0.05]}
+{"epoch": 159, "time_s": 7.6962, "mean_depth": 2.0737, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0691, 0.0569, 0.051, 0.0495], "val_l1": [0.0957, 0.1018, 0.1047, 0.1053]}
+{"epoch": 160, "time_s": 7.7066, "mean_depth": 2.0792, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0688, 0.0566, 0.0508, 0.0492]}
+{"epoch": 161, "time_s": 7.7065, "mean_depth": 2.0825, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0694, 0.057, 0.0511, 0.0495]}
+{"epoch": 162, "time_s": 7.7016, "mean_depth": 2.0784, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0689, 0.0565, 0.0506, 0.049]}
+{"epoch": 163, "time_s": 7.6941, "mean_depth": 2.0783, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.069, 0.0566, 0.0507, 0.0491]}
+{"epoch": 164, "time_s": 7.7004, "mean_depth": 2.0778, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "periodic_success": 0.46, "l1": [0.0689, 0.0564, 0.0505, 0.0489]}
+{"epoch": 165, "time_s": 7.6513, "mean_depth": 2.0865, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0686, 0.0561, 0.0502, 0.0486]}
+{"epoch": 166, "time_s": 7.7034, "mean_depth": 2.0818, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0686, 0.0562, 0.0503, 0.0487]}
+{"epoch": 167, "time_s": 7.6859, "mean_depth": 2.0869, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0691, 0.0566, 0.0506, 0.049]}
+{"epoch": 168, "time_s": 7.6913, "mean_depth": 2.0842, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0685, 0.056, 0.0501, 0.0485]}
+{"epoch": 169, "time_s": 7.6743, "mean_depth": 2.0827, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0686, 0.0559, 0.0499, 0.0483], "val_l1": [0.0962, 0.1043, 0.1075, 0.1081]}
+{"epoch": 170, "time_s": 7.6769, "mean_depth": 2.085, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0686, 0.0557, 0.0497, 0.0481]}
+{"epoch": 171, "time_s": 7.6932, "mean_depth": 2.0914, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0684, 0.0556, 0.0496, 0.0479]}
+{"epoch": 172, "time_s": 7.6836, "mean_depth": 2.0874, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0682, 0.0554, 0.0494, 0.0478]}
+{"epoch": 173, "time_s": 7.6938, "mean_depth": 2.0873, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0681, 0.0553, 0.0493, 0.0477]}
+{"epoch": 174, "time_s": 7.6944, "mean_depth": 2.0905, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0682, 0.0556, 0.0496, 0.048]}
+{"epoch": 175, "time_s": 7.6947, "mean_depth": 2.0881, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0681, 0.0553, 0.0493, 0.0477]}
+{"epoch": 176, "time_s": 7.6893, "mean_depth": 2.0889, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.068, 0.0551, 0.0491, 0.0475]}
+{"epoch": 177, "time_s": 7.6823, "mean_depth": 2.0893, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0678, 0.0551, 0.0491, 0.0474]}
+{"epoch": 178, "time_s": 7.6983, "mean_depth": 2.0905, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0678, 0.0549, 0.0489, 0.0473]}
+{"epoch": 179, "time_s": 7.6817, "mean_depth": 2.0918, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0677, 0.0549, 0.0488, 0.0472], "val_l1": [0.0976, 0.1059, 0.1079, 0.1084]}
+{"epoch": 180, "time_s": 7.6768, "mean_depth": 2.093, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0678, 0.0549, 0.0489, 0.0472]}
+{"epoch": 181, "time_s": 7.6808, "mean_depth": 2.0962, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0676, 0.0548, 0.0488, 0.0471]}
+{"epoch": 182, "time_s": 7.6874, "mean_depth": 2.0988, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0678, 0.0548, 0.0488, 0.0471]}
+{"epoch": 183, "time_s": 7.6946, "mean_depth": 2.0952, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0677, 0.0548, 0.0486, 0.047]}
+{"epoch": 184, "time_s": 7.6791, "mean_depth": 2.0944, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0673, 0.0545, 0.0484, 0.0467]}
+{"epoch": 185, "time_s": 7.6846, "mean_depth": 2.0894, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0675, 0.0546, 0.0486, 0.047]}
+{"epoch": 186, "time_s": 7.6966, "mean_depth": 2.0943, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0674, 0.0546, 0.0486, 0.0469]}
+{"epoch": 187, "time_s": 7.6792, "mean_depth": 2.0919, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0675, 0.0545, 0.0484, 0.0467]}
+{"epoch": 188, "time_s": 7.6886, "mean_depth": 2.0947, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0673, 0.0544, 0.0484, 0.0467]}
+{"epoch": 189, "time_s": 7.6809, "mean_depth": 2.093, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0674, 0.0542, 0.0482, 0.0465], "val_l1": [0.0969, 0.1047, 0.107, 0.1074]}
+{"epoch": 190, "time_s": 7.6799, "mean_depth": 2.0968, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0671, 0.054, 0.0481, 0.0464]}
+{"epoch": 191, "time_s": 7.6836, "mean_depth": 2.0964, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0672, 0.0542, 0.0481, 0.0464]}
+{"epoch": 192, "time_s": 7.6828, "mean_depth": 2.1003, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.067, 0.0541, 0.048, 0.0463]}
+{"epoch": 193, "time_s": 7.6659, "mean_depth": 2.0951, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0669, 0.0538, 0.0477, 0.046]}
+{"epoch": 194, "time_s": 7.689, "mean_depth": 2.0953, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.067, 0.0539, 0.0479, 0.0461]}
+{"epoch": 195, "time_s": 7.6714, "mean_depth": 2.0964, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.067, 0.0539, 0.0478, 0.046]}
+{"epoch": 196, "time_s": 7.6762, "mean_depth": 2.0933, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.067, 0.0538, 0.0477, 0.046]}
+{"epoch": 197, "time_s": 7.6625, "mean_depth": 2.0982, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0669, 0.0537, 0.0476, 0.0459]}
+{"epoch": 198, "time_s": 7.6351, "mean_depth": 2.1016, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0668, 0.0536, 0.0474, 0.0457]}
+{"epoch": 199, "time_s": 7.699, "mean_depth": 2.0987, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1417, "l1": [0.0667, 0.0535, 0.0475, 0.0458], "val_l1": [0.0966, 0.1055, 0.1075, 0.1081]}
+{"epoch": 200, "time_s": 7.6314, "mean_depth": 2.1029, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0667, 0.0537, 0.0476, 0.0459]}
+{"epoch": 201, "time_s": 7.6922, "mean_depth": 2.1053, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0668, 0.0535, 0.0474, 0.0457]}
+{"epoch": 202, "time_s": 7.6869, "mean_depth": 2.0993, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0672, 0.0538, 0.0477, 0.046]}
+{"epoch": 203, "time_s": 7.6986, "mean_depth": 2.1025, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0667, 0.0534, 0.0473, 0.0455]}
+{"epoch": 204, "time_s": 7.6946, "mean_depth": 2.108, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0666, 0.0534, 0.0473, 0.0455]}
+{"epoch": 205, "time_s": 7.701, "mean_depth": 2.1009, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "periodic_success": 0.48, "l1": [0.0665, 0.0531, 0.047, 0.0453]}
+{"epoch": 206, "time_s": 7.6618, "mean_depth": 2.1023, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0663, 0.053, 0.0469, 0.0452]}
+{"epoch": 207, "time_s": 7.6696, "mean_depth": 2.1066, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0662, 0.053, 0.0469, 0.0451]}
+{"epoch": 208, "time_s": 7.672, "mean_depth": 2.1022, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0664, 0.0529, 0.0467, 0.045]}
+{"epoch": 209, "time_s": 7.6706, "mean_depth": 2.1028, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0663, 0.053, 0.0469, 0.0452], "val_l1": [0.0974, 0.1045, 0.1061, 0.1065]}
+{"epoch": 210, "time_s": 7.67, "mean_depth": 2.1097, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0664, 0.053, 0.0468, 0.045]}
+{"epoch": 211, "time_s": 7.6774, "mean_depth": 2.1091, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0663, 0.053, 0.0468, 0.045]}
+{"epoch": 212, "time_s": 7.6667, "mean_depth": 2.1082, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0661, 0.0527, 0.0466, 0.0449]}
+{"epoch": 213, "time_s": 7.6688, "mean_depth": 2.108, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0662, 0.0527, 0.0465, 0.0448]}
+{"epoch": 214, "time_s": 7.6656, "mean_depth": 2.1101, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.066, 0.0527, 0.0466, 0.0448]}
+{"epoch": 215, "time_s": 7.6699, "mean_depth": 2.107, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0661, 0.0525, 0.0464, 0.0446]}
+{"epoch": 216, "time_s": 7.6725, "mean_depth": 2.1092, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0662, 0.0526, 0.0464, 0.0446]}
+{"epoch": 217, "time_s": 7.6531, "mean_depth": 2.1104, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0664, 0.0531, 0.047, 0.0453]}
+{"epoch": 218, "time_s": 7.6548, "mean_depth": 2.109, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0659, 0.0525, 0.0464, 0.0447]}
+{"epoch": 219, "time_s": 7.6542, "mean_depth": 2.1069, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0658, 0.0524, 0.0463, 0.0445], "val_l1": [0.0978, 0.105, 0.1071, 0.1073]}
+{"epoch": 220, "time_s": 7.6522, "mean_depth": 2.1136, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.066, 0.0524, 0.0462, 0.0445]}
+{"epoch": 221, "time_s": 7.6548, "mean_depth": 2.1108, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0659, 0.0523, 0.0461, 0.0443]}
+{"epoch": 222, "time_s": 7.6663, "mean_depth": 2.1125, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0659, 0.0524, 0.0462, 0.0444]}
+{"epoch": 223, "time_s": 7.6676, "mean_depth": 2.1088, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0663, 0.0527, 0.0465, 0.0447]}
+{"epoch": 224, "time_s": 7.6675, "mean_depth": 2.1143, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0659, 0.0522, 0.0461, 0.0443]}
+{"epoch": 225, "time_s": 7.6766, "mean_depth": 2.1109, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0656, 0.0521, 0.0459, 0.0441]}
+{"epoch": 226, "time_s": 7.6599, "mean_depth": 2.1144, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0657, 0.052, 0.0458, 0.044]}
+{"epoch": 227, "time_s": 7.6929, "mean_depth": 2.1115, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0658, 0.0521, 0.0459, 0.0442]}
+{"epoch": 228, "time_s": 7.6632, "mean_depth": 2.1127, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0657, 0.052, 0.0458, 0.044]}
+{"epoch": 229, "time_s": 7.6807, "mean_depth": 2.1122, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0656, 0.0519, 0.0458, 0.044], "val_l1": [0.0972, 0.1051, 0.1067, 0.107]}
+{"epoch": 230, "time_s": 7.6665, "mean_depth": 2.1123, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0656, 0.0519, 0.0458, 0.0439]}
+{"epoch": 231, "time_s": 7.6872, "mean_depth": 2.1144, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0655, 0.0518, 0.0456, 0.0438]}
+{"epoch": 232, "time_s": 7.7053, "mean_depth": 2.11, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0654, 0.0519, 0.0458, 0.044]}
+{"epoch": 233, "time_s": 7.6942, "mean_depth": 2.1108, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0654, 0.0517, 0.0455, 0.0437]}
+{"epoch": 234, "time_s": 7.7004, "mean_depth": 2.1098, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0656, 0.0519, 0.0457, 0.0439]}
+{"epoch": 235, "time_s": 7.6921, "mean_depth": 2.1129, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0654, 0.0516, 0.0454, 0.0436]}
+{"epoch": 236, "time_s": 7.6868, "mean_depth": 2.1117, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0654, 0.0516, 0.0454, 0.0436]}
+{"epoch": 237, "time_s": 7.7132, "mean_depth": 2.113, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0653, 0.0516, 0.0455, 0.0437]}
+{"epoch": 238, "time_s": 7.6869, "mean_depth": 2.1122, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0652, 0.0514, 0.0453, 0.0434]}
+{"epoch": 239, "time_s": 7.7023, "mean_depth": 2.1145, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0652, 0.0515, 0.0453, 0.0435], "val_l1": [0.0975, 0.1047, 0.1069, 0.1072]}
+{"epoch": 240, "time_s": 7.68, "mean_depth": 2.1179, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0652, 0.0515, 0.0453, 0.0435]}
+{"epoch": 241, "time_s": 7.6952, "mean_depth": 2.1143, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0651, 0.0514, 0.0452, 0.0434]}
+{"epoch": 242, "time_s": 7.6725, "mean_depth": 2.1165, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0651, 0.0514, 0.0452, 0.0434]}
+{"epoch": 243, "time_s": 7.6893, "mean_depth": 2.1125, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.065, 0.0513, 0.0451, 0.0433]}
+{"epoch": 244, "time_s": 7.6771, "mean_depth": 2.116, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0651, 0.0512, 0.045, 0.0432]}
+{"epoch": 245, "time_s": 7.6978, "mean_depth": 2.1152, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0652, 0.0512, 0.045, 0.0432]}
+{"epoch": 246, "time_s": 7.6637, "mean_depth": 2.1191, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.065, 0.0512, 0.045, 0.0432]}
+{"epoch": 247, "time_s": 7.6808, "mean_depth": 2.1176, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "periodic_success": 0.46, "l1": [0.0651, 0.0513, 0.0451, 0.0433]}
+{"epoch": 248, "time_s": 7.6691, "mean_depth": 2.1167, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.065, 0.0512, 0.045, 0.0432]}
+{"epoch": 249, "time_s": 7.7121, "mean_depth": 2.1156, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1423, "l1": [0.0648, 0.051, 0.0448, 0.043], "val_l1": [0.0982, 0.1054, 0.1068, 0.107]}
+{"epoch": 250, "time_s": 7.669, "mean_depth": 2.1166, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0648, 0.051, 0.0448, 0.043]}
+{"epoch": 251, "time_s": 7.7084, "mean_depth": 2.1187, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.065, 0.0511, 0.0449, 0.043]}
+{"epoch": 252, "time_s": 7.7078, "mean_depth": 2.1152, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.065, 0.0511, 0.0448, 0.043]}
+{"epoch": 253, "time_s": 7.6997, "mean_depth": 2.1121, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0648, 0.0509, 0.0447, 0.0428]}
+{"epoch": 254, "time_s": 7.7053, "mean_depth": 2.1178, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0648, 0.0509, 0.0447, 0.0429]}
+{"epoch": 255, "time_s": 7.704, "mean_depth": 2.1181, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0649, 0.0509, 0.0446, 0.0428]}
+{"epoch": 256, "time_s": 7.701, "mean_depth": 2.12, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0646, 0.0508, 0.0445, 0.0427]}
+{"epoch": 257, "time_s": 7.7058, "mean_depth": 2.1207, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0647, 0.0506, 0.0444, 0.0425]}
+{"epoch": 258, "time_s": 7.7016, "mean_depth": 2.119, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0648, 0.0507, 0.0445, 0.0426]}
+{"epoch": 259, "time_s": 7.6998, "mean_depth": 2.1198, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.065, 0.0507, 0.0445, 0.0426], "val_l1": [0.0974, 0.105, 0.1061, 0.1065]}
+{"epoch": 260, "time_s": 7.6912, "mean_depth": 2.1192, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0648, 0.0507, 0.0445, 0.0426]}
+{"epoch": 261, "time_s": 7.7055, "mean_depth": 2.1185, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0646, 0.0506, 0.0444, 0.0425]}
+{"epoch": 262, "time_s": 7.6966, "mean_depth": 2.1225, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0646, 0.0504, 0.0442, 0.0424]}
+{"epoch": 263, "time_s": 7.7011, "mean_depth": 2.1201, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0646, 0.0506, 0.0443, 0.0424]}
+{"epoch": 264, "time_s": 7.6974, "mean_depth": 2.1204, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0644, 0.0505, 0.0443, 0.0424]}
+{"epoch": 265, "time_s": 7.7043, "mean_depth": 2.1177, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0645, 0.0504, 0.0442, 0.0424]}
+{"epoch": 266, "time_s": 7.7047, "mean_depth": 2.1179, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0645, 0.0505, 0.0442, 0.0423]}
+{"epoch": 267, "time_s": 7.7084, "mean_depth": 2.1233, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0644, 0.0504, 0.0441, 0.0422]}
+{"epoch": 268, "time_s": 7.7032, "mean_depth": 2.126, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0644, 0.0504, 0.0442, 0.0423]}
+{"epoch": 269, "time_s": 7.7101, "mean_depth": 2.1197, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0644, 0.0503, 0.044, 0.0422], "val_l1": [0.0982, 0.1054, 0.1074, 0.1076]}
+{"epoch": 270, "time_s": 7.6811, "mean_depth": 2.1183, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0643, 0.0502, 0.0439, 0.0421]}
+{"epoch": 271, "time_s": 7.7015, "mean_depth": 2.1224, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0644, 0.0504, 0.0441, 0.0422]}
+{"epoch": 272, "time_s": 7.6937, "mean_depth": 2.1202, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0643, 0.0501, 0.0439, 0.042]}
+{"epoch": 273, "time_s": 7.7023, "mean_depth": 2.1218, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0643, 0.0503, 0.044, 0.0422]}
+{"epoch": 274, "time_s": 7.6963, "mean_depth": 2.1217, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0642, 0.0501, 0.0439, 0.042]}
+{"epoch": 275, "time_s": 7.7014, "mean_depth": 2.1166, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0643, 0.0501, 0.0439, 0.0421]}
+{"epoch": 276, "time_s": 7.6945, "mean_depth": 2.1198, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0642, 0.0499, 0.0437, 0.0418]}
+{"epoch": 277, "time_s": 7.6987, "mean_depth": 2.121, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0643, 0.05, 0.0438, 0.0419]}
+{"epoch": 278, "time_s": 7.6919, "mean_depth": 2.1207, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0643, 0.0501, 0.0439, 0.042]}
+{"epoch": 279, "time_s": 7.7028, "mean_depth": 2.123, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0643, 0.0502, 0.0438, 0.042], "val_l1": [0.0992, 0.1065, 0.1081, 0.1084]}
+{"epoch": 280, "time_s": 7.6685, "mean_depth": 2.122, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0643, 0.0501, 0.0438, 0.042]}
+{"epoch": 281, "time_s": 7.6958, "mean_depth": 2.1205, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0642, 0.0501, 0.0439, 0.042]}
+{"epoch": 282, "time_s": 7.6955, "mean_depth": 2.1226, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.064, 0.0499, 0.0437, 0.0418]}
+{"epoch": 283, "time_s": 7.7062, "mean_depth": 2.1241, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.064, 0.0499, 0.0437, 0.0418]}
+{"epoch": 284, "time_s": 7.698, "mean_depth": 2.1246, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0641, 0.05, 0.0436, 0.0417]}
+{"epoch": 285, "time_s": 7.7027, "mean_depth": 2.1262, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0641, 0.05, 0.0437, 0.0418]}
+{"epoch": 286, "time_s": 7.7009, "mean_depth": 2.1216, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0497, 0.0435, 0.0416]}
+{"epoch": 287, "time_s": 7.7143, "mean_depth": 2.1259, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0641, 0.0498, 0.0435, 0.0417]}
+{"epoch": 288, "time_s": 7.7082, "mean_depth": 2.1244, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "periodic_success": 0.48, "l1": [0.0641, 0.0499, 0.0435, 0.0416]}
+{"epoch": 289, "time_s": 7.6507, "mean_depth": 2.1254, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.064, 0.0498, 0.0435, 0.0416], "val_l1": [0.0994, 0.1061, 0.1076, 0.108]}
+{"epoch": 290, "time_s": 7.6089, "mean_depth": 2.1228, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0638, 0.0496, 0.0433, 0.0414]}
+{"epoch": 291, "time_s": 7.6372, "mean_depth": 2.1247, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.064, 0.0498, 0.0434, 0.0415]}
+{"epoch": 292, "time_s": 7.6096, "mean_depth": 2.1258, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0641, 0.0498, 0.0435, 0.0416]}
+{"epoch": 293, "time_s": 7.634, "mean_depth": 2.1271, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.064, 0.0498, 0.0436, 0.0417]}
+{"epoch": 294, "time_s": 7.6322, "mean_depth": 2.1262, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0497, 0.0434, 0.0415]}
+{"epoch": 295, "time_s": 7.6287, "mean_depth": 2.1225, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.064, 0.0496, 0.0433, 0.0414]}
+{"epoch": 296, "time_s": 7.6098, "mean_depth": 2.1255, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0497, 0.0433, 0.0414]}
+{"epoch": 297, "time_s": 7.5985, "mean_depth": 2.1241, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0638, 0.0497, 0.0433, 0.0414]}
+{"epoch": 298, "time_s": 7.5802, "mean_depth": 2.1294, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0638, 0.0495, 0.0433, 0.0414]}
+{"epoch": 299, "time_s": 7.6676, "mean_depth": 2.125, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1421, "l1": [0.0639, 0.0496, 0.0433, 0.0414], "val_l1": [0.0988, 0.1061, 0.1076, 0.1076]}
+{"epoch": 300, "time_s": 7.6333, "mean_depth": 2.1261, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0497, 0.0434, 0.0414]}
+{"epoch": 301, "time_s": 7.6951, "mean_depth": 2.1278, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0638, 0.0495, 0.0432, 0.0413]}
+{"epoch": 302, "time_s": 7.6856, "mean_depth": 2.1256, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0638, 0.0495, 0.0431, 0.0412]}
+{"epoch": 303, "time_s": 7.6952, "mean_depth": 2.1261, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0495, 0.0432, 0.0413]}
+{"epoch": 304, "time_s": 7.6972, "mean_depth": 2.1233, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0637, 0.0495, 0.0431, 0.0412]}
+{"epoch": 305, "time_s": 7.6916, "mean_depth": 2.1276, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0496, 0.0432, 0.0413]}
+{"epoch": 306, "time_s": 7.6889, "mean_depth": 2.125, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0497, 0.0434, 0.0415]}
+{"epoch": 307, "time_s": 7.6695, "mean_depth": 2.1257, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0638, 0.0495, 0.0432, 0.0412]}
+{"epoch": 308, "time_s": 7.6323, "mean_depth": 2.1266, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0496, 0.0432, 0.0413]}
+{"epoch": 309, "time_s": 7.6408, "mean_depth": 2.1258, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0495, 0.0431, 0.0412], "val_l1": [0.0997, 0.1065, 0.108, 0.1084]}
+{"epoch": 310, "time_s": 7.6223, "mean_depth": 2.1287, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0495, 0.0431, 0.0412]}
+{"epoch": 311, "time_s": 7.6676, "mean_depth": 2.1275, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0637, 0.0494, 0.0431, 0.0412]}
+{"epoch": 312, "time_s": 7.6806, "mean_depth": 2.127, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0637, 0.0494, 0.043, 0.0411]}
+{"epoch": 313, "time_s": 7.6893, "mean_depth": 2.124, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0636, 0.0493, 0.043, 0.0411]}
+{"epoch": 314, "time_s": 7.6655, "mean_depth": 2.1263, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0638, 0.0493, 0.043, 0.041]}
+{"epoch": 315, "time_s": 7.7037, "mean_depth": 2.1239, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0637, 0.0493, 0.043, 0.0411]}
+{"epoch": 316, "time_s": 7.6739, "mean_depth": 2.1245, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0636, 0.0492, 0.0428, 0.0409]}
+{"epoch": 317, "time_s": 7.6621, "mean_depth": 2.1252, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0637, 0.0492, 0.0428, 0.0409]}
+{"epoch": 318, "time_s": 7.6642, "mean_depth": 2.128, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0637, 0.0493, 0.0429, 0.0409]}
+{"epoch": 319, "time_s": 7.6626, "mean_depth": 2.1297, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0637, 0.0493, 0.0429, 0.0409], "val_l1": [0.0999, 0.1063, 0.1079, 0.108]}
+{"epoch": 320, "time_s": 7.6489, "mean_depth": 2.1282, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0636, 0.0492, 0.0428, 0.0408]}
+{"epoch": 321, "time_s": 7.6487, "mean_depth": 2.1261, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0639, 0.0491, 0.0428, 0.0409]}
+{"epoch": 322, "time_s": 7.6385, "mean_depth": 2.1268, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0635, 0.0492, 0.0428, 0.0409]}
+{"epoch": 323, "time_s": 7.6469, "mean_depth": 2.1257, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0635, 0.0491, 0.0427, 0.0407]}
+{"epoch": 324, "time_s": 7.6456, "mean_depth": 2.1285, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0636, 0.0491, 0.0428, 0.0408]}
+{"epoch": 325, "time_s": 7.6484, "mean_depth": 2.1256, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.0491, 0.0427, 0.0408]}
+{"epoch": 326, "time_s": 7.6434, "mean_depth": 2.1261, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.0491, 0.0427, 0.0407]}
+{"epoch": 327, "time_s": 7.6668, "mean_depth": 2.1268, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.049, 0.0426, 0.0407]}
+{"epoch": 328, "time_s": 7.6652, "mean_depth": 2.1289, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0635, 0.0492, 0.0427, 0.0408]}
+{"epoch": 329, "time_s": 7.6905, "mean_depth": 2.1277, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "periodic_success": 0.42, "l1": [0.0634, 0.049, 0.0426, 0.0407], "val_l1": [0.0998, 0.1069, 0.1083, 0.1085]}
+{"epoch": 330, "time_s": 7.6678, "mean_depth": 2.1278, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0635, 0.0491, 0.0427, 0.0408]}
+{"epoch": 331, "time_s": 7.6734, "mean_depth": 2.1316, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0636, 0.0491, 0.0426, 0.0407]}
+{"epoch": 332, "time_s": 7.6717, "mean_depth": 2.1278, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0635, 0.049, 0.0427, 0.0408]}
+{"epoch": 333, "time_s": 7.7108, "mean_depth": 2.1274, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.049, 0.0426, 0.0406]}
+{"epoch": 334, "time_s": 7.6941, "mean_depth": 2.1264, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.049, 0.0427, 0.0408]}
+{"epoch": 335, "time_s": 7.7011, "mean_depth": 2.1263, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.049, 0.0426, 0.0406]}
+{"epoch": 336, "time_s": 7.7034, "mean_depth": 2.1246, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.0489, 0.0425, 0.0406]}
+{"epoch": 337, "time_s": 7.7081, "mean_depth": 2.1295, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.049, 0.0426, 0.0406]}
+{"epoch": 338, "time_s": 7.6533, "mean_depth": 2.127, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0635, 0.0491, 0.0427, 0.0408]}
+{"epoch": 339, "time_s": 7.5052, "mean_depth": 2.1276, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0489, 0.0426, 0.0407], "val_l1": [0.0995, 0.1065, 0.1082, 0.1082]}
+{"epoch": 340, "time_s": 7.6343, "mean_depth": 2.1284, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0635, 0.049, 0.0427, 0.0408]}
+{"epoch": 341, "time_s": 7.655, "mean_depth": 2.1275, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0489, 0.0425, 0.0405]}
+{"epoch": 342, "time_s": 7.6637, "mean_depth": 2.1272, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0489, 0.0425, 0.0406]}
+{"epoch": 343, "time_s": 7.6361, "mean_depth": 2.1288, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0488, 0.0424, 0.0404]}
+{"epoch": 344, "time_s": 7.6188, "mean_depth": 2.1284, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0489, 0.0424, 0.0405]}
+{"epoch": 345, "time_s": 7.6874, "mean_depth": 2.1266, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0488, 0.0424, 0.0405]}
+{"epoch": 346, "time_s": 7.6147, "mean_depth": 2.1288, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0488, 0.0424, 0.0405]}
+{"epoch": 347, "time_s": 7.6153, "mean_depth": 2.124, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0488, 0.0425, 0.0405]}
+{"epoch": 348, "time_s": 7.6023, "mean_depth": 2.1252, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0487, 0.0423, 0.0404]}
+{"epoch": 349, "time_s": 7.6802, "mean_depth": 2.1249, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1423, "l1": [0.0632, 0.0488, 0.0424, 0.0405], "val_l1": [0.0993, 0.1064, 0.1078, 0.108]}
+{"epoch": 350, "time_s": 7.5808, "mean_depth": 2.1292, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0423, 0.0404]}
+{"epoch": 351, "time_s": 7.6515, "mean_depth": 2.127, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0488, 0.0423, 0.0404]}
+{"epoch": 352, "time_s": 7.6095, "mean_depth": 2.1274, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0488, 0.0424, 0.0405]}
+{"epoch": 353, "time_s": 7.6604, "mean_depth": 2.1295, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0423, 0.0404]}
+{"epoch": 354, "time_s": 7.6907, "mean_depth": 2.1305, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0422, 0.0403]}
+{"epoch": 355, "time_s": 7.6905, "mean_depth": 2.1303, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0488, 0.0423, 0.0404]}
+{"epoch": 356, "time_s": 7.6884, "mean_depth": 2.1256, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0488, 0.0423, 0.0404]}
+{"epoch": 357, "time_s": 7.6952, "mean_depth": 2.125, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.0487, 0.0423, 0.0403]}
+{"epoch": 358, "time_s": 7.6941, "mean_depth": 2.1279, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.0488, 0.0424, 0.0404]}
+{"epoch": 359, "time_s": 7.6856, "mean_depth": 2.1279, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0488, 0.0423, 0.0404], "val_l1": [0.0993, 0.1065, 0.1079, 0.1081]}
+{"epoch": 360, "time_s": 7.6884, "mean_depth": 2.1291, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0422, 0.0403]}
+{"epoch": 361, "time_s": 7.6959, "mean_depth": 2.1282, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0488, 0.0422, 0.0402]}
+{"epoch": 362, "time_s": 7.6902, "mean_depth": 2.1294, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0422, 0.0402]}
+{"epoch": 363, "time_s": 7.6861, "mean_depth": 2.1292, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0487, 0.0423, 0.0403]}
+{"epoch": 364, "time_s": 7.6712, "mean_depth": 2.131, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0422, 0.0403]}
+{"epoch": 365, "time_s": 7.664, "mean_depth": 2.1259, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 366, "time_s": 7.6727, "mean_depth": 2.1281, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0423, 0.0403]}
+{"epoch": 367, "time_s": 7.6891, "mean_depth": 2.1283, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0635, 0.0488, 0.0423, 0.0404]}
+{"epoch": 368, "time_s": 7.6894, "mean_depth": 2.1306, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0486, 0.0422, 0.0403]}
+{"epoch": 369, "time_s": 7.6797, "mean_depth": 2.1314, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0423, 0.0403], "val_l1": [0.0994, 0.1063, 0.1076, 0.108]}
+{"epoch": 370, "time_s": 7.67, "mean_depth": 2.1268, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 371, "time_s": 7.6806, "mean_depth": 2.1293, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "periodic_success": 0.48, "l1": [0.0633, 0.0487, 0.0423, 0.0403]}
+{"epoch": 372, "time_s": 7.6754, "mean_depth": 2.1277, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.0487, 0.0422, 0.0403]}
+{"epoch": 373, "time_s": 7.6273, "mean_depth": 2.1292, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0487, 0.0423, 0.0403]}
+{"epoch": 374, "time_s": 7.7047, "mean_depth": 2.1296, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.0488, 0.0423, 0.0403]}
+{"epoch": 375, "time_s": 7.7056, "mean_depth": 2.1289, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0486, 0.0421, 0.0402]}
+{"epoch": 376, "time_s": 7.701, "mean_depth": 2.1312, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0487, 0.0422, 0.0403]}
+{"epoch": 377, "time_s": 7.7026, "mean_depth": 2.1262, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0486, 0.0421, 0.0402]}
+{"epoch": 378, "time_s": 7.6992, "mean_depth": 2.1308, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0486, 0.0421, 0.0402]}
+{"epoch": 379, "time_s": 7.7051, "mean_depth": 2.1253, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0421, 0.0402], "val_l1": [0.0997, 0.1066, 0.1079, 0.1082]}
+{"epoch": 380, "time_s": 7.6903, "mean_depth": 2.1275, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0421, 0.0401]}
+{"epoch": 381, "time_s": 7.7121, "mean_depth": 2.1279, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 382, "time_s": 7.7063, "mean_depth": 2.1317, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 383, "time_s": 7.7084, "mean_depth": 2.1284, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0487, 0.0422, 0.0402]}
+{"epoch": 384, "time_s": 7.7012, "mean_depth": 2.1276, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0485, 0.0421, 0.0402]}
+{"epoch": 385, "time_s": 7.705, "mean_depth": 2.1269, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0486, 0.0422, 0.0402]}
+{"epoch": 386, "time_s": 7.6962, "mean_depth": 2.1286, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 387, "time_s": 7.6642, "mean_depth": 2.1275, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 388, "time_s": 7.6977, "mean_depth": 2.1287, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0485, 0.0421, 0.0401]}
+{"epoch": 389, "time_s": 7.6998, "mean_depth": 2.1277, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0487, 0.0423, 0.0403], "val_l1": [0.0996, 0.1066, 0.1079, 0.1082]}
+{"epoch": 390, "time_s": 7.6942, "mean_depth": 2.129, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0486, 0.0421, 0.0401]}
+{"epoch": 391, "time_s": 7.704, "mean_depth": 2.1282, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 392, "time_s": 7.6985, "mean_depth": 2.1305, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 393, "time_s": 7.7076, "mean_depth": 2.1288, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0487, 0.0422, 0.0403]}
+{"epoch": 394, "time_s": 7.7044, "mean_depth": 2.1288, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0486, 0.0422, 0.0403]}
+{"epoch": 395, "time_s": 7.7055, "mean_depth": 2.129, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0486, 0.0421, 0.0401]}
+{"epoch": 396, "time_s": 7.7027, "mean_depth": 2.1266, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 397, "time_s": 7.7011, "mean_depth": 2.1285, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0634, 0.0487, 0.0422, 0.0402]}
+{"epoch": 398, "time_s": 7.6995, "mean_depth": 2.1272, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0485, 0.042, 0.0401]}
+{"epoch": 399, "time_s": 7.7061, "mean_depth": 2.1308, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1431, "l1": [0.0632, 0.0486, 0.0421, 0.0402], "val_l1": [0.0996, 0.1065, 0.1078, 0.1081]}
+{"epoch": 400, "time_s": 7.5399, "mean_depth": 2.1296, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0421, 0.0402]}
+{"epoch": 401, "time_s": 7.7039, "mean_depth": 2.1283, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0485, 0.042, 0.04]}
+{"epoch": 402, "time_s": 7.7072, "mean_depth": 2.1276, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0486, 0.0421, 0.0401]}
+{"epoch": 403, "time_s": 7.706, "mean_depth": 2.1306, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0422, 0.0402]}
+{"epoch": 404, "time_s": 7.7085, "mean_depth": 2.1265, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0487, 0.0422, 0.0402]}
+{"epoch": 405, "time_s": 7.7059, "mean_depth": 2.1297, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0421, 0.0402]}
+{"epoch": 406, "time_s": 7.705, "mean_depth": 2.1289, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0485, 0.0421, 0.0401]}
+{"epoch": 407, "time_s": 7.706, "mean_depth": 2.1273, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0631, 0.0486, 0.0421, 0.0401]}
+{"epoch": 408, "time_s": 7.703, "mean_depth": 2.1318, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0632, 0.0486, 0.0421, 0.0402]}
+{"epoch": 409, "time_s": 7.6986, "mean_depth": 2.1307, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0487, 0.0421, 0.0401], "val_l1": [0.0995, 0.1065, 0.1078, 0.1081]}
+{"epoch": 410, "time_s": 7.6893, "mean_depth": 2.133, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.0633, 0.0487, 0.0422, 0.0403]}
+{"epoch": 411, "time_s": 7.708, "mean_depth": 2.1284, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "l1": [0.063, 0.0485, 0.0421, 0.0401]}
+{"epoch": 412, "time_s": 7.7066, "mean_depth": 2.1272, "sampled_near_gripper_share": 0.0943, "ess_frac": 1.0, "refresh_time_s": 0.1416, "periodic_success": 0.48, "l1": [0.0631, 0.0485, 0.042, 0.0401], "val_l1": [0.0995, 0.1065, 0.1078, 0.1081]}
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+Created environment with name NutAssemblySquareCreated environment with name NutAssemblySquareCreated environment with name NutAssemblySquare
+
+
+Created environment with name NutAssemblySquareAction size is 7Action size is 7Action size is 7
+
+
+
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+[eval] tau_0: success 0.495 blocks 4.000 (123s)
+[eval] tau_0.02: success 0.465 blocks 3.952 (118s)
+[eval] tau_0.05: success 0.535 blocks 3.531 (113s)
+[eval] tau_0.1: success 0.540 blocks 2.846 (114s)
+[eval] tau_0.2: success 0.545 blocks 2.297 (113s)
+[eval] tau_0.4: success 0.455 blocks 2.114 (116s)
+[eval] tau_inf: success 0.450 blocks 1.000 (112s)
+[eval] exit_2: success 0.490 blocks 2.000 (113s)
+[eval] exit_3: success 0.545 blocks 3.000 (113s)
+[done] results/gate0/square/shuffled/s0: success@tau0 0.495 per-exit {'exit_1': 0.45, 'exit_2': 0.49, 'exit_3': 0.545, 'exit_4': 0.495}

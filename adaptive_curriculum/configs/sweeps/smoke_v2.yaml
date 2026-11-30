@@ -1,0 +1,20 @@
+name: smoke_v2
+results_root: results/smoke_v2
+seeds: [0]
+runs_per_task: 4
+time: "00:20:00"
+overrides:
+  data: {dataset: cifar100, val_size: 5000, split_seed: 0, train_subset: 1000, test_subset: 256, num_workers: 0, eval_batch_size: 256}
+  train: {epochs: 2, batch_size: 64}
+  sampler: {depth_mode: strict, frontier: rank}
+  eval_every: 1
+  ckpt_every: 1
+arms:
+  shuffled:
+    sampler: {kind: shuffled}
+  uniform_replacement:
+    sampler: {kind: adaptive, uniform_frac: 1.0}
+  adaptive_floor_0.5:
+    sampler: {kind: adaptive, uniform_frac: 0.5}
+  adaptive_floor_0.0:
+    sampler: {kind: adaptive, uniform_frac: 0.0}

@@ -1,0 +1,37 @@
+{
+ "host": "gpu036",
+ "code_sha1": "011e2a3a9c8a",
+ "python": "3.10.14",
+ "torch": "2.14.1+cu126",
+ "numpy": "2.2.6",
+ "robosuite": "1.5.1",
+ "robomimic": "0.5.0",
+ "mujoco": "3.3.0",
+ "h5py": "3.16.0",
+ "gpu": "NVIDIA L40S",
+ "slurm_job_id": "2405527",
+ "slurm_array_job_id": "2405193",
+ "slurm_array_task_id": "8",
+ "git": null,
+ "N_train": 72707,
+ "N_valid": 8024,
+ "n_demos_train": 270,
+ "obs_dim": 23,
+ "epochs": 42,
+ "steps_per_epoch": 285,
+ "total_steps": 11970,
+ "params": 3442204,
+ "params_blocks": 3159040,
+ "macs_per_exit": [
+  8465920,
+  16920064,
+  25374208,
+  33828352
+ ],
+ "fvcore_flops_per_exit": [
+  8450560,
+  16889344,
+  25328128,
+  33766912
+ ]
+}

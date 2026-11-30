@@ -1,0 +1,1 @@
+configs/generated/clue_v3_joint_smoke/A_s0.yaml configs/generated/clue_v3_joint_smoke/D_s0.yaml

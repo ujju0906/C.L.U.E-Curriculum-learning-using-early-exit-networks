@@ -1,0 +1,12 @@
+dataset: cifar10
+score_seed: 0
+data_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data
+results_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results
+cache_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache
+num_workers: 8
+arch: vit_small
+scorer_arch: resnet18
+ref_epochs: 4
+arm: curriculum
+budget: 25
+seed: 0

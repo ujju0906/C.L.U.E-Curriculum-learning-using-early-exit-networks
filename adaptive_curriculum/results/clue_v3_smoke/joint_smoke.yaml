@@ -1,0 +1,16 @@
+name: joint_smoke
+results_root: results/clue_v3_smoke/joint
+seeds: [0]
+time: "00:10:00"
+runs_per_task: 2
+base:
+  data: {root: data, dataset: cifar100, val_size: 5000, split_seed: 0, num_workers: 0, eval_batch_size: 250, train_subset: 512, val_subset: 500}
+  train: {epochs: 3, batch_size: 128, lr: 0.1, momentum: 0.9, nesterov: true, weight_decay: 5.0e-4}
+  gate: {use_feats: false, history: false, hidden: 64, lr: 0.003, wd: 1.0e-4}
+  loss: {alpha: 1.0, beta: 1.0, lam_max: 1.0, schedule: constant}
+  curriculum: {kind: uniform, floor: 0.5, ramp_end: 0.5, lam_ref: 0.3}
+  target: {drop: 0.01}
+  ckpt_every: 1
+arms:
+  A: {}
+  D: {curriculum: {kind: decision}, loss: {schedule: warmup}}

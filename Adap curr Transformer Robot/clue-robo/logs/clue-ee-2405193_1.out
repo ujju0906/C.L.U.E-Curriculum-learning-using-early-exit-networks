@@ -1,0 +1,174 @@
+NVIDIA L40S, 580.178.04, 46068 MiB
+2.14.1+cu126 NVIDIA L40S
+task 1 on gpu037: grid configs/square_seeds.yaml 
+  1  square  adaptive_f05  s3  
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+{"host": "gpu037", "code_sha1": "011e2a3a9c8a", "python": "3.10.14", "torch": "2.14.1+cu126", "numpy": "2.2.6", "robosuite": "1.5.1", "robomimic": "0.5.0", "mujoco": "3.3.0", "h5py": "3.16.0", "gpu": "NVIDIA L40S", "slurm_job_id": "2405205", "slurm_array_job_id": "2405193", "slurm_array_task_id": "1", "git": null, "N_train": 72707, "N_valid": 8024, "n_demos_train": 270, "obs_dim": 23, "epochs": 42, "steps_per_epoch": 285, "total_steps": 11970, "params": 3442204, "params_blocks": 3159040, "macs_per_exit": [8465920, 16920064, 25374208, 33828352], "fvcore_flops_per_exit": [8450560, 16889344, 25328128, 33766912]}
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+{"epoch": 0, "time_s": 2.5409, "mean_depth": 4.0, "sampled_near_gripper_share": 0.0948, "ess_frac": 1.0, "refresh_time_s": 0.2196, "l1": [0.2229, 0.2024, 0.2063, 0.1876]}
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+{"epoch": 1, "time_s": 2.6604, "mean_depth": 3.8462, "sampled_near_gripper_share": 0.0934, "ess_frac": 1.0, "refresh_time_s": 0.2331, "l1": [0.1323, 0.1226, 0.1203, 0.1187], "val_l1": [0.1163, 0.1103, 0.1077, 0.1068]}
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+{"epoch": 2, "time_s": 4.2542, "mean_depth": 3.5262, "sampled_near_gripper_share": 0.0945, "ess_frac": 1.0, "refresh_time_s": 0.1411, "l1": [0.1154, 0.1105, 0.1093, 0.1087]}
+{"epoch": 3, "time_s": 7.8205, "mean_depth": 3.2942, "sampled_near_gripper_share": 0.0933, "ess_frac": 1.0, "refresh_time_s": 0.1415, "periodic_success": 0.0, "l1": [0.107, 0.1029, 0.1022, 0.102], "val_l1": [0.1054, 0.1013, 0.1015, 0.1022]}
+{"epoch": 4, "time_s": 8.0193, "mean_depth": 2.9373, "sampled_near_gripper_share": 0.0988, "ess_frac": 0.9256, "refresh_time_s": 0.1424, "l1": [0.1046, 0.1008, 0.1002, 0.1001]}
+{"epoch": 5, "time_s": 7.9657, "mean_depth": 2.5856, "sampled_near_gripper_share": 0.1021, "ess_frac": 0.8985, "refresh_time_s": 0.1414, "l1": [0.1037, 0.0996, 0.099, 0.099], "val_l1": [0.1035, 0.1001, 0.0994, 0.1003]}
+{"epoch": 6, "time_s": 7.8345, "mean_depth": 2.3828, "sampled_near_gripper_share": 0.1037, "ess_frac": 0.8779, "refresh_time_s": 0.1412, "l1": [0.1044, 0.1, 0.0994, 0.0993]}
+{"epoch": 7, "time_s": 7.8357, "mean_depth": 2.3324, "sampled_near_gripper_share": 0.0969, "ess_frac": 0.9036, "refresh_time_s": 0.1424, "periodic_success": 0.0, "l1": [0.0997, 0.0952, 0.0946, 0.0945], "val_l1": [0.1007, 0.0965, 0.0956, 0.0959]}
+{"epoch": 8, "time_s": 7.9368, "mean_depth": 2.2975, "sampled_near_gripper_share": 0.0954, "ess_frac": 0.9628, "refresh_time_s": 0.1424, "l1": [0.0972, 0.0929, 0.0923, 0.0923]}
+{"epoch": 9, "time_s": 7.8135, "mean_depth": 2.2251, "sampled_near_gripper_share": 0.1042, "ess_frac": 0.9424, "refresh_time_s": 0.1416, "l1": [0.0995, 0.0946, 0.0939, 0.0938], "val_l1": [0.0999, 0.0984, 0.0976, 0.0972]}
+{"epoch": 10, "time_s": 7.8892, "mean_depth": 2.216, "sampled_near_gripper_share": 0.1026, "ess_frac": 0.9301, "refresh_time_s": 0.1417, "l1": [0.0984, 0.0938, 0.0931, 0.093]}
+{"epoch": 11, "time_s": 7.7377, "mean_depth": 2.1665, "sampled_near_gripper_share": 0.1012, "ess_frac": 0.9186, "refresh_time_s": 0.1413, "l1": [0.0977, 0.0926, 0.0918, 0.0918], "val_l1": [0.097, 0.0939, 0.0935, 0.0919]}
+{"epoch": 12, "time_s": 7.8264, "mean_depth": 2.2062, "sampled_near_gripper_share": 0.1004, "ess_frac": 0.922, "refresh_time_s": 0.141, "periodic_success": 0.04, "l1": [0.0963, 0.0914, 0.0905, 0.0903]}
+{"epoch": 13, "time_s": 7.9593, "mean_depth": 2.2256, "sampled_near_gripper_share": 0.0972, "ess_frac": 0.9417, "refresh_time_s": 0.142, "l1": [0.0956, 0.0907, 0.0898, 0.0897], "val_l1": [0.0976, 0.0959, 0.0957, 0.0953]}
+{"epoch": 14, "time_s": 7.8363, "mean_depth": 2.1795, "sampled_near_gripper_share": 0.0982, "ess_frac": 0.9384, "refresh_time_s": 0.1417, "l1": [0.0946, 0.0894, 0.0884, 0.0883]}
+{"epoch": 15, "time_s": 7.8939, "mean_depth": 2.2077, "sampled_near_gripper_share": 0.1008, "ess_frac": 0.9268, "refresh_time_s": 0.1414, "l1": [0.0949, 0.0896, 0.0887, 0.0886], "val_l1": [0.0969, 0.0942, 0.0941, 0.0935]}
+{"epoch": 16, "time_s": 7.8373, "mean_depth": 2.1796, "sampled_near_gripper_share": 0.1023, "ess_frac": 0.919, "refresh_time_s": 0.1413, "periodic_success": 0.04, "l1": [0.095, 0.0895, 0.0884, 0.0883]}
+{"epoch": 17, "time_s": 7.9315, "mean_depth": 2.1994, "sampled_near_gripper_share": 0.1016, "ess_frac": 0.9144, "refresh_time_s": 0.142, "l1": [0.0945, 0.0892, 0.0882, 0.0881], "val_l1": [0.095, 0.0928, 0.0926, 0.0927]}
+{"epoch": 18, "time_s": 7.7321, "mean_depth": 2.1907, "sampled_near_gripper_share": 0.1007, "ess_frac": 0.9153, "refresh_time_s": 0.1416, "l1": [0.0941, 0.0886, 0.0875, 0.0873]}
+{"epoch": 19, "time_s": 7.8228, "mean_depth": 2.2007, "sampled_near_gripper_share": 0.1017, "ess_frac": 0.9151, "refresh_time_s": 0.1413, "l1": [0.0934, 0.0876, 0.0864, 0.0863], "val_l1": [0.0947, 0.0927, 0.0926, 0.0926]}
+{"epoch": 20, "time_s": 7.8918, "mean_depth": 2.2041, "sampled_near_gripper_share": 0.0996, "ess_frac": 0.9121, "refresh_time_s": 0.1408, "periodic_success": 0.2, "l1": [0.0929, 0.0873, 0.0861, 0.0859]}
+{"epoch": 21, "time_s": 7.9626, "mean_depth": 2.2292, "sampled_near_gripper_share": 0.1011, "ess_frac": 0.9144, "refresh_time_s": 0.1423, "l1": [0.0926, 0.0866, 0.0852, 0.085], "val_l1": [0.0946, 0.0924, 0.0925, 0.0925]}
+{"epoch": 22, "time_s": 7.83, "mean_depth": 2.197, "sampled_near_gripper_share": 0.0996, "ess_frac": 0.9147, "refresh_time_s": 0.1413, "l1": [0.0925, 0.0864, 0.0849, 0.0848]}
+{"epoch": 23, "time_s": 7.7677, "mean_depth": 2.2362, "sampled_near_gripper_share": 0.0997, "ess_frac": 0.9097, "refresh_time_s": 0.1413, "l1": [0.0919, 0.0858, 0.0843, 0.084], "val_l1": [0.0946, 0.0933, 0.0944, 0.0939]}
+{"epoch": 24, "time_s": 7.8642, "mean_depth": 2.2414, "sampled_near_gripper_share": 0.1011, "ess_frac": 0.9168, "refresh_time_s": 0.1412, "periodic_success": 0.4, "l1": [0.0918, 0.0853, 0.0837, 0.0835]}
+{"epoch": 25, "time_s": 7.8632, "mean_depth": 2.2673, "sampled_near_gripper_share": 0.0991, "ess_frac": 0.9215, "refresh_time_s": 0.1428, "l1": [0.0905, 0.0842, 0.0826, 0.0824], "val_l1": [0.0952, 0.0949, 0.0948, 0.0945]}
+{"epoch": 26, "time_s": 7.8132, "mean_depth": 2.2447, "sampled_near_gripper_share": 0.1016, "ess_frac": 0.9162, "refresh_time_s": 0.1413, "l1": [0.0921, 0.0858, 0.0842, 0.0839]}
+{"epoch": 27, "time_s": 7.8199, "mean_depth": 2.2471, "sampled_near_gripper_share": 0.1021, "ess_frac": 0.9054, "refresh_time_s": 0.1412, "l1": [0.0919, 0.0853, 0.0835, 0.0833], "val_l1": [0.0944, 0.0932, 0.0934, 0.093]}
+{"epoch": 28, "time_s": 7.8236, "mean_depth": 2.2492, "sampled_near_gripper_share": 0.0993, "ess_frac": 0.8991, "refresh_time_s": 0.1411, "periodic_success": 0.42, "l1": [0.0918, 0.0846, 0.0827, 0.0824]}
+{"epoch": 29, "time_s": 7.9454, "mean_depth": 2.265, "sampled_near_gripper_share": 0.0993, "ess_frac": 0.9034, "refresh_time_s": 0.1413, "l1": [0.0916, 0.0848, 0.0829, 0.0826], "val_l1": [0.0946, 0.0949, 0.0956, 0.0955]}
+{"epoch": 30, "time_s": 7.9613, "mean_depth": 2.2769, "sampled_near_gripper_share": 0.0983, "ess_frac": 0.908, "refresh_time_s": 0.1412, "l1": [0.0908, 0.0837, 0.0817, 0.0814]}
+{"epoch": 31, "time_s": 7.8288, "mean_depth": 2.2595, "sampled_near_gripper_share": 0.0995, "ess_frac": 0.9023, "refresh_time_s": 0.1414, "l1": [0.0913, 0.0842, 0.0823, 0.0819], "val_l1": [0.0943, 0.0934, 0.0937, 0.0938]}
+{"epoch": 32, "time_s": 7.8298, "mean_depth": 2.2474, "sampled_near_gripper_share": 0.0991, "ess_frac": 0.888, "refresh_time_s": 0.1413, "l1": [0.0915, 0.0841, 0.082, 0.0817]}
+{"epoch": 33, "time_s": 7.8276, "mean_depth": 2.269, "sampled_near_gripper_share": 0.0989, "ess_frac": 0.8912, "refresh_time_s": 0.141, "periodic_success": 0.38, "l1": [0.0908, 0.0834, 0.0814, 0.081], "val_l1": [0.0946, 0.0931, 0.093, 0.0928]}
+{"epoch": 34, "time_s": 7.9453, "mean_depth": 2.2724, "sampled_near_gripper_share": 0.0987, "ess_frac": 0.9018, "refresh_time_s": 0.1419, "l1": [0.0901, 0.0828, 0.0807, 0.0804]}
+{"epoch": 35, "time_s": 7.9396, "mean_depth": 2.2633, "sampled_near_gripper_share": 0.1005, "ess_frac": 0.896, "refresh_time_s": 0.1417, "l1": [0.0911, 0.0835, 0.0814, 0.081], "val_l1": [0.0941, 0.0934, 0.0934, 0.0932]}
+{"epoch": 36, "time_s": 7.7606, "mean_depth": 2.2552, "sampled_near_gripper_share": 0.1006, "ess_frac": 0.8867, "refresh_time_s": 0.1411, "l1": [0.0913, 0.0837, 0.0815, 0.0811]}
+{"epoch": 37, "time_s": 7.6965, "mean_depth": 2.2645, "sampled_near_gripper_share": 0.1014, "ess_frac": 0.8862, "refresh_time_s": 0.1412, "periodic_success": 0.42, "l1": [0.0912, 0.0834, 0.0811, 0.0807], "val_l1": [0.0942, 0.0939, 0.0946, 0.0946]}
+{"epoch": 38, "time_s": 7.9526, "mean_depth": 2.2616, "sampled_near_gripper_share": 0.1, "ess_frac": 0.8862, "refresh_time_s": 0.1413, "l1": [0.0911, 0.0833, 0.0811, 0.0807]}
+{"epoch": 39, "time_s": 7.811, "mean_depth": 2.2629, "sampled_near_gripper_share": 0.0987, "ess_frac": 0.8856, "refresh_time_s": 0.1421, "l1": [0.091, 0.0832, 0.081, 0.0807], "val_l1": [0.0942, 0.094, 0.0947, 0.0947]}
+{"epoch": 40, "time_s": 7.9361, "mean_depth": 2.2625, "sampled_near_gripper_share": 0.0991, "ess_frac": 0.8858, "refresh_time_s": 0.1414, "l1": [0.0915, 0.0836, 0.0814, 0.081]}
+{"epoch": 41, "time_s": 7.8335, "mean_depth": 2.2628, "sampled_near_gripper_share": 0.0989, "ess_frac": 0.8852, "refresh_time_s": 0.1412, "periodic_success": 0.38, "l1": [0.0913, 0.0835, 0.0813, 0.0809], "val_l1": [0.0942, 0.0941, 0.0949, 0.095]}
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue-robo/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+Created environment with name NutAssemblySquare
+Action size is 7
+[eval] tau_0: success 0.335 blocks 4.000 (163s)
+[eval] tau_0.02: success 0.360 blocks 3.715 (128s)
+[eval] tau_0.05: success 0.390 blocks 3.078 (126s)
+[eval] tau_0.1: success 0.410 blocks 2.636 (125s)
+[eval] tau_0.2: success 0.380 blocks 2.309 (128s)
+[eval] tau_0.4: success 0.380 blocks 2.059 (129s)
+[eval] tau_inf: success 0.160 blocks 1.000 (142s)
+[eval] exit_2: success 0.365 blocks 2.000 (129s)
+[eval] exit_3: success 0.410 blocks 3.000 (124s)
+[done] results/square_seeds/square/adaptive_f05/s3: success@tau0 0.335 per-exit {'exit_1': 0.16, 'exit_2': 0.365, 'exit_3': 0.41, 'exit_4': 0.335}

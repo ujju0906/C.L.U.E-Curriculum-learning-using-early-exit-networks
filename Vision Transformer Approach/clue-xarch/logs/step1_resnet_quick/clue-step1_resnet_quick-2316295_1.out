@@ -1,0 +1,36 @@
+NVIDIA A100-SXM4-80GB, 595.91.07, 81920 MiB
+2.14.1+cu126 NVIDIA A100-SXM4-80GB
+task 1: configs/generated/step1_resnet_quick/run_0003.yaml configs/generated/step1_resnet_quick/run_0004.yaml configs/generated/step1_resnet_quick/run_0005.yaml
+=== resnet18 | anti | b12 | s0 | dev cuda -> /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results/repro_quick_ref4/cifar10/resnet18/anti/b12_s0
+{"arch": "resnet18", "dataset": "cifar10", "arm": "anti", "budget": 12, "seed": 0, "scorer_arch": "resnet18", "ref_epochs": 4, "score_seed": 0, "sigma": 1.0, "data_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data", "results_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results/repro_quick_ref4", "cache_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache", "num_workers": 8, "subset_train": null, "subset_test": null, "device": null, "recipe": {"opt": "sgd", "lr": 0.1, "weight_decay": 0.0005, "momentum": 0.9, "nesterov": true, "sched": "onecycle", "batch": 128, "label_smoothing": 0.0, "clip": null, "amp": "fp16", "ref_epochs": 4, "lambda0": 0.25, "grow_frac": 0.5}, "save_logits": true, "log_every": 5}
+reusing cached difficulty scores /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache/difficulty_cifar10_resnet18_seed0_ref4.npy
+difficulty percentiles: {1: 0.0002, 10: 0.0039, 25: 0.0286, 50: 0.2226, 75: 0.9846, 90: 2.2006, 99: 4.9324}
+fraction with loss < 0.01: 15.9%
+    [resnet18 anti s0] epoch 1/12 loss 1.944 lr 0.02117 (14s, last epoch 13.5s)
+    [resnet18 anti s0] epoch 5/12 loss 0.836 lr 0.09328 (62s, last epoch 12.3s)
+    [resnet18 anti s0] epoch 10/12 loss 0.566 lr 0.01332 (124s, last epoch 12.3s)
+    [resnet18 anti s0] epoch 12/12 loss 0.301 lr 4.23e-07 (148s, last epoch 12.2s)
+per-exit acc:  73.40%   87.63%   90.26%   90.70%
+agree_with_final: 0.758  0.917  0.980  1.000
+train time 148s  mean epoch 12.3s
+=== resnet18 | baseline | b12 | s0 | dev cuda -> /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results/repro_quick_ref4/cifar10/resnet18/baseline/b12_s0
+{"arch": "resnet18", "dataset": "cifar10", "arm": "baseline", "budget": 12, "seed": 0, "scorer_arch": "resnet18", "ref_epochs": 4, "score_seed": 0, "sigma": 1.0, "data_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data", "results_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results/repro_quick_ref4", "cache_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache", "num_workers": 8, "subset_train": null, "subset_test": null, "device": null, "recipe": {"opt": "sgd", "lr": 0.1, "weight_decay": 0.0005, "momentum": 0.9, "nesterov": true, "sched": "onecycle", "batch": 128, "label_smoothing": 0.0, "clip": null, "amp": "fp16", "ref_epochs": 4, "lambda0": 0.25, "grow_frac": 0.5}, "save_logits": true, "log_every": 5}
+    [resnet18 baseline s0] epoch 1/12 loss 1.232 lr 0.02117 (13s, last epoch 12.6s)
+    [resnet18 baseline s0] epoch 5/12 loss 0.750 lr 0.09328 (61s, last epoch 11.5s)
+    [resnet18 baseline s0] epoch 10/12 loss 0.419 lr 0.01332 (122s, last epoch 12.4s)
+    [resnet18 baseline s0] epoch 12/12 loss 0.330 lr 4.23e-07 (147s, last epoch 12.4s)
+per-exit acc:  76.08%   87.42%   90.00%   90.37%
+agree_with_final: 0.785  0.923  0.980  1.000
+train time 147s  mean epoch 12.2s
+=== resnet18 | curriculum | b12 | s0 | dev cuda -> /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results/repro_quick_ref4/cifar10/resnet18/curriculum/b12_s0
+{"arch": "resnet18", "dataset": "cifar10", "arm": "curriculum", "budget": 12, "seed": 0, "scorer_arch": "resnet18", "ref_epochs": 4, "score_seed": 0, "sigma": 1.0, "data_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data", "results_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results/repro_quick_ref4", "cache_root": "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache", "num_workers": 8, "subset_train": null, "subset_test": null, "device": null, "recipe": {"opt": "sgd", "lr": 0.1, "weight_decay": 0.0005, "momentum": 0.9, "nesterov": true, "sched": "onecycle", "batch": 128, "label_smoothing": 0.0, "clip": null, "amp": "fp16", "ref_epochs": 4, "lambda0": 0.25, "grow_frac": 0.5}, "save_logits": true, "log_every": 5}
+reusing cached difficulty scores /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache/difficulty_cifar10_resnet18_seed0_ref4.npy
+difficulty percentiles: {1: 0.0002, 10: 0.0039, 25: 0.0286, 50: 0.2226, 75: 0.9846, 90: 2.2006, 99: 4.9324}
+fraction with loss < 0.01: 15.9%
+    [resnet18 curriculum s0] epoch 1/12 loss 0.301 lr 0.02117 (13s, last epoch 12.7s)
+    [resnet18 curriculum s0] epoch 5/12 loss 0.450 lr 0.09328 (62s, last epoch 12.5s)
+    [resnet18 curriculum s0] epoch 10/12 loss 0.624 lr 0.01332 (123s, last epoch 12.1s)
+    [resnet18 curriculum s0] epoch 12/12 loss 0.340 lr 4.23e-07 (148s, last epoch 12.0s)
+per-exit acc:  75.73%   86.03%   87.64%   87.85%
+agree_with_final: 0.801  0.928  0.976  1.000
+train time 148s  mean epoch 12.3s

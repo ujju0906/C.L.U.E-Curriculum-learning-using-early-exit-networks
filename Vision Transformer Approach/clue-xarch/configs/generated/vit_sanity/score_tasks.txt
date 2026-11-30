@@ -1,0 +1,5 @@
+--arch vit_small --seed 0 --ref-epochs 5 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+--arch vit_small --seed 0 --ref-epochs 10 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+--arch vit_small --seed 0 --ref-epochs 20 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+--arch vit_small --seed 0 --ref-epochs 30 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+--arch vit_small --seed 0 --ref-epochs 50 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8

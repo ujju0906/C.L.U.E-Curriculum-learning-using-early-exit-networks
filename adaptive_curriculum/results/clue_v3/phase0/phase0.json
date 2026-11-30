@@ -1,0 +1,44 @@
+{
+ "n_runs": 24,
+ "n_cached": 24,
+ "macs_monotone": true,
+ "split": {
+  "val_ids_sha1_expected": "af768d8677c394fa",
+  "train_ids_sha1_expected": "8e4594bc7c4c98f9",
+  "val_hashes_seen": [
+   "af768d8677c394fa"
+  ],
+  "train_hashes_seen": [
+   "8e4594bc7c4c98f9"
+  ],
+  "disjoint": true,
+  "n_train": 45000,
+  "n_val": 5000,
+  "all_runs_same_split": true,
+  "cache_matches_expected": true
+ },
+ "max_test_fp32_maxdiff": 0.0024000019073486256,
+ "max_val_fp32_maxdiff": 0.0024000121116638518,
+ "max_test_bf16_maxdiff": 0.000599980354309082,
+ "max_val_bf16_maxdiff": 0.000800013542175293,
+ "max_test_bf16_sweep_maxdiff": 0.0006000399589538574,
+ "max_val_bf16_sweep_maxdiff": 0.0009999871253967285,
+ "max_determinism_max_abs_logit_diff": 0.0,
+ "all_backbones_unchanged": true,
+ "all_cum_macs_match_v2": true,
+ "effect_sizes_match_historical": true,
+ "n_effect_rows": 40,
+ "n_paired_ci_excluding_zero": 8,
+ "n_welch_ci_excluding_zero": 9,
+ "issues": [],
+ "meta": {
+  "host": "gpu044",
+  "python": "3.12.3",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.5.4",
+  "code_sha1": "3e49cc501a1e",
+  "slurm_job_id": "2394258",
+  "gpu": "NVIDIA L40S",
+  "torchvision": "0.29.1+cu126"
+ }
+}

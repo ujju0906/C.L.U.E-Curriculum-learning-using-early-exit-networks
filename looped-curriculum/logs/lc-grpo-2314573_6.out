@@ -1,0 +1,105 @@
+NVIDIA L40S, 46068 MiB
+arm=data_curr seed=0 out=results/data_curr/seed0 sets=curriculum=adaptive_e2h lambda_schedule=const
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"step": 0, "lambda": 0.05, "reward": 0.794921875, "acc": 0.9140625, "mean_k": 2.3828125, "frac_k1": 0.3046875, "dead_frac": 0.0, "head_entropy": 1.3862943649291992, "frontier": 1, "sec": 12.592729568481445}
+{"step": 5, "lambda": 0.05, "reward": 0.8929687142372131, "acc": 0.9453125, "mean_k": 1.046875, "frac_k1": 0.953125, "dead_frac": 0.5625, "head_entropy": 0.1743949055671692, "frontier": 1, "sec": 3.4277448654174805}
+{"step": 10, "lambda": 0.05, "reward": 0.41093751788139343, "acc": 0.4609375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.625, "head_entropy": 5.00466012454126e-06, "frontier": 2, "sec": 2.6411142349243164}
+{"step": 15, "lambda": 0.05, "reward": 0.520312488079071, "acc": 0.5703125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.5, "head_entropy": 2.943357779727762e-10, "frontier": 2, "sec": 2.830491304397583}
+{"step": 20, "lambda": 0.05, "reward": 0.42656251788139343, "acc": 0.4765625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.625, "head_entropy": 1.7506836095821515e-13, "frontier": 2, "sec": 2.5879077911376953}
+{"step": 25, "lambda": 0.05, "reward": 0.38750001788139343, "acc": 0.4375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.5625, "head_entropy": 1.0301284361657372e-15, "frontier": 2, "sec": 2.7655527591705322}
+{"step": 30, "lambda": 0.05, "reward": 0.637499988079071, "acc": 0.6875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.625, "head_entropy": 6.347077939361059e-17, "frontier": 2, "sec": 2.252772808074951}
+{"step": 35, "lambda": 0.05, "reward": 0.25468751788139343, "acc": 0.3046875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.75, "head_entropy": 5.869625650200756e-18, "frontier": 3, "sec": 2.4495744705200195}
+{"step": 40, "lambda": 0.05, "reward": 0.19999998807907104, "acc": 0.25, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 1.5931318685988083e-18, "frontier": 3, "sec": 2.24568247795105}
+{"step": 45, "lambda": 0.05, "reward": 0.22343751788139343, "acc": 0.2734375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 5.495846409433077e-19, "frontier": 3, "sec": 2.259347677230835}
+VAL 50 {"n": 240, "acc": 0.4166666666666667, "mean_k": 1.0, "frac_k1": 1.0, "score": 0.3666666666666667}
+{"step": 50, "lambda": 0.05, "reward": 0.19218748807907104, "acc": 0.2421875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 4.1214940934823475e-19, "frontier": 3, "sec": 2.4270925521850586}
+{"step": 55, "lambda": 0.05, "reward": 0.31718751788139343, "acc": 0.3671875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.6875, "head_entropy": 3.5191864078609817e-19, "frontier": 3, "sec": 2.1825196743011475}
+{"step": 60, "lambda": 0.05, "reward": 0.09843748807907104, "acc": 0.1484375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 3.3155097256320497e-19, "frontier": 3, "sec": 2.2511959075927734}
+{"step": 65, "lambda": 0.05, "reward": 0.27031251788139343, "acc": 0.3203125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 3.7542561452999497e-19, "frontier": 3, "sec": 2.3966381549835205}
+{"step": 70, "lambda": 0.05, "reward": 0.41875001788139343, "acc": 0.46875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.75, "head_entropy": 6.0070073218511665e-19, "frontier": 3, "sec": 2.0409984588623047}
+{"step": 75, "lambda": 0.05, "reward": 0.14531248807907104, "acc": 0.1953125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 6.286729819719395e-19, "frontier": 3, "sec": 2.1879279613494873}
+{"step": 80, "lambda": 0.05, "reward": 0.23124998807907104, "acc": 0.28125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.625, "head_entropy": 4.463639259289008e-19, "frontier": 3, "sec": 2.1207478046417236}
+{"step": 85, "lambda": 0.05, "reward": 0.33281251788139343, "acc": 0.3828125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 4.528487634373751e-19, "frontier": 3, "sec": 1.2802350521087646}
+{"step": 90, "lambda": 0.05, "reward": 0.13750000298023224, "acc": 0.1875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 1.0, "head_entropy": 6.970493340680096e-19, "frontier": 3, "sec": 1.995124101638794}
+{"step": 95, "lambda": 0.05, "reward": 0.39531251788139343, "acc": 0.4453125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 7.453034320891733e-19, "frontier": 4, "sec": 1.2473187446594238}
+VAL 100 {"n": 240, "acc": 0.43333333333333335, "mean_k": 1.0, "frac_k1": 1.0, "score": 0.38333333333333336}
+{"step": 100, "lambda": 0.05, "reward": 0.23125001788139343, "acc": 0.28125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 9.780363325988907e-19, "frontier": 4, "sec": 2.213599681854248}
+{"step": 105, "lambda": 0.05, "reward": 0.48906251788139343, "acc": 0.5390625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 1.5552412062795917e-18, "frontier": 4, "sec": 1.4433238506317139}
+{"step": 110, "lambda": 0.05, "reward": 0.44218751788139343, "acc": 0.4921875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 1.5660909207841435e-18, "frontier": 4, "sec": 1.797839879989624}
+{"step": 115, "lambda": 0.05, "reward": 0.46562501788139343, "acc": 0.515625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 2.7002051714310976e-18, "frontier": 4, "sec": 2.512362480163574}
+{"step": 120, "lambda": 0.05, "reward": 0.38750001788139343, "acc": 0.4375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 1.0, "head_entropy": 1.682119958897263e-18, "frontier": 4, "sec": 1.4882683753967285}
+{"step": 125, "lambda": 0.05, "reward": 0.29375001788139343, "acc": 0.34375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 2.2860786453224963e-18, "frontier": 4, "sec": 2.399648666381836}
+{"step": 130, "lambda": 0.05, "reward": 0.47343751788139343, "acc": 0.5234375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.75, "head_entropy": 1.0161666705005945e-18, "frontier": 4, "sec": 1.307105541229248}
+{"step": 135, "lambda": 0.05, "reward": 0.44218751788139343, "acc": 0.4921875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.75, "head_entropy": 6.991294348146391e-19, "frontier": 4, "sec": 1.874161720275879}
+{"step": 140, "lambda": 0.05, "reward": 0.31718751788139343, "acc": 0.3671875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 6.167408499370738e-19, "frontier": 4, "sec": 1.667107105255127}
+{"step": 145, "lambda": 0.05, "reward": 0.535937488079071, "acc": 0.5859375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.75, "head_entropy": 6.005107908369592e-19, "frontier": 4, "sec": 1.8798205852508545}
+VAL 150 {"n": 240, "acc": 0.4041666666666667, "mean_k": 1.0, "frac_k1": 1.0, "score": 0.3541666666666667}
+{"step": 150, "lambda": 0.05, "reward": 0.41093751788139343, "acc": 0.4609375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 7.538952020153968e-19, "frontier": 4, "sec": 1.8843028545379639}
+{"step": 155, "lambda": 0.05, "reward": 0.29375001788139343, "acc": 0.34375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 4.478676368849456e-19, "frontier": 4, "sec": 1.0966362953186035}
+{"step": 160, "lambda": 0.05, "reward": 0.590624988079071, "acc": 0.640625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 5.837433745314147e-19, "frontier": 4, "sec": 1.9681065082550049}
+{"step": 165, "lambda": 0.05, "reward": 0.48125001788139343, "acc": 0.53125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 5.804324290333064e-19, "frontier": 4, "sec": 2.183875560760498}
+{"step": 170, "lambda": 0.05, "reward": 0.37968751788139343, "acc": 0.4296875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 4.2963722241913044e-19, "frontier": 4, "sec": 1.8646252155303955}
+{"step": 175, "lambda": 0.05, "reward": 0.43437501788139343, "acc": 0.484375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 9.484141676827542e-19, "frontier": 4, "sec": 2.440080165863037}
+{"step": 180, "lambda": 0.05, "reward": 0.37968751788139343, "acc": 0.4296875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 1.083025921654454e-18, "frontier": 4, "sec": 1.6996996402740479}
+{"step": 185, "lambda": 0.05, "reward": 0.19218751788139343, "acc": 0.2421875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 5.031752073869256e-19, "frontier": 4, "sec": 1.96675705909729}
+{"step": 190, "lambda": 0.05, "reward": 0.41875001788139343, "acc": 0.46875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 6.808600136130632e-19, "frontier": 4, "sec": 2.2169127464294434}
+{"step": 195, "lambda": 0.05, "reward": 0.36406251788139343, "acc": 0.4140625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 4.629457952832919e-19, "frontier": 4, "sec": 2.216749906539917}
+VAL 200 {"n": 240, "acc": 0.42916666666666664, "mean_k": 1.0, "frac_k1": 1.0, "score": 0.37916666666666665}
+{"step": 200, "lambda": 0.05, "reward": 0.45781251788139343, "acc": 0.5078125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 5.8653593627939375e-19, "frontier": 4, "sec": 2.0214264392852783}
+{"step": 205, "lambda": 0.05, "reward": 0.37968751788139343, "acc": 0.4296875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 8.806427431084018e-19, "frontier": 4, "sec": 1.8361530303955078}
+{"step": 210, "lambda": 0.05, "reward": 0.512499988079071, "acc": 0.5625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 1.0, "head_entropy": 7.132692602056205e-19, "frontier": 4, "sec": 1.7613592147827148}
+{"step": 215, "lambda": 0.05, "reward": 0.20781251788139343, "acc": 0.2578125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 7.861049946827523e-19, "frontier": 4, "sec": 1.5284831523895264}
+{"step": 220, "lambda": 0.05, "reward": 0.46562501788139343, "acc": 0.515625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.75, "head_entropy": 9.290746849612644e-19, "frontier": 4, "sec": 2.5966169834136963}
+{"step": 225, "lambda": 0.05, "reward": 0.34843751788139343, "acc": 0.3984375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 6.838415861310106e-19, "frontier": 4, "sec": 2.249488115310669}
+{"step": 230, "lambda": 0.05, "reward": 0.38750001788139343, "acc": 0.4375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 6.579173321432924e-19, "frontier": 4, "sec": 2.2939133644104004}
+{"step": 235, "lambda": 0.05, "reward": 0.40312501788139343, "acc": 0.453125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 1.3294765269488094e-18, "frontier": 4, "sec": 1.6700072288513184}
+{"step": 240, "lambda": 0.05, "reward": 0.38750001788139343, "acc": 0.4375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 1.0, "head_entropy": 9.793258037762843e-19, "frontier": 4, "sec": 1.4756584167480469}
+{"step": 245, "lambda": 0.05, "reward": 0.34062501788139343, "acc": 0.390625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 8.0877470655038055e-19, "frontier": 4, "sec": 1.7074470520019531}
+VAL 250 {"n": 240, "acc": 0.4375, "mean_k": 1.0, "frac_k1": 1.0, "score": 0.3875}
+{"step": 250, "lambda": 0.05, "reward": 0.30937501788139343, "acc": 0.359375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.75, "head_entropy": 1.9541521586105864e-18, "frontier": 4, "sec": 1.922023057937622}
+{"step": 255, "lambda": 0.05, "reward": 0.543749988079071, "acc": 0.59375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.875, "head_entropy": 2.2942842769990223e-18, "frontier": 4, "sec": 1.643782377243042}
+{"step": 260, "lambda": 0.05, "reward": 0.33281251788139343, "acc": 0.3828125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 3.137126727270129e-18, "frontier": 4, "sec": 1.6420791149139404}
+{"step": 265, "lambda": 0.05, "reward": 0.582812488079071, "acc": 0.6328125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 4.290589146035005e-18, "frontier": 4, "sec": 2.2113311290740967}
+{"step": 270, "lambda": 0.05, "reward": 0.34062501788139343, "acc": 0.390625, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 6.56602900790915e-18, "frontier": 4, "sec": 1.8632864952087402}
+{"step": 275, "lambda": 0.05, "reward": 0.38750001788139343, "acc": 0.4375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 1.0, "head_entropy": 3.905164753206228e-18, "frontier": 4, "sec": 1.4621777534484863}
+{"step": 280, "lambda": 0.05, "reward": 0.29375001788139343, "acc": 0.34375, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.8125, "head_entropy": 3.526534408338655e-18, "frontier": 4, "sec": 2.415922164916992}
+{"step": 285, "lambda": 0.05, "reward": 0.44218751788139343, "acc": 0.4921875, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.6875, "head_entropy": 2.8325999779635788e-18, "frontier": 4, "sec": 2.558229923248291}
+{"step": 290, "lambda": 0.05, "reward": 0.27031251788139343, "acc": 0.3203125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 1.258404755127947e-18, "frontier": 4, "sec": 2.2320501804351807}
+{"step": 295, "lambda": 0.05, "reward": 0.520312488079071, "acc": 0.5703125, "mean_k": 1.0, "frac_k1": 1.0, "dead_frac": 0.9375, "head_entropy": 8.485352623430615e-19, "frontier": 4, "sec": 1.6562039852142334}
+TEST policy {
+ "overall": {
+  "n": 2000,
+  "acc": 0.4505,
+  "mean_k": 1.0,
+  "frac_k1": 1.0,
+  "score": 0.4005
+ },
+ "level_1": {
+  "n": 500,
+  "acc": 0.998,
+  "mean_k": 1.0,
+  "frac_k1": 1.0,
+  "score": 0.948
+ },
+ "level_2": {
+  "n": 500,
+  "acc": 0.57,
+  "mean_k": 1.0,
+  "frac_k1": 1.0,
+  "score": 0.5199999999999999
+ },
+ "level_3": {
+  "n": 500,
+  "acc": 0.188,
+  "mean_k": 1.0,
+  "frac_k1": 1.0,
+  "score": 0.138
+ },
+ "level_4": {
+  "n": 500,
+  "acc": 0.046,
+  "mean_k": 1.0,
+  "frac_k1": 1.0,
+  "score": -0.0040000000000000036
+ }
+}

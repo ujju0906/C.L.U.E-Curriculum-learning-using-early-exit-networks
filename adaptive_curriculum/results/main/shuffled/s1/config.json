@@ -1,0 +1,36 @@
+{
+ "data": {
+  "root": "data",
+  "num_workers": 8,
+  "eval_batch_size": 512,
+  "train_subset": null,
+  "test_subset": null
+ },
+ "model": {
+  "exit_emb": 128
+ },
+ "train": {
+  "epochs": 40,
+  "batch_size": 128,
+  "lr": 0.1,
+  "momentum": 0.9,
+  "nesterov": true,
+  "weight_decay": 0.0005
+ },
+ "sampler": {
+  "kind": "shuffled",
+  "uniform_frac": 0.5,
+  "beta": 1.0,
+  "eps": 0.001,
+  "ema_alpha": 0.5,
+  "depth_mode": "agree",
+  "conf_thresh": 0.9
+ },
+ "eval_every": 5,
+ "ckpt_every": 5,
+ "name": "shuffled_s1",
+ "arm": "shuffled",
+ "seed": 1,
+ "sweep": "main",
+ "out_dir": "results/main/shuffled/s1"
+}

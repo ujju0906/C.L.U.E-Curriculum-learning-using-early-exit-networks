@@ -1,0 +1,21 @@
+configs/generated/grid_vit/run_0000.yaml
+configs/generated/grid_vit/run_0001.yaml
+configs/generated/grid_vit/run_0002.yaml
+configs/generated/grid_vit/run_0003.yaml
+configs/generated/grid_vit/run_0004.yaml
+configs/generated/grid_vit/run_0005.yaml
+configs/generated/grid_vit/run_0006.yaml
+configs/generated/grid_vit/run_0007.yaml
+configs/generated/grid_vit/run_0008.yaml
+configs/generated/grid_vit/run_0009.yaml
+configs/generated/grid_vit/run_0010.yaml
+configs/generated/grid_vit/run_0011.yaml
+configs/generated/grid_vit/run_0012.yaml configs/generated/grid_vit/run_0013.yaml
+configs/generated/grid_vit/run_0014.yaml configs/generated/grid_vit/run_0015.yaml
+configs/generated/grid_vit/run_0016.yaml configs/generated/grid_vit/run_0017.yaml
+configs/generated/grid_vit/run_0018.yaml configs/generated/grid_vit/run_0019.yaml
+configs/generated/grid_vit/run_0020.yaml configs/generated/grid_vit/run_0021.yaml
+configs/generated/grid_vit/run_0022.yaml configs/generated/grid_vit/run_0023.yaml
+configs/generated/grid_vit/run_0024.yaml configs/generated/grid_vit/run_0025.yaml configs/generated/grid_vit/run_0026.yaml configs/generated/grid_vit/run_0027.yaml
+configs/generated/grid_vit/run_0028.yaml configs/generated/grid_vit/run_0029.yaml configs/generated/grid_vit/run_0030.yaml configs/generated/grid_vit/run_0031.yaml
+configs/generated/grid_vit/run_0032.yaml configs/generated/grid_vit/run_0033.yaml configs/generated/grid_vit/run_0034.yaml configs/generated/grid_vit/run_0035.yaml

@@ -1,0 +1,19 @@
+# v2: CIFAR-100, strict depth + rank frontier, 5k val split. Expectations pre-registered in EXPECTATIONS.md.
+name: c100_e15
+results_root: results/c100/e15
+seeds: [0, 1, 2]
+runs_per_task: 2
+time: "00:25:00"
+overrides:
+  data: {dataset: cifar100, val_size: 5000, split_seed: 0}
+  train: {epochs: 15}
+  sampler: {depth_mode: strict, frontier: rank}
+arms:
+  shuffled:
+    sampler: {kind: shuffled}
+  uniform_replacement:
+    sampler: {kind: adaptive, uniform_frac: 1.0}
+  adaptive_floor_0.5:
+    sampler: {kind: adaptive, uniform_frac: 0.5}
+  adaptive_floor_0.0:
+    sampler: {kind: adaptive, uniform_frac: 0.0}

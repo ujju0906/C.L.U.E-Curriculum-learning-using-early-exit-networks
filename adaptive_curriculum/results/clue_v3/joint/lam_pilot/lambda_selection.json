@@ -1,0 +1,53 @@
+{
+ "by_lambda": {
+  "0.5": {
+   "gate_cost": 0.6455687731588164,
+   "conf_cost": 0.6455695282514518,
+   "full_depth_acc": 0.712,
+   "collapse": true,
+   "exit_frac_tau05": [
+    0.101,
+    0.2096,
+    0.3684,
+    0.321
+   ]
+  },
+  "1.0": {
+   "gate_cost": 0.6349285178357451,
+   "conf_cost": 0.6254444199465388,
+   "full_depth_acc": 0.715,
+   "collapse": true,
+   "exit_frac_tau05": [
+    0.1748,
+    0.2494,
+    0.5758,
+    0.0
+   ]
+  },
+  "2.0": {
+   "gate_cost": 0.7847264697207116,
+   "conf_cost": 0.6239148424739608,
+   "full_depth_acc": 0.7094,
+   "collapse": true,
+   "exit_frac_tau05": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "4.0": {
+   "gate_cost": 0.7962807726057701,
+   "conf_cost": 0.650280961378929,
+   "full_depth_acc": 0.7058,
+   "collapse": true,
+   "exit_frac_tau05": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "lambda_star": 1.0
+}

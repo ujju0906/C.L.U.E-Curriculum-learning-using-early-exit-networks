@@ -1,0 +1,58 @@
+e15/adaptive_floor_0.0/s0: full 0.6608 target 0.6508 | cost@target oracle 0.351 agree 0.495 global 0.7381214193013181 perexit 0.7045014657572126 | saving 50.21589740300439
+e15/adaptive_floor_0.0/s1: full 0.6610 target 0.6510 | cost@target oracle 0.348 agree 0.499 global 0.7206201734722094 perexit 0.7064709637754633 | saving 50.75146979977516
+e15/adaptive_floor_0.0/s2: full 0.6706 target 0.6606 | cost@target oracle 0.362 agree 0.507 global 0.7525679821181676 perexit 0.7316263578209973 | saving 50.55538620037734
+e15/adaptive_floor_0.5/s0: full 0.6720 target 0.6620 | cost@target oracle 0.352 agree 0.496 global 0.7201282579039543 perexit 0.686504379021108 | saving 48.714977996478495
+e15/adaptive_floor_0.5/s1: full 0.6648 target 0.6548 | cost@target oracle 0.352 agree 0.499 global 0.7537293345008756 perexit 0.7175595538759333 | saving 50.95989954068978
+e15/adaptive_floor_0.5/s2: full 0.6618 target 0.6518 | cost@target oracle 0.357 agree 0.512 global 0.7530587008940917 perexit 0.7095259054290718 | saving 49.66610742855318
+e15/shuffled/s0: full 0.6686 target 0.6586 | cost@target oracle 0.355 agree 0.509 global 0.7342969995391281 perexit 0.7190324396718591 | saving 50.59761451344716
+e15/shuffled/s1: full 0.6768 target 0.6668 | cost@target oracle 0.358 agree 0.512 global 0.7633161725504655 perexit 0.7402426256797862 | saving 51.59885662846429
+e15/shuffled/s2: full 0.6790 target 0.6690 | cost@target oracle 0.360 agree 0.508 global 0.7466755618029312 perexit 0.733254817955572 | saving 50.854796494907504
+e15/uniform_replacement/s0: full 0.6640 target 0.6540 | cost@target oracle 0.357 agree 0.511 global 0.7600820501428703 perexit 0.7298325572863857 | saving 51.08986449512845
+e15/uniform_replacement/s1: full 0.6642 target 0.6542 | cost@target oracle 0.356 agree 0.512 global 0.7689270323532122 perexit 0.7289049702276709 | saving 51.22788572842898
+e15/uniform_replacement/s2: full 0.6624 target 0.6524 | cost@target oracle 0.363 agree 0.523 global 0.7822842038897594 perexit 0.73769695363628 | saving 50.72887344826391
+e40/adaptive_floor_0.0/s0: full 0.7190 target 0.7090 | cost@target oracle 0.335 agree 0.461 global 0.6259117977693797 perexit 0.5925836694626232 | saving 43.52274841416599
+e40/adaptive_floor_0.0/s1: full 0.7288 target 0.7188 | cost@target oracle 0.343 agree 0.465 global 0.6895310288505853 perexit 0.6399727385012443 | saving 46.36610710662248
+e40/adaptive_floor_0.0/s2: full 0.7180 target 0.7080 | cost@target oracle 0.337 agree 0.468 global 0.6285204077795188 perexit 0.613610234676007 | saving 45.01315914438815
+e40/adaptive_floor_0.5/s0: full 0.7204 target 0.7104 | cost@target oracle 0.335 agree 0.471 global 0.6447561176145268 perexit 0.5825056088118721 | saving 42.49934148161382
+e40/adaptive_floor_0.5/s1: full 0.7200 target 0.7100 | cost@target oracle 0.340 agree 0.476 global 0.6260272978154668 perexit 0.5986810526315789 | saving 43.21751064558655
+e40/adaptive_floor_0.5/s2: full 0.7188 target 0.7088 | cost@target oracle 0.342 agree 0.476 global 0.6503871706148033 perexit 0.5900857754631764 | saving 42.117949816900435
+e40/shuffled/s0: full 0.7174 target 0.7074 | cost@target oracle 0.338 agree 0.480 global 0.6243289132638953 perexit 0.5638528574062126 | saving 40.003863474598525
+e40/shuffled/s1: full 0.7282 target 0.7182 | cost@target oracle 0.342 agree 0.474 global 0.6431268190616647 perexit 0.6082224505484377 | saving 43.80371565927053
+e40/shuffled/s2: full 0.7268 target 0.7168 | cost@target oracle 0.344 agree 0.477 global 0.6556249163978246 perexit 0.6089044369066273 | saving 43.55821908679754
+e40/uniform_replacement/s0: full 0.7236 target 0.7136 | cost@target oracle 0.340 agree 0.479 global 0.6265067617291916 perexit 0.5913001181675731 | saving 42.451633513581854
+e40/uniform_replacement/s1: full 0.7178 target 0.7078 | cost@target oracle 0.340 agree 0.479 global 0.6494847281777123 perexit 0.6132715201401052 | saving 44.576438300974196
+e40/uniform_replacement/s2: full 0.7238 target 0.7138 | cost@target oracle 0.341 agree 0.482 global 0.6298247962024149 perexit 0.5808289667250438 | saving 41.232133782251566
+{
+ "reference": "e40/shuffled",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "rule": "negligible if mean oracle saving < 5.0% AND mean acc gain < 1.0 pp",
+ "oracle_rel_saving_pct": [
+  40.003863474598525,
+  43.80371565927053,
+  43.55821908679754
+ ],
+ "oracle_rel_saving_pct_mean": 42.45526607355553,
+ "oracle_acc_gain_pp_same_cost": [
+  10.460000000000003,
+  9.18000000000001,
+  9.320000000000006
+ ],
+ "oracle_acc_gain_pp_mean": 9.653333333333341,
+ "agree_oracle_rel_saving_pct": [
+  14.871965168145744,
+  22.11797252674197,
+  21.66688910370236
+ ],
+ "agree_oracle_rel_saving_pct_mean": 19.552275599530024,
+ "target_acc": [
+  0.7074,
+  0.7182,
+  0.7168
+ ],
+ "negligible": false,
+ "decision": "headroom exists: proceed to Phase 2 (upper bound only; not proof a gate can realise it)"
+}

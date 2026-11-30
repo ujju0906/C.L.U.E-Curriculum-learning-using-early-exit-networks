@@ -1,0 +1,3 @@
+configs/generated/step1_resnet_quick/run_0000.yaml configs/generated/step1_resnet_quick/run_0001.yaml configs/generated/step1_resnet_quick/run_0002.yaml
+configs/generated/step1_resnet_quick/run_0003.yaml configs/generated/step1_resnet_quick/run_0004.yaml configs/generated/step1_resnet_quick/run_0005.yaml
+configs/generated/step1_resnet_quick/run_0006.yaml configs/generated/step1_resnet_quick/run_0007.yaml configs/generated/step1_resnet_quick/run_0008.yaml

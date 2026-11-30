@@ -1,0 +1,1 @@
+configs/generated/smoke_v2/shuffled_s0.yaml configs/generated/smoke_v2/uniform_replacement_s0.yaml configs/generated/smoke_v2/adaptive_floor_0.5_s0.yaml configs/generated/smoke_v2/adaptive_floor_0.0_s0.yaml

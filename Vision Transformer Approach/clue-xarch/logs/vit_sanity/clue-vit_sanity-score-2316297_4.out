@@ -1,0 +1,30 @@
+NVIDIA A100-SXM4-80GB, 595.91.07, 81920 MiB
+2.14.1+cu126 NVIDIA A100-SXM4-80GB
+score task 4: --arch vit_small --seed 0 --ref-epochs 50 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+    [ref vit_small E50] epoch 1/50 loss 1.856 lr 0.000201 (11s, last epoch 10.8s)
+    [ref vit_small E50] epoch 5/50 loss 1.551 lr 0.001 (51s, last epoch 9.7s)
+    [ref vit_small E50] epoch 10/50 loss 1.397 lr 0.0009698 (101s, last epoch 10.1s)
+    [ref vit_small E50] epoch 15/50 loss 1.149 lr 0.000883 (150s, last epoch 10.2s)
+    [ref vit_small E50] epoch 20/50 loss 1.193 lr 0.00075 (200s, last epoch 10.1s)
+    [ref vit_small E50] epoch 25/50 loss 1.023 lr 0.0005868 (249s, last epoch 9.7s)
+    [ref vit_small E50] epoch 30/50 loss 0.994 lr 0.0004132 (298s, last epoch 9.1s)
+    [ref vit_small E50] epoch 35/50 loss 0.876 lr 0.00025 (349s, last epoch 10.1s)
+    [ref vit_small E50] epoch 40/50 loss 0.910 lr 0.000117 (398s, last epoch 9.8s)
+    [ref vit_small E50] epoch 45/50 loss 0.808 lr 3.015e-05 (446s, last epoch 9.7s)
+    [ref vit_small E50] epoch 50/50 loss 0.794 lr 0 (495s, last epoch 9.9s)
+  fold done in 498s  held-out per-exit acc 75.1 77.8 77.8 77.7
+    [ref vit_small E50] epoch 1/50 loss 1.955 lr 0.000201 (10s, last epoch 10.4s)
+    [ref vit_small E50] epoch 5/50 loss 1.617 lr 0.001 (51s, last epoch 10.1s)
+    [ref vit_small E50] epoch 10/50 loss 1.302 lr 0.0009698 (101s, last epoch 10.0s)
+    [ref vit_small E50] epoch 15/50 loss 1.080 lr 0.000883 (150s, last epoch 10.1s)
+    [ref vit_small E50] epoch 20/50 loss 1.203 lr 0.00075 (200s, last epoch 10.1s)
+    [ref vit_small E50] epoch 25/50 loss 1.128 lr 0.0005868 (250s, last epoch 10.0s)
+    [ref vit_small E50] epoch 30/50 loss 0.972 lr 0.0004132 (300s, last epoch 10.1s)
+    [ref vit_small E50] epoch 35/50 loss 1.000 lr 0.00025 (350s, last epoch 10.1s)
+    [ref vit_small E50] epoch 40/50 loss 0.903 lr 0.000117 (398s, last epoch 10.5s)
+    [ref vit_small E50] epoch 45/50 loss 0.834 lr 3.015e-05 (451s, last epoch 10.5s)
+    [ref vit_small E50] epoch 50/50 loss 0.840 lr 0 (501s, last epoch 8.7s)
+  fold done in 504s  held-out per-exit acc 75.0 77.3 77.5 77.6
+difficulty percentiles: {1: 0.0194, 10: 0.0341, 25: 0.0497, 50: 0.1069, 75: 0.7293, 90: 2.5509, 99: 5.035}
+fraction with loss < 0.01: 0.0%
+held-out final-exit acc 77.66%  prediction-depth hist (1..4, never) [35149, 2710, 618, 352, 11171]  spearman(pd, loss) 0.773

@@ -1,0 +1,18 @@
+# Local CPU smoke test: every arm, tiny subset, 2 epochs.
+name: smoke
+results_root: results/smoke
+seeds: [0]
+runs_per_task: 3
+time: "00:20:00"
+overrides:
+  data: {train_subset: 1000, test_subset: 256, num_workers: 0, eval_batch_size: 256}
+  train: {epochs: 2, batch_size: 64}
+  eval_every: 1
+  ckpt_every: 1
+arms:
+  shuffled:
+    sampler: {kind: shuffled}
+  adaptive_floor_0.5:
+    sampler: {kind: adaptive, uniform_frac: 0.5}
+  adaptive_floor_0.0:
+    sampler: {kind: adaptive, uniform_frac: 0.0, depth_mode: conf}

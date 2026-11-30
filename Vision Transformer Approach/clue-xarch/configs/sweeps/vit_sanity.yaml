@@ -1,0 +1,11 @@
+# Spec 8 step 3 (sanity only): ViT baseline at the largest budget + ViT reference-scorer sweep.
+name: vit_sanity
+base: {dataset: cifar10, arch: vit_small, score_seed: 0,
+       data_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data, results_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results,
+       cache_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache, num_workers: 8}
+extra_runs: [{arm: baseline, budget: 100, seed: 0}]
+scoring: [{arch: vit_small, seed: 0, ref_epochs: [5, 10, 20, 30, 50]}]
+score_dependency: false   # baseline does not need difficulty scores
+slurm: {partition: "gpu-highvram,gpu-preempt-highvram", gres: "gpu:1", constraint: "l40s|a40|a100|h100", exclude: gpu010, cpus: 8, mem: 32G, account: pi_bashima_umass_edu,
+        venv: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue, code_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch, runs_per_task: 1, time: "03:00:00",
+        score_time: "01:30:00"}

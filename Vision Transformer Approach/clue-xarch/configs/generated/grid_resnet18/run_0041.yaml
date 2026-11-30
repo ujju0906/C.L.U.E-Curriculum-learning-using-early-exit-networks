@@ -1,0 +1,11 @@
+dataset: cifar10
+arch: resnet18
+ref_epochs: 4
+score_seed: 0
+data_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data
+results_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results
+cache_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache
+num_workers: 8
+arm: perexit_sigma1
+budget: 12
+seed: 2

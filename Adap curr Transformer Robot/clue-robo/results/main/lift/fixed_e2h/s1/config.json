@@ -1,0 +1,84 @@
+{
+ "task": "lift",
+ "dataset_type": "mh",
+ "hdf5_name": "low_dim_v15.hdf5",
+ "data_root": "data",
+ "cache_root": "cache",
+ "obs_keys": [
+  "robot0_eef_pos",
+  "robot0_eef_quat",
+  "robot0_gripper_qpos",
+  "object"
+ ],
+ "T_obs": 2,
+ "H": 8,
+ "n_act": 4,
+ "max_demos": null,
+ "model": {
+  "d": 256,
+  "n_blocks": 4,
+  "heads": 8,
+  "mlp_ratio": 4,
+  "dropout": 0.1
+ },
+ "train": {
+  "batch_size": 256,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "warmup_steps": 1000,
+  "grad_clip": null,
+  "amp": "bf16",
+  "robomimic_epochs": {
+   "lift": 2000,
+   "can": 2000,
+   "square": 3000
+  },
+  "robomimic_samples_per_epoch": 10000,
+  "budget_scale": 0.1,
+  "val_every_epochs": 2,
+  "ckpt_every_epochs": 5
+ },
+ "depth": {
+  "tau_train": 0.05,
+  "refresh_every": 50,
+  "refresh_every_frac": 0.025
+ },
+ "sampler": {
+  "kind": "fixed_e2h",
+  "floor": 0.5,
+  "warmup_frac": 0.1,
+  "eps": 0.001
+ },
+ "e2h": {
+  "ref_frac": 0.25,
+  "lambda0": 0.25,
+  "grow_frac": 0.5
+ },
+ "eval": {
+  "horizon": {
+   "lift": 500,
+   "can": 500,
+   "square": 500
+  },
+  "periodic_every_frac": 0.1,
+  "periodic_rollouts": 50,
+  "final_rollouts": 200,
+  "taus": [
+   0,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.4,
+   Infinity
+  ],
+  "n_envs": 8,
+  "seed_base": 100000,
+  "record_traces": 5
+ },
+ "arm": "fixed_e2h",
+ "seed": 1,
+ "grid": "main",
+ "name": "main/lift/fixed_e2h/s1",
+ "out_dir": "results/main/lift/fixed_e2h/s1"
+}

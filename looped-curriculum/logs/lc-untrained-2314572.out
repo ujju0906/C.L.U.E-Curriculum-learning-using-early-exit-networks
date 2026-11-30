@@ -1,0 +1,5 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+1 {"n": 2000, "acc": 0.326, "mean_k": 1.0, "frac_k1": 1.0, "score": 0.276}
+2 {"n": 2000, "acc": 0.483, "mean_k": 2.0, "frac_k1": 0.0, "score": 0.383}
+3 {"n": 2000, "acc": 0.5375, "mean_k": 3.0, "frac_k1": 0.0, "score": 0.38749999999999996}
+4 {"n": 2000, "acc": 0.532, "mean_k": 4.0, "frac_k1": 0.0, "score": 0.332}

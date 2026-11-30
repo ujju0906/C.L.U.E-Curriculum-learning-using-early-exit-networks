@@ -1,0 +1,3 @@
+budget,arm,seed,backbone_unchanged,cum_macs_match_v2,subset,test_hist_exit4,test_fp32_maxdiff,val_hist_exit4,val_fp32_maxdiff,determinism_max_abs_logit_diff,train_fp32_exit_acc
+e40,adaptive_floor_0.0,0,True,True,300,0.7242000102996826,0.051666645208994555,0.7188000082969666,0.03946669260660807,0.0,"[0.63, 0.8033, 0.9067, 0.9167]"
+e40,adaptive_floor_0.0,1,True,True,300,0.7269999980926514,0.05806664387385052,0.7296000123023987,0.06853333075841272,0.0,"[0.6, 0.81, 0.9033, 0.9067]"

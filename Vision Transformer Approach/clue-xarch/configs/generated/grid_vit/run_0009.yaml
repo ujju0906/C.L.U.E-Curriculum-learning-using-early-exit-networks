@@ -1,0 +1,11 @@
+dataset: cifar10
+arch: vit_small
+ref_epochs: 30
+score_seed: 0
+data_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data
+results_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results
+cache_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache
+num_workers: 8
+arm: random_pacing
+budget: 100
+seed: 0

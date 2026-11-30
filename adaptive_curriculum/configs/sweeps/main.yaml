@@ -1,0 +1,14 @@
+name: main
+results_root: results/main
+seeds: [0, 1, 2]
+runs_per_task: 1
+time: "00:20:00"
+overrides:
+  train: {epochs: 40}   # cut from 100 to fit a 1-hour results deadline (9.5 s/epoch on L40S)
+arms:
+  shuffled:
+    sampler: {kind: shuffled}
+  adaptive_floor_0.5:
+    sampler: {kind: adaptive, uniform_frac: 0.5}
+  adaptive_floor_0.0:
+    sampler: {kind: adaptive, uniform_frac: 0.0}

@@ -1,0 +1,9 @@
+# Phases 1-2: shuffled arm only (sanity vs the BC-RNN baseline, tau sweep, then Gate 0 depth analysis).
+# Separate results root so these never collide with the main grid.
+name: gate0
+results_root: results/gate0
+tasks: [lift, can, square]
+seeds: [0]
+overrides: {}
+arms:
+  shuffled: {sampler: {kind: shuffled}}

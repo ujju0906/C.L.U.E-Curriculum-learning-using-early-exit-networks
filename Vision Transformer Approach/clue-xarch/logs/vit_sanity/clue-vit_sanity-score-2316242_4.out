@@ -1,0 +1,33 @@
+NVIDIA A40, 580.178.04, 46068 MiB
+2.14.1+cu126 NVIDIA A40
+score task 4: --arch vit_small --seed 0 --ref-epochs 50 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/src/clue/scoring.py", line 160, in <module>
+    main()
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/src/clue/scoring.py", line 156, in main
+    get_difficulty(c, a.arch, a.seed, E)
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/src/clue/scoring.py", line 129, in get_difficulty
+    diff, exc, pd, meta = compute_difficulty(c, arch, seed, ref_epochs, datasets)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/src/clue/scoring.py", line 82, in compute_difficulty
+    ref, amp, times = train_reference(c, arch, rec, trainset, tr, ref_epochs, seed, dev)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/src/clue/scoring.py", line 33, in train_reference
+    model = make_model(arch, num_classes(c["dataset"])).to(dev)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1388, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue/lib/python3.12/site-packages/torch/nn/modules/module.py", line 966, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1374, in convert
+    return t.to(
+           ^^^^^
+torch.AcceleratorError: CUDA error: CUDA-capable device(s) is/are busy or unavailable
+Search for `cudaErrorDevicesUnavailable' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+

@@ -1,0 +1,6 @@
+configs/generated/vit_perexit/run_0000.yaml
+configs/generated/vit_perexit/run_0001.yaml
+configs/generated/vit_perexit/run_0002.yaml
+configs/generated/vit_perexit/run_0003.yaml configs/generated/vit_perexit/run_0004.yaml
+configs/generated/vit_perexit/run_0005.yaml configs/generated/vit_perexit/run_0006.yaml configs/generated/vit_perexit/run_0007.yaml
+configs/generated/vit_perexit/run_0008.yaml

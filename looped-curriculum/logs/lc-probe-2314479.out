@@ -1,0 +1,19 @@
+name, memory.total [MiB]
+NVIDIA L40S, 46068 MiB
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+== countdown (n=150/level, 48s for 1800 greedy generations)
+k  L2      L3      L4      all
+1  0.627   0.147   0.027   0.267
+2  0.740   0.180   0.033   0.318
+3  0.800   0.193   0.040   0.344
+4  0.773   0.187   0.040   0.333
+sample k=4 answers: [(2, '3*16', True), (2, '19+20', True), (2, '2+6', True), (2, '18*16', True), (2, '21+10', True), (2, '3*13-2', False)]
+
+== arith (n=150/level, 47s for 2400 greedy generations)
+k  L1      L2      L3      L4      all
+1  0.987   0.260   0.047   0.007   0.325
+2  1.000   0.580   0.193   0.060   0.458
+3  1.000   0.687   0.280   0.067   0.508
+4  1.000   0.693   0.307   0.060   0.515
+sample k=4 answers: [(1, '24', True), (1, '27', True), (1, '160', True), (1, '4', True), (1, '28', True), (1, '30', True)]

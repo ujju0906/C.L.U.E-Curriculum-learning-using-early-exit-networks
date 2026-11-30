@@ -1,0 +1,2 @@
+--arch resnet18 --seed 0 --ref-epochs 4 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+--arch resnet18 --seed 0 --ref-epochs 6 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8

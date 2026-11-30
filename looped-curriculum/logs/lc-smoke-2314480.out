@@ -1,0 +1,14 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ukonanurvina_umass_edu/looped-curriculum/src/lc/rl/grpo.py", line 199, in <module>
+    train(cfg, a.out)
+  File "/home/ukonanurvina_umass_edu/looped-curriculum/src/lc/rl/grpo.py", line 117, in train
+    head_loss = -(adv.cuda() * dist.log_prob(kidx)).sum() / n_roll
+                               ^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/torch/distributions/categorical.py", line 139, in log_prob
+    self._validate_sample(value)
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/torch/distributions/distribution.py", line 301, in _validate_sample
+    raise ValueError(
+ValueError: Value is not broadcastable with batch_shape+event_shape: torch.Size([16, 8]) vs torch.Size([16]).

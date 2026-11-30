@@ -1,0 +1,5 @@
+# One line per trained model:  <name> <dataset> <checkpoint_path>
+# Name format: <dataset>_<method>_s<seed>   (the _s<seed> suffix is used to group seeds)
+# AGENT: replace the examples below with the real checkpoint paths from the repo.
+c100_shuffled_s0    cifar100   checkpoints/c100_shuffled_s0.pt
+c100_curriculum_s0  cifar100   checkpoints/c100_curriculum_s0.pt

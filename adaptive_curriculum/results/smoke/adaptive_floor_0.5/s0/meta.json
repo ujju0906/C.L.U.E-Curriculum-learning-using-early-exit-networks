@@ -1,0 +1,19 @@
+{
+ "host": "server1",
+ "python": "3.11.0",
+ "torch": "2.1.1",
+ "code_sha1": "aac4719f2373",
+ "slurm_job_id": null,
+ "slurm_array_job_id": null,
+ "slurm_array_task_id": null,
+ "gpu": null,
+ "torchvision": "0.16.1",
+ "N_train": 1000,
+ "cum_macs": [
+  161154304,
+  299567616,
+  435883776,
+  570106624
+ ],
+ "plain_macs": 555422720
+}

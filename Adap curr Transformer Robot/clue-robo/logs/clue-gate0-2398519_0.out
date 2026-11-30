@@ -1,0 +1,6 @@
+NVIDIA L40S, 580.178.04, 46068 MiB
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+torch.AcceleratorError: CUDA error: CUDA-capable device(s) is/are busy or unavailable
+Search for `cudaErrorDevicesUnavailable' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+

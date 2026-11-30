@@ -1,0 +1,9 @@
+comparison,n_backbones,mean,ci_lo,ci_hi,p,per_backbone
+cost@target A_bce_lam0.0 - confidence threshold,1,-0.03872934943312745,,,,"{""0"": -0.0387}"
+cost@target A_bce_lam0.1 - confidence threshold,1,-0.03872934943312745,,,,"{""0"": -0.0387}"
+cost@target A_bce_lam0.3 - confidence threshold,1,-0.03872934943312745,,,,"{""0"": -0.0387}"
+cost@target A_bce_lam0.5 - confidence threshold,1,-0.03872934943312745,,,,"{""0"": -0.0387}"
+cost@target A_lam0.0 - confidence threshold,1,0.07396968236703827,,,,"{""0"": 0.074}"
+cost@target A_lam0.1 - confidence threshold,1,0.013734841552216714,,,,"{""0"": 0.0137}"
+cost@target A_lam0.3 - confidence threshold,1,-0.03872934943312745,,,,"{""0"": -0.0387}"
+cost@target A_lam0.5 - confidence threshold,1,-0.038631178173103464,,,,"{""0"": -0.0386}"

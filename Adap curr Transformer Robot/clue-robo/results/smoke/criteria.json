@@ -1,0 +1,99 @@
+{
+ "lift": {
+  "strong_A_point": true,
+  "strong_A_ci": true,
+  "strong_A_candidates": [
+   {
+    "cond": "tau_inf",
+    "blocks_frac": 0.25,
+    "success": 0.0,
+    "vs_shuffled_full": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0
+    }
+   }
+  ],
+  "strong_B": {
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0
+  },
+  "strong_B_point": false,
+  "strong_B_ci": false,
+  "weak_vs": {
+   "uniform_wr": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0
+   },
+   "fixed_e2h": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0
+   }
+  },
+  "weak_point": false,
+  "weak_ci": false,
+  "fail": true,
+  "floor_ge_nofloor_deep": {
+   "pass_point": true,
+   "detail": {
+    "exit_3": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0
+    },
+    "exit_4": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0
+    }
+   }
+  },
+  "means_full_depth": {
+   "shuffled": {
+    "mean": 0.0,
+    "ci95": NaN
+   },
+   "uniform_wr": {
+    "mean": 0.0,
+    "ci95": NaN
+   },
+   "fixed_e2h": {
+    "mean": 0.0,
+    "ci95": NaN
+   },
+   "adaptive_f05": {
+    "mean": 0.0,
+    "ci95": NaN
+   },
+   "adaptive_f00": {
+    "mean": 0.0,
+    "ci95": NaN
+   }
+  },
+  "e2h_worst_or_near": false,
+  "shuffled_full": 0.0,
+  "depth_rises_at_grasp": true,
+  "gate0_verdict": "FAIL"
+ }
+}

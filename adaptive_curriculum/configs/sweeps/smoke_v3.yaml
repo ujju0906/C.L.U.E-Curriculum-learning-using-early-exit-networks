@@ -1,0 +1,25 @@
+# v3: CIFAR-100, 40 epochs. Fixes the v2 confounds: systematic resampling (no with-replacement noise; uniform weights
+# reduce exactly to a permutation), depth refreshed by a clean eval pass once per epoch for every sample (no stale
+# depths, no per-draw rich-get-richer), and a permuted-weights control. Expectations pre-registered in EXPECTATIONS_v3.md.
+name: smoke_v3
+results_root: results/smoke_v3
+seeds: [0]
+runs_per_task: 5
+time: "00:30:00"
+overrides:
+  data: {dataset: cifar100, val_size: 5000, split_seed: 0, train_subset: 1000, test_subset: 256, num_workers: 0, eval_batch_size: 256}
+  train: {epochs: 3, batch_size: 64}
+  eval_every: 1
+  ckpt_every: 1
+  sampler: {depth_mode: strict, frontier: rank, depth_source: refresh}
+arms:
+  shuffled:
+    sampler: {kind: shuffled}
+  adaptive_rep_0.5:                 # v2 sampler (with replacement) + refreshed depth: isolates the depth fix
+    sampler: {kind: adaptive, uniform_frac: 0.5}
+  adaptive_sys_0.5:                 # main v3 arm
+    sampler: {kind: systematic, uniform_frac: 0.5}
+  adaptive_sys_0.0:
+    sampler: {kind: systematic, uniform_frac: 0.0}
+  permuted_sys_0.5:                 # control: same repeat structure as adaptive_sys_0.5, random samples
+    sampler: {kind: systematic, uniform_frac: 0.5, permute_weights: true}

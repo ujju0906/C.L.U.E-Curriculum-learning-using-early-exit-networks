@@ -1,0 +1,15 @@
+# One short GPU job: 3 epochs of shuffled and adaptive_0.0, to measure s/epoch and check the env on Unity.
+name: timing
+results_root: results/timing
+seeds: [0]
+runs_per_task: 2
+time: "00:30:00"
+overrides:
+  train: {epochs: 3}
+  eval_every: 1
+  ckpt_every: 1
+arms:
+  shuffled:
+    sampler: {kind: shuffled}
+  adaptive_floor_0.0:
+    sampler: {kind: adaptive, uniform_frac: 0.0}

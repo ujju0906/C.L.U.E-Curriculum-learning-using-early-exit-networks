@@ -1,0 +1,14 @@
+# Phase-4 follow-up (approved by Ujwal 2026-11-29): more seeds on Square for the two arms whose difference matters,
+# to test the +5 pt matched-compute trend of adaptive_f05 over shuffled. Same frozen recipe as main_grid.yaml.
+# Separate results root so the pre-registered 3-seed table in results/main is untouched; the analysis pools
+# seeds 0-2 from results/main with seeds 3-9 from here.
+name: square_seeds
+results_root: results/square_seeds
+tasks: [square]
+seeds: [3, 4, 5, 6, 7, 8, 9]
+overrides:
+  train: {budget_scale: 0.10, val_every_epochs: 2, ckpt_every_epochs: 5}
+  depth: {tau_train: 0.05, refresh_every_frac: 0.025}
+arms:
+  shuffled:     {sampler: {kind: shuffled}}
+  adaptive_f05: {sampler: {kind: adaptive, floor: 0.5}}

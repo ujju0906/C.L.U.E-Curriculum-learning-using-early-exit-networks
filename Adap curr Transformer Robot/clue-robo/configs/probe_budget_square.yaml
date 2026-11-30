@@ -1,0 +1,10 @@
+# Phase-1 tuning probe, Square (shuffled arm only): same two budgets as the Can probe.
+# Separate yaml so the queued Can b025 job's array index is untouched.
+name: probe_budget
+results_root: results/probe_budget
+tasks: [square]
+seeds: [0]
+overrides: {}
+arms:
+  shuffled_b025: {sampler: {kind: shuffled}, train: {budget_scale: 0.25}}
+  shuffled_b010: {sampler: {kind: shuffled}, train: {budget_scale: 0.10}}

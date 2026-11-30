@@ -1,0 +1,12 @@
+configs/generated/clue_v3_joint_pilot/A_s0.yaml
+configs/generated/clue_v3_joint_pilot/B_s0.yaml
+configs/generated/clue_v3_joint_pilot/C_s0.yaml
+configs/generated/clue_v3_joint_pilot/D_s0.yaml
+configs/generated/clue_v3_joint_pilot/A_s1.yaml
+configs/generated/clue_v3_joint_pilot/B_s1.yaml
+configs/generated/clue_v3_joint_pilot/C_s1.yaml
+configs/generated/clue_v3_joint_pilot/D_s1.yaml
+configs/generated/clue_v3_joint_pilot/A_s2.yaml
+configs/generated/clue_v3_joint_pilot/B_s2.yaml
+configs/generated/clue_v3_joint_pilot/C_s2.yaml
+configs/generated/clue_v3_joint_pilot/D_s2.yaml

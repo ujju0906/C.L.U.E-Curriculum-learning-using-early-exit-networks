@@ -1,0 +1,1 @@
+configs/generated/vit_sanity/run_0000.yaml

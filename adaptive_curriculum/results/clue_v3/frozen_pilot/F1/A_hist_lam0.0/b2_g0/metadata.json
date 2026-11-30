@@ -1,0 +1,34 @@
+{
+ "host": "cpu087",
+ "python": "3.12.3",
+ "torch": "2.14.1+cu126",
+ "numpy": "2.5.4",
+ "code_sha1": "bd284cecdb39",
+ "slurm_job_id": "2398604",
+ "gpu": null,
+ "torchvision": "0.29.1+cu126",
+ "n_gate_train": 2500,
+ "n_select": 2500,
+ "gate_macs": 2304,
+ "gate_macs_per_gate": [
+  768,
+  768,
+  768
+ ],
+ "curriculum_diag": {},
+ "gate_train_source": "val_half",
+ "G_ids_head": [
+  39,
+  66,
+  70,
+  72,
+  86
+ ],
+ "V_ids_head": [
+  1,
+  11,
+  23,
+  44,
+  53
+ ]
+}

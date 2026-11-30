@@ -1,0 +1,83 @@
+{
+ "task": "lift",
+ "dataset_type": "mh",
+ "hdf5_name": "low_dim_v15.hdf5",
+ "data_root": "data",
+ "cache_root": "cache",
+ "obs_keys": [
+  "robot0_eef_pos",
+  "robot0_eef_quat",
+  "robot0_gripper_qpos",
+  "object"
+ ],
+ "T_obs": 2,
+ "H": 8,
+ "n_act": 4,
+ "max_demos": 12,
+ "model": {
+  "d": 64,
+  "n_blocks": 4,
+  "heads": 4,
+  "mlp_ratio": 4,
+  "dropout": 0.1
+ },
+ "train": {
+  "batch_size": 256,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "warmup_steps": 20,
+  "grad_clip": null,
+  "amp": "bf16",
+  "robomimic_epochs": {
+   "lift": 2000,
+   "can": 2000,
+   "square": 3000
+  },
+  "robomimic_samples_per_epoch": 10000,
+  "budget_scale": 0.0006,
+  "val_every_epochs": 2,
+  "ckpt_every_epochs": 2
+ },
+ "depth": {
+  "tau_train": 0.1,
+  "refresh_every": 3
+ },
+ "sampler": {
+  "kind": "uniform_wr",
+  "floor": 0.5,
+  "warmup_frac": 0.1,
+  "eps": 0.001
+ },
+ "e2h": {
+  "ref_frac": 0.25,
+  "lambda0": 0.25,
+  "grow_frac": 0.5
+ },
+ "eval": {
+  "horizon": {
+   "lift": 30,
+   "can": 30,
+   "square": 30
+  },
+  "periodic_every_frac": 0.5,
+  "periodic_rollouts": 2,
+  "final_rollouts": 2,
+  "taus": [
+   0,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.4,
+   Infinity
+  ],
+  "n_envs": 2,
+  "seed_base": 100000,
+  "record_traces": 5
+ },
+ "arm": "uniform_wr",
+ "seed": 0,
+ "grid": "smoke",
+ "name": "smoke/lift/uniform_wr/s0",
+ "out_dir": "results/smoke/lift/uniform_wr/s0"
+}

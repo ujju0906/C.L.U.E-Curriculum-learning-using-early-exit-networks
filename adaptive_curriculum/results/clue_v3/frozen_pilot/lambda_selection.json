@@ -1,0 +1,10 @@
+{
+ "A_mean_cost_at_target_by_lambda": {
+  "0.0": 0.7165127990905459,
+  "0.1": 0.6097533571757765,
+  "0.3": 0.584023450517713,
+  "0.5": 0.585085706332381
+ },
+ "lambda_star": 0.3,
+ "rule": "argmin mean cost@target of arm A on V over backbones 0-2 (ties -> smaller lambda)"
+}

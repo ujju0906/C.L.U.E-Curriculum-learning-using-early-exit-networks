@@ -1,0 +1,44 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"step": 0, "lambda": 0.0, "reward": 0.8984375, "acc": 0.8984375, "mean_k": 2.3828125, "frac_k1": 0.3046875, "dead_frac": 0.375, "head_entropy": 1.3862943649291992, "frontier": 1, "sec": 12.032269477844238}
+{"step": 5, "lambda": 0.03333333333333334, "reward": 0.48645830154418945, "acc": 0.5703125, "mean_k": 2.515625, "frac_k1": 0.203125, "dead_frac": 0.0, "head_entropy": 1.3747472763061523, "frontier": 3, "sec": 11.242769718170166}
+VAL 6 {"n": 40, "acc": 0.525, "mean_k": 3.0, "frac_k1": 0.0, "score": 0.375}
+{"step": 10, "lambda": 0.05, "reward": 0.3472656309604645, "acc": 0.46875, "mean_k": 2.4296875, "frac_k1": 0.2734375, "dead_frac": 0.0, "head_entropy": 1.383033275604248, "frontier": 4, "sec": 12.204053163528442}
+TEST policy {
+ "overall": {
+  "n": 80,
+  "acc": 0.5125,
+  "mean_k": 2.0,
+  "frac_k1": 0.0,
+  "score": 0.4125
+ },
+ "level_1": {
+  "n": 20,
+  "acc": 1.0,
+  "mean_k": 2.0,
+  "frac_k1": 0.0,
+  "score": 0.9
+ },
+ "level_2": {
+  "n": 20,
+  "acc": 0.8,
+  "mean_k": 2.0,
+  "frac_k1": 0.0,
+  "score": 0.7000000000000001
+ },
+ "level_3": {
+  "n": 20,
+  "acc": 0.25,
+  "mean_k": 2.0,
+  "frac_k1": 0.0,
+  "score": 0.15
+ },
+ "level_4": {
+  "n": 20,
+  "acc": 0.0,
+  "mean_k": 2.0,
+  "frac_k1": 0.0,
+  "score": -0.1
+ }
+}
+memory.used [MiB]
+0 MiB

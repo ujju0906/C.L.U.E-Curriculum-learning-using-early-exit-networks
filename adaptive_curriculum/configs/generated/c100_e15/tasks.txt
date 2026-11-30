@@ -1,0 +1,6 @@
+configs/generated/c100_e15/shuffled_s0.yaml configs/generated/c100_e15/uniform_replacement_s0.yaml
+configs/generated/c100_e15/adaptive_floor_0.5_s0.yaml configs/generated/c100_e15/adaptive_floor_0.0_s0.yaml
+configs/generated/c100_e15/shuffled_s1.yaml configs/generated/c100_e15/uniform_replacement_s1.yaml
+configs/generated/c100_e15/adaptive_floor_0.5_s1.yaml configs/generated/c100_e15/adaptive_floor_0.0_s1.yaml
+configs/generated/c100_e15/shuffled_s2.yaml configs/generated/c100_e15/uniform_replacement_s2.yaml
+configs/generated/c100_e15/adaptive_floor_0.5_s2.yaml configs/generated/c100_e15/adaptive_floor_0.0_s2.yaml

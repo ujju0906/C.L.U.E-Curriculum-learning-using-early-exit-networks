@@ -1,0 +1,19 @@
+# Local CPU smoke test of every code path: tiny data, tiny budget, few short rollouts.
+name: smoke
+results_root: results/smoke
+tasks: [lift]
+seeds: [0]
+overrides:
+  max_demos: 12
+  model: {d: 64, n_blocks: 4, heads: 4, mlp_ratio: 4, dropout: 0.1}
+  train: {budget_scale: 0.0006, val_every_epochs: 2, ckpt_every_epochs: 2, warmup_steps: 20}
+  depth: {refresh_every: 3}
+  e2h: {ref_frac: 0.25, lambda0: 0.25, grow_frac: 0.5}
+  eval: {periodic_every_frac: 0.5, periodic_rollouts: 2, final_rollouts: 2, n_envs: 2,
+         horizon: {lift: 30, can: 30, square: 30}}
+arms:
+  shuffled:     {sampler: {kind: shuffled}}
+  uniform_wr:   {sampler: {kind: uniform_wr}}
+  fixed_e2h:    {sampler: {kind: fixed_e2h}}
+  adaptive_f05: {sampler: {kind: adaptive, floor: 0.5}}
+  adaptive_f00: {sampler: {kind: adaptive, floor: 0.0}}

@@ -1,0 +1,13 @@
+# Spec 8 step 2: full ResNet-18 grid. 4 arms x {6,12,24,40} x 3 seeds = 48 runs. ref_epochs 6 (friend's
+# full-run setting). Difficulty scored once with seed 0 (as in the friend's notebook), cached by step 1.
+# Difficulty caches already exist on Unity (cache/), so there is no scoring pre-step; a missing cache is
+# computed by the first train task under a file lock. sec_per_epoch = slow-node values (sets -t only).
+# Launched 2026-11-28 (user approved). ref_epochs 4 per NOTES spec-issue 4.
+name: grid_resnet18
+base: {dataset: cifar10, arch: resnet18, ref_epochs: 4, score_seed: 0,
+       data_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data, results_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results,
+       cache_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache, num_workers: 8}
+grid: {arm: [baseline, curriculum, anti, random_pacing, perexit_sigma1], budget: [6, 12, 24, 40], seed: [0, 1, 2]}
+slurm: {partition: "gpu-highvram,gpu-preempt-highvram", gres: "gpu:1", constraint: "l40s|a40|a100|h100", exclude: gpu010, cpus: 8, mem: 32G, account: pi_bashima_umass_edu,
+        venv: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue, code_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch, epochs_per_task: 100, max_parallel: 12,
+        sec_per_epoch: {resnet18: 12.5}, score_time: "00:30:00"}

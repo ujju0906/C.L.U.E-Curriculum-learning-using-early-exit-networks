@@ -1,0 +1,10 @@
+# Spec 7: one shared budget (50 epochs) for every architecture. ViT b50 is already in grid_vit, so this
+# only adds ResNet-18 at 50 epochs: 4 arms x 3 seeds = 12 runs. Launched 2026-11-28 with ref_epochs 4.
+name: shared_b50
+base: {dataset: cifar10, arch: resnet18, ref_epochs: 4, score_seed: 0,
+       data_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data, results_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results,
+       cache_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache, num_workers: 8}
+grid: {arm: [baseline, curriculum, anti, random_pacing], budget: [50], seed: [0, 1, 2]}
+slurm: {partition: "gpu-highvram,gpu-preempt-highvram", gres: "gpu:1", constraint: "l40s|a40|a100|h100", exclude: gpu010, cpus: 8, mem: 32G, account: pi_bashima_umass_edu,
+        venv: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue, code_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch, epochs_per_task: 100, max_parallel: 12,
+        sec_per_epoch: {resnet18: 12.5}, score_time: "00:30:00"}

@@ -1,0 +1,24 @@
+# Python 3.10 (Unity: module load python/3.10.14). Built by slurm/build_venv.sbatch into venvs/clue-robo.
+torch            # cu126 wheel index on Unity (2.14.1 at build time); 2.1 works for CPU smoke tests
+torchvision      # robomimic.models imports it
+robosuite==1.5.1 # matches the v1.5 datasets' env_version
+mujoco==3.3.0    # mujoco 4.x breaks robosuite 1.5.1 (joint-type assert in setup_references)
+# robomimic v0.5.0 from GitHub, installed with --no-deps (skips egl_probe):
+#   pip install --no-deps "robomimic @ https://github.com/ARISE-Initiative/robomimic/archive/refs/tags/v0.5.0.tar.gz"
+huggingface_hub==0.23.4
+transformers==4.41.2
+diffusers==0.11.1
+h5py
+numpy
+scipy
+pandas
+pyyaml
+matplotlib
+fvcore
+tensorboard
+tensorboardX
+termcolor
+tqdm
+psutil
+imageio
+imageio-ffmpeg

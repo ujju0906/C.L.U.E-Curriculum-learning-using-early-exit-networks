@@ -1,0 +1,15 @@
+# Unity GPU smoke test: real Can data (all demos), real model size, ~2 min budget, short rollouts.
+name: gpu_smoke
+results_root: results/gpu_smoke
+tasks: [can]
+seeds: [0]
+overrides:
+  train: {budget_scale: 0.01, val_every_epochs: 1, ckpt_every_epochs: 1}
+  depth: {refresh_every: 2}
+  eval: {periodic_every_frac: 0.5, periodic_rollouts: 8, final_rollouts: 8, horizon: {lift: 100, can: 100, square: 100}}
+arms:
+  shuffled:     {sampler: {kind: shuffled}}
+  uniform_wr:   {sampler: {kind: uniform_wr}}
+  fixed_e2h:    {sampler: {kind: fixed_e2h}}
+  adaptive_f05: {sampler: {kind: adaptive, floor: 0.5}}
+  adaptive_f00: {sampler: {kind: adaptive, floor: 0.0}}

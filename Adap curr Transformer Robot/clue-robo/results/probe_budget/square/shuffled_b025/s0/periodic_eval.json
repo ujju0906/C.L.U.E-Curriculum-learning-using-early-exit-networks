@@ -1,0 +1,72 @@
+[
+ {
+  "epoch": 9,
+  "step": 2850,
+  "success_rate": 0.06,
+  "mean_blocks": 4.0,
+  "seconds": 40.24184274673462
+ },
+ {
+  "epoch": 20,
+  "step": 5985,
+  "success_rate": 0.34,
+  "mean_blocks": 4.0,
+  "seconds": 35.02729249000549
+ },
+ {
+  "epoch": 30,
+  "step": 8835,
+  "success_rate": 0.44,
+  "mean_blocks": 4.0,
+  "seconds": 32.99218416213989
+ },
+ {
+  "epoch": 41,
+  "step": 11970,
+  "success_rate": 0.4,
+  "mean_blocks": 4.0,
+  "seconds": 32.12909770011902
+ },
+ {
+  "epoch": 51,
+  "step": 14820,
+  "success_rate": 0.4,
+  "mean_blocks": 4.0,
+  "seconds": 32.5065233707428
+ },
+ {
+  "epoch": 61,
+  "step": 17670,
+  "success_rate": 0.34,
+  "mean_blocks": 4.0,
+  "seconds": 34.395469188690186
+ },
+ {
+  "epoch": 72,
+  "step": 20805,
+  "success_rate": 0.5,
+  "mean_blocks": 4.0,
+  "seconds": 30.380170583724976
+ },
+ {
+  "epoch": 82,
+  "step": 23655,
+  "success_rate": 0.44,
+  "mean_blocks": 4.0,
+  "seconds": 32.01932644844055
+ },
+ {
+  "epoch": 93,
+  "step": 26790,
+  "success_rate": 0.48,
+  "mean_blocks": 4.0,
+  "seconds": 30.718172550201416
+ },
+ {
+  "epoch": 103,
+  "step": 29640,
+  "success_rate": 0.54,
+  "mean_blocks": 4.0,
+  "seconds": 30.725595712661743
+ }
+]

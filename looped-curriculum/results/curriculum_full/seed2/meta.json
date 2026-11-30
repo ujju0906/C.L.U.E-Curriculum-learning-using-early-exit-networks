@@ -1,0 +1,49 @@
+{
+  "config": {
+    "model_id": "ByteDance/Ouro-1.4B",
+    "task": "arith",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_train": 5000,
+    "n_val": 60,
+    "n_test": 500,
+    "k_max": 4,
+    "max_new_tokens": 24,
+    "steps": 300,
+    "prompts_per_step": 16,
+    "group_size": 8,
+    "lr": 2e-05,
+    "head_lr": 0.001,
+    "lora_r": 32,
+    "grad_clip": 1.0,
+    "lambda_max": 0.05,
+    "lambda_schedule": "linear_warmup",
+    "lambda_kwargs": {
+      "warmup_start": 0.25,
+      "warmup_end": 0.5
+    },
+    "curriculum": "adaptive_e2h",
+    "curriculum_kwargs": {
+      "threshold": 0.5,
+      "frontier_frac": 0.75,
+      "window": 4,
+      "min_dwell": 8,
+      "max_dwell_frac": 0.2
+    },
+    "val_every": 50,
+    "gen_batch": 64,
+    "train_microbatch": 16,
+    "seed": 2
+  },
+  "python": "3.11.7 (main, Oct 23 2024, 16:07:01) [GCC 13.2.0]",
+  "torch": "2.5.1+cu124",
+  "transformers": "4.56.2",
+  "peft": "0.17.0",
+  "gpu": "NVIDIA L40S",
+  "code_hash": "c180ca5e652f",
+  "slurm_job": "2314573"
+}

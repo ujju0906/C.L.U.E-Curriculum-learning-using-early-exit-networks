@@ -1,0 +1,34 @@
+data:
+  root: data
+  num_workers: 8
+  eval_batch_size: 512
+  train_subset: null
+  test_subset: null
+  dataset: cifar100
+  val_size: 5000
+  split_seed: 0
+model:
+  exit_emb: 128
+train:
+  epochs: 15
+  batch_size: 128
+  lr: 0.1
+  momentum: 0.9
+  nesterov: true
+  weight_decay: 0.0005
+sampler:
+  kind: adaptive
+  uniform_frac: 1.0
+  beta: 1.0
+  eps: 0.001
+  ema_alpha: 0.5
+  depth_mode: strict
+  conf_thresh: 0.9
+  frontier: rank
+eval_every: 5
+ckpt_every: 5
+name: uniform_replacement_s2
+arm: uniform_replacement
+seed: 2
+sweep: c100_e15
+out_dir: results/c100/e15/uniform_replacement/s2

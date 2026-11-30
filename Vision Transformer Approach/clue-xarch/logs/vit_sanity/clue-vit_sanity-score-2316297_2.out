@@ -1,0 +1,18 @@
+NVIDIA A100-PCIE-40GB, 580.178.04, 40960 MiB
+2.14.1+cu126 NVIDIA A100-PCIE-40GB
+score task 2: --arch vit_small --seed 0 --ref-epochs 20 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+    [ref vit_small E20] epoch 1/20 loss 1.840 lr 0.0002513 (5s, last epoch 5.5s)
+    [ref vit_small E20] epoch 5/20 loss 1.546 lr 0.0009904 (22s, last epoch 4.4s)
+    [ref vit_small E20] epoch 10/20 loss 1.327 lr 0.0006913 (43s, last epoch 4.1s)
+    [ref vit_small E20] epoch 15/20 loss 1.069 lr 0.0002222 (64s, last epoch 4.4s)
+    [ref vit_small E20] epoch 20/20 loss 1.154 lr 0 (85s, last epoch 4.3s)
+  fold done in 88s  held-out per-exit acc 69.7 72.6 72.8 72.8
+    [ref vit_small E20] epoch 1/20 loss 1.936 lr 0.0002513 (5s, last epoch 4.5s)
+    [ref vit_small E20] epoch 5/20 loss 1.599 lr 0.0009904 (21s, last epoch 4.1s)
+    [ref vit_small E20] epoch 10/20 loss 1.278 lr 0.0006913 (43s, last epoch 4.3s)
+    [ref vit_small E20] epoch 15/20 loss 1.083 lr 0.0002222 (64s, last epoch 4.3s)
+    [ref vit_small E20] epoch 20/20 loss 1.102 lr 0 (85s, last epoch 4.2s)
+  fold done in 87s  held-out per-exit acc 70.1 72.2 72.5 72.8
+difficulty percentiles: {1: 0.0247, 10: 0.0453, 25: 0.0849, 50: 0.3077, 75: 1.1248, 90: 2.3989, 99: 4.3731}
+fraction with loss < 0.01: 0.0%
+held-out final-exit acc 72.77%  prediction-depth hist (1..4, never) [32832, 2347, 760, 447, 13614]  spearman(pd, loss) 0.812

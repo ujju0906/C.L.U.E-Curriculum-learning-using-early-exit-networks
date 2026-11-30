@@ -1,0 +1,30 @@
+name: results/clue_v3_smoke/gate/h_2_False_True_0.3
+arm: B
+seed: 2
+out_dir: results/clue_v3_smoke/gate/h_2_False_True_0.3
+backbone:
+  cache_dir: results/clue_v3/cache/e40/shuffled/s2
+split:
+  gate_split_seed: 2026
+gate:
+  use_feats: false
+  hidden: 64
+  history: true
+loss:
+  kind: expected
+  L: zero_one
+lam:
+  max: 0.3
+  schedule: constant
+curriculum:
+  kind: uniform
+  floor: 0.5
+  ramp_end: 0.5
+  lam_ref: null
+train:
+  epochs: 100
+  batch_size: 128
+  lr: 0.003
+  wd: 0.0001
+target:
+  drop: 0.01

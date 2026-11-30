@@ -1,0 +1,28 @@
+# Base config; arms in configs/sweeps/*.yaml override fields. Every generated run config is fully merged.
+data:
+  root: data                 # contains cifar-10-batches-py/
+  num_workers: 8
+  eval_batch_size: 512
+  train_subset: null         # e.g. 1000 for smoke tests
+  test_subset: null
+model:
+  exit_emb: 128
+train:
+  epochs: 100
+  batch_size: 128
+  lr: 0.1
+  momentum: 0.9
+  nesterov: true
+  weight_decay: 5.0e-4
+sampler:
+  kind: shuffled             # shuffled | adaptive
+  uniform_frac: 0.5
+  beta: 1.0                  # weight of |depth - prev_depth|
+  eps: 1.0e-3
+  ema_alpha: 0.5             # depth <- a*d_new + (1-a)*depth
+  depth_mode: agree          # agree (first exit matching final pred) | conf (first exit with p_max >= conf_thresh)
+  conf_thresh: 0.9
+  depth_source: train        # train (v1/v2: per draw, from training logits) | refresh (v3: clean eval pass per epoch)
+  permute_weights: false     # v3 control: shuffle the adaptive weights across samples
+eval_every: 5
+ckpt_every: 5

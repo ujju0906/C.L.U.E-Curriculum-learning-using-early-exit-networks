@@ -1,0 +1,19 @@
+{
+ "host": "gpu042",
+ "python": "3.12.3",
+ "torch": "2.14.1+cu126",
+ "code_sha1": "aac4719f2373",
+ "slurm_job_id": "2387909",
+ "slurm_array_job_id": "2387905",
+ "slurm_array_task_id": "3",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "torchvision": "0.29.1+cu126",
+ "N_train": 50000,
+ "cum_macs": [
+  161154304,
+  299567616,
+  435883776,
+  570106624
+ ],
+ "plain_macs": 555422720
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "epoch": 1,
+  "step": 440,
+  "success_rate": 0.0,
+  "mean_blocks": 4.0,
+  "seconds": 25.92981243133545
+ },
+ {
+  "epoch": 3,
+  "step": 880,
+  "success_rate": 0.0,
+  "mean_blocks": 4.0,
+  "seconds": 7.757260799407959
+ }
+]

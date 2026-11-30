@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Model checkpoints / weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Large data / caches
+*.npz
+*.npy
+*.hdf5
+*.h5
+*.parquet
+*.tar.gz
+/adaptive_curriculum/data/
+/Adap curr Transformer Robot/clue-robo/data/
+**/cache/
+
+# Experiment tracking
+wandb/
+
+# Secrets
+.env

@@ -1,0 +1,12 @@
+NVIDIA A100-SXM4-80GB, 595.91.07, 81920 MiB
+2.14.1+cu126 NVIDIA A100-SXM4-80GB
+score task 0: --arch vit_small --seed 0 --ref-epochs 5 --dataset cifar10 --data-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data --cache-root /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache --num-workers 8
+    [ref vit_small E5] epoch 1/5 loss 1.845 lr 0.001 (13s, last epoch 12.7s)
+    [ref vit_small E5] epoch 5/5 loss 1.428 lr 0 (53s, last epoch 10.2s)
+  fold done in 56s  held-out per-exit acc 54.2 56.0 56.3 56.5
+    [ref vit_small E5] epoch 1/5 loss 1.939 lr 0.001 (10s, last epoch 10.5s)
+    [ref vit_small E5] epoch 5/5 loss 1.459 lr 0 (51s, last epoch 10.2s)
+  fold done in 54s  held-out per-exit acc 53.1 54.1 54.5 54.4
+difficulty percentiles: {1: 0.0803, 10: 0.2185, 25: 0.4749, 50: 0.9945, 75: 1.7722, 90: 2.6818, 99: 4.2042}
+fraction with loss < 0.01: 0.0%
+held-out final-exit acc 55.45%  prediction-depth hist (1..4, never) [24577, 1917, 672, 559, 22275]  spearman(pd, loss) 0.852

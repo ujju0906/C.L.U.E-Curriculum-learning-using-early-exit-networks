@@ -1,0 +1,55 @@
+name, memory.total [MiB]
+NVIDIA L40S, 46068 MiB
+Traceback (most recent call last):
+  File "/home/ukonanurvina_umass_edu/looped-curriculum/scripts/probe.py", line 29, in <module>
+    ev = evaluate(model, tok, None, task, s["shots"], exs, cfg, stop_ids, lam=0.0, forced=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ukonanurvina_umass_edu/looped-curriculum/scripts/../src/lc/eval/evaluate.py", line 60, in evaluate
+    recs = run_forced(model, tok, task, shots, examples, k, cfg, stop_ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ukonanurvina_umass_edu/looped-curriculum/scripts/../src/lc/eval/evaluate.py", line 27, in run_forced
+    gens = ow.generate(model, tok, prompts, k, cfg["max_new_tokens"], stop_ids, do_sample=False,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ukonanurvina_umass_edu/looped-curriculum/scripts/../src/lc/models/ouro_wrap.py", line 98, in generate
+    g = model.generate(**enc, max_new_tokens=max_new_tokens, eos_token_id=stop_ids,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/transformers/generation/utils.py", line 2633, in generate
+    result = self._sample(
+             ^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/transformers/generation/utils.py", line 3614, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/transformers/utils/generic.py", line 961, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/hf_cache/modules/transformers_modules/ByteDance/Ouro-1.4B/574fa66cb8bf5abdc979642d01cf2b79b16bfab1/modeling_ouro.py", line 696, in forward
+    outputs, hidden_states_list, gate_list = self.model(
+                                             ^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/lc/lib/python3.11/site-packages/transformers/utils/generic.py", line 1069, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/hf_cache/modules/transformers_modules/ByteDance/Ouro-1.4B/574fa66cb8bf5abdc979642d01cf2b79b16bfab1/modeling_ouro.py", line 549, in forward
+    past_key_values = UniversalTransformerCache(max_cache_size)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/pi_bashima_umass_edu/ukonanurvina_umass_edu/hf_cache/modules/transformers_modules/ByteDance/Ouro-1.4B/574fa66cb8bf5abdc979642d01cf2b79b16bfab1/modeling_ouro.py", line 134, in __init__
+    self.key_cache: list[Optional[torch.Tensor]] = []
+    ^^^^^^^^^^^^^^
+AttributeError: property 'key_cache' of 'UniversalTransformerCache' object has no setter

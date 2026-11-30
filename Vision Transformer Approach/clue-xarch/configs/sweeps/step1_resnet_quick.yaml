@@ -1,0 +1,11 @@
+# Spec 8 step 1: port & reproduce. Friend's QUICK: seed 0, budgets 6/12/24, 3 arms, REF_EPOCHS=4.
+# Also scores ref6 (the friend's full-run setting) so its percentiles are ready for the full grid.
+name: step1_resnet_quick
+base: {dataset: cifar10, arch: resnet18, ref_epochs: 4, score_seed: 0,
+       data_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/data, results_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/results/repro_quick_ref4,
+       cache_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch/cache, num_workers: 8}
+grid: {arm: [baseline, curriculum, anti], budget: [6, 12, 24], seed: [0]}
+scoring: [{arch: resnet18, seed: 0, ref_epochs: [4, 6]}]
+slurm: {partition: "gpu-highvram,gpu-preempt-highvram", gres: "gpu:1", constraint: "l40s|a40|a100|h100", exclude: gpu010, cpus: 8, mem: 32G, account: pi_bashima_umass_edu,
+        venv: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/venvs/clue, code_root: /work/pi_bashima_umass_edu/ukonanurvina_umass_edu/clue-xarch, runs_per_task: 3, time: "01:00:00",
+        score_time: "00:30:00"}

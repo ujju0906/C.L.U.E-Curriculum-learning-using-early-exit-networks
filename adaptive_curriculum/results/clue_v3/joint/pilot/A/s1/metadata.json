@@ -1,0 +1,22 @@
+{
+ "host": "gpu045",
+ "python": "3.12.3",
+ "torch": "2.14.1+cu126",
+ "numpy": "2.5.4",
+ "code_sha1": "bd284cecdb39",
+ "slurm_job_id": "2398707",
+ "gpu": "NVIDIA L40S",
+ "torchvision": "0.29.1+cu126",
+ "cum_macs": [
+  161165824,
+  299590656,
+  435918336,
+  570187264
+ ],
+ "plain_macs": 555468800,
+ "gate_macs": 768,
+ "gate_macs_frac_of_plain": 1.3826159093003963e-06,
+ "curriculum_diag": {},
+ "n_train": 45000,
+ "n_val": 5000
+}

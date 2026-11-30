@@ -1,0 +1,6 @@
+# 2 x 2 factorial: data order {random, adaptive_e2h} x loop-cost schedule {const, linear_warmup}.
+# Everything else (steps, batch, K, test set, lambda_max) is identical across arms.
+baseline:          {curriculum: random,       lambda_schedule: const}           # no curriculum (main baseline)
+lam_warmup:        {curriculum: random,       lambda_schedule: linear_warmup}   # curriculum on the cost only
+data_curr:         {curriculum: adaptive_e2h, lambda_schedule: const}           # curriculum on the data only
+curriculum_full:   {curriculum: adaptive_e2h, lambda_schedule: linear_warmup}   # our method
