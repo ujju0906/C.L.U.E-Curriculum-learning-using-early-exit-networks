@@ -1,0 +1,33 @@
+split:
+  gate_split_seed: 2026
+  source: val_half
+gate:
+  use_feats: false
+  history: false
+  hidden: 64
+loss:
+  kind: bce
+  L: zero_one
+lam:
+  max: 0.0
+  schedule: constant
+curriculum:
+  kind: uniform
+  floor: 0.5
+  ramp_end: 0.5
+  lam_ref: null
+train:
+  epochs: 100
+  batch_size: 128
+  lr: 0.003
+  wd: 0.0001
+target:
+  drop: 0.01
+name: F1/A_bce_lam0.0/b1_g0
+arm: A_bce_lam0.0
+seed: 1000
+backbone_seed: 1
+gate_seed: 0
+backbone:
+  cache_dir: results/clue_v3/cache/e40/shuffled/s1
+out_dir: results/clue_v3/frozen_pilot/F1/A_bce_lam0.0/b1_g0
