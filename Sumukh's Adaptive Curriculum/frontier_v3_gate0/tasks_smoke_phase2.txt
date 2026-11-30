@@ -1,0 +1,2 @@
+F_shuffled 0 configs/generated/smoke/F_shuffled_s0.yaml results/smoke/F_shuffled/s0
+F_global_f25 0 configs/generated/smoke/F_global_f25_s0.yaml results/smoke/F_global_f25/s0

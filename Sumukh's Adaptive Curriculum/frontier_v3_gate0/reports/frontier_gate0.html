@@ -1,0 +1,758 @@
+<title>Frontier Conflict Gate 0</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: a tabbed research brief. Sticky tab bar; one view at a time; figures stepped one by one. */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #15181d; --muted: #586070; --faint: #8a92a0;
+  --rule: #dde1e7; --grid: #e9ecf0; --accent: #1d4f91; --accent-bg: #e6eef8; --band: rgba(29, 79, 145, 0.07);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --base: #6b7280;
+  --good: #006c10; --good-bg: #e3f3e5; --bad: #b8282a; --bad-bg: #fbe7e7; --neu-bg: #eceef2;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --surface: #191c21; --fg: #e7e9ed; --muted: #a2a9b5; --faint: #747c89;
+  --rule: #2c3038; --grid: #252930; --accent: #8db4ea; --accent-bg: #1c2a3d; --band: rgba(141, 180, 234, 0.08);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --base: #9aa1ad;
+  --good: #3fcf57; --good-bg: #16301b; --bad: #f07576; --bad-bg: #3a1d1e; --neu-bg: #262a31; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --surface: #191c21; --fg: #e7e9ed; --muted: #a2a9b5; --faint: #747c89;
+  --rule: #2c3038; --grid: #252930; --accent: #8db4ea; --accent-bg: #1c2a3d; --band: rgba(141, 180, 234, 0.08);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --base: #9aa1ad;
+  --good: #3fcf57; --good-bg: #16301b; --bad: #f07576; --bad-bg: #3a1d1e; --neu-bg: #262a31; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font: 16px/1.6 var(--sans); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.gut { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.inner { max-width: 1000px; margin: 0 auto; }
+h1, h2, h3 { text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: clamp(1.7rem, 4.2vw, 2.4rem); font-weight: 700; letter-spacing: -0.015em; }
+h2 { font-size: 1.35rem; font-weight: 600; }
+h3 { font-size: 1.02rem; font-weight: 600; }
+p { margin: 0; }
+code { font-family: var(--mono); font-size: 0.88em; }
+.eyebrow { font: 500 0.74rem/1.3 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.muted { color: var(--muted); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 0.92em; }
+
+header.top { background: var(--surface); border-bottom: 1px solid var(--rule); }
+header.top .inner { padding-block: 28px 18px; display: flex; flex-direction: column; gap: 10px; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 16px; font: 0.8rem/1.4 var(--mono); color: var(--muted); }
+.meta b { color: var(--fg); font-weight: 500; }
+
+nav.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: var(--surface); border-bottom: 1px solid var(--rule); }
+nav.tabs .inner { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+nav.tabs a { flex: none; text-decoration: none; color: var(--muted); font: 500 0.9rem/1 var(--sans); padding: 14px 14px 12px; border-bottom: 2.5px solid transparent; }
+nav.tabs a:hover { color: var(--fg); }
+nav.tabs a[aria-current="page"] { color: var(--fg); border-bottom-color: var(--accent); }
+nav.tabs a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+main .inner { padding-block: 30px 60px; display: flex; flex-direction: column; gap: 28px; }
+.view { display: flex; flex-direction: column; gap: 28px; }
+.read { max-width: 70ch; }
+.stack { display: flex; flex-direction: column; gap: 10px; }
+
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 6px; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+.tile:hover { border-color: var(--faint); }
+.tile .q { font-size: 0.86rem; color: var(--muted); }
+.tile .a { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.tile .big { font: 700 1.5rem/1.1 var(--sans); }
+.tile .big.yes { color: var(--good); } .tile .big.no { color: var(--bad); }
+.tile .sub { font: 0.82rem/1.4 var(--mono); color: var(--muted); }
+.tile .go { font-size: 0.8rem; color: var(--accent); margin-top: auto; }
+@media (max-width: 720px) { .tiles { grid-template-columns: 1fr; } }
+
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.pill { display: inline-block; font: 600 0.72rem/1 var(--mono); letter-spacing: 0.05em; padding: 5px 8px; border-radius: 4px; white-space: nowrap; }
+.pill.pass { color: var(--good); background: var(--good-bg); }
+.pill.fail { color: var(--bad); background: var(--bad-bg); }
+.pill.neu { color: var(--muted); background: var(--neu-bg); }
+.pill.pass::before { content: "✓ "; } .pill.fail::before { content: "✕ "; } .pill.neu::before { content: "– "; }
+
+.forest { display: grid; grid-template-columns: minmax(150px, 210px) minmax(0, 1fr) 160px; gap: 0 14px; align-items: center; font-size: 0.88rem; }
+.forest .hd { font: 500 0.7rem/1.3 var(--mono); letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+.forest .hd.ax { position: relative; height: 1.3em; }
+.forest .hd.ax span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.forest .cell { padding: 8px 0; border-bottom: 1px solid var(--grid); min-width: 0; }
+.forest .nm b { font-weight: 600; } .forest .nm small { display: block; color: var(--muted); font-size: 0.76rem; }
+.forest .val { font-family: var(--mono); font-size: 0.78rem; font-variant-numeric: tabular-nums; color: var(--muted); }
+.forest .val b { color: var(--fg); font-weight: 500; }
+.track { position: relative; height: 22px; }
+.track .z { position: absolute; top: -9px; bottom: -9px; width: 0; border-left: 1.5px solid var(--base); }
+.track .mz { position: absolute; top: 0; bottom: 0; background: var(--grid); opacity: 0.8; }
+.track .ci { position: absolute; top: 9px; height: 4px; border-radius: 2px; }
+.track .pt { position: absolute; top: 4px; width: 14px; height: 14px; border-radius: 50%; transform: translateX(-50%); border: 2px solid var(--surface); }
+.track .pt.hollow { background: var(--surface) !important; border-width: 2.5px; border-style: solid; }
+@media (max-width: 620px) { .forest { grid-template-columns: minmax(0, 1fr) 128px; } .forest .trk, .forest .hd.ax { grid-column: 1 / -1; } .forest .trk { border-bottom: none; padding-bottom: 0; } .forest .hd.ax { order: -1; } }
+
+.rules { display: flex; flex-direction: column; }
+.rule { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto auto; gap: 12px; align-items: center; padding: 10px 4px; border-bottom: 1px solid var(--grid); }
+.rule:last-child { border-bottom: none; }
+.rule .id { font: 600 0.86rem/1 var(--mono); }
+.rule .t { font-size: 0.92rem; } .rule .t small { display: block; color: var(--muted); font-size: 0.8rem; }
+.link { background: none; border: 0; padding: 4px 6px; font: 500 0.8rem/1.2 var(--sans); color: var(--accent); cursor: pointer; white-space: nowrap; }
+.link:hover { text-decoration: underline; }
+@media (max-width: 560px) { .rule { grid-template-columns: 40px minmax(0, 1fr) auto; } .rule .link { grid-column: 2 / -1; justify-self: start; padding-left: 0; } }
+
+.stepper { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.step { text-align: left; background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px; cursor: pointer; font: inherit; color: var(--muted); display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.step .n { font: 500 0.7rem/1.2 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.step .l { font-size: 0.88rem; font-weight: 500; color: var(--fg); }
+.step[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-bg); }
+.step[aria-pressed="true"] .n { color: var(--accent); }
+@media (max-width: 720px) { .stepper { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+figure { margin: 0; display: flex; flex-direction: column; gap: 14px; background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 20px; }
+.fq { font-size: 1.15rem; font-weight: 600; }
+.cmp { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; font-size: 0.84rem; }
+.cmp > div { background: var(--bg); padding: 9px 12px; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.cmp .k { font: 500 0.66rem/1.3 var(--mono); letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
+.cmp .v .sw { margin-right: 5px; vertical-align: 1px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.controls .lbl { font: 500 0.7rem/1.2 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--rule); background: var(--surface); color: var(--muted); border-radius: 999px; padding: 5px 11px; font: 0.82rem/1.2 var(--sans); cursor: pointer; }
+.chip[aria-pressed="true"] { color: var(--fg); border-color: var(--faint); background: var(--bg); }
+.chip[aria-pressed="false"] .sw { opacity: 0.25; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: var(--surface); color: var(--muted); padding: 6px 12px; font: 500 0.82rem/1.2 var(--mono); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--accent-bg); color: var(--accent); }
+.take { font-size: 0.98rem; } .take b { font-weight: 600; }
+details.more { border-top: 1px solid var(--rule); padding-top: 10px; }
+details.more summary, details.card summary { cursor: pointer; color: var(--accent); font: 500 0.86rem/1.4 var(--sans); list-style: none; }
+details summary::-webkit-details-marker { display: none; }
+details.more summary::before, details.card summary::before { content: "+ "; font-family: var(--mono); }
+details.more[open] summary::before, details.card[open] summary::before { content: "− "; }
+details.card { display: block; }
+details.card .body { padding-top: 12px; }
+details .body { padding-top: 10px; color: var(--muted); font-size: 0.9rem; display: flex; flex-direction: column; gap: 8px; max-width: 78ch; }
+details .body b { color: var(--fg); font-weight: 600; }
+.pager { display: flex; justify-content: space-between; gap: 10px; }
+.btn { border: 1px solid var(--rule); background: var(--surface); color: var(--fg); border-radius: 6px; padding: 8px 14px; font: 500 0.86rem/1.2 var(--sans); cursor: pointer; }
+.btn:disabled { opacity: 0.4; cursor: default; }
+
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; flex: none; }
+.sw.line { height: 3px; border-radius: 2px; width: 18px; }
+.sw.dot { border-radius: 50%; }
+.sw.ring { background: var(--surface) !important; border: 2px solid; border-radius: 50%; width: 11px; height: 11px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.82rem; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.chart { position: relative; width: 100%; min-width: 0; }
+.chart svg { display: block; overflow: visible; }
+.panels { display: grid; grid-template-columns: 3fr 1.35fr; gap: 20px; }
+.panels > div { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.ptitle { font: 500 0.74rem/1.3 var(--mono); letter-spacing: 0.04em; color: var(--muted); text-transform: uppercase; }
+@media (max-width: 640px) { .panels { grid-template-columns: 1fr; } figure, .card { padding: 16px 12px; } }
+
+svg text { font-family: var(--mono); font-size: 11px; fill: var(--muted); }
+svg .ttl { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
+svg .lab { font-family: var(--sans); font-size: 12px; font-weight: 600; fill: var(--fg); }
+svg .grid { stroke: var(--grid); stroke-width: 1; }
+svg .zero { stroke: var(--faint); stroke-width: 1.2; }
+svg .ref { stroke: var(--faint); stroke-width: 1; stroke-dasharray: 4 4; }
+svg .ref2 { stroke: var(--faint); stroke-width: 1; stroke-dasharray: 1.5 3; }
+svg .win { fill: var(--band); }
+svg .mez { fill: var(--grid); opacity: 0.75; }
+svg .whisk { stroke: var(--fg); stroke-width: 1.3; opacity: 0.75; }
+svg .cross { stroke: var(--faint); stroke-width: 1; }
+.c1 { stroke: var(--s1); } .c2 { stroke: var(--s2); } .c3 { stroke: var(--s3); } .c4 { stroke: var(--s4); } .cb { stroke: var(--base); }
+.f1 { fill: var(--s1); } .f2 { fill: var(--s2); } .f3 { fill: var(--s3); } .f4 { fill: var(--s4); } .fb { fill: var(--base); }
+.bg1 { background: var(--s1); } .bg2 { background: var(--s2); } .bg3 { background: var(--s3); } .bg4 { background: var(--s4); } .bgb { background: var(--base); }
+.bc1 { border-color: var(--s1); } .bc2 { border-color: var(--s2); } .bc3 { border-color: var(--s3); }
+svg .hit { fill: transparent; cursor: crosshair; }
+.tip { position: absolute; pointer-events: none; background: var(--surface); color: var(--fg); border: 1px solid var(--rule); box-shadow: 0 4px 14px rgba(0,0,0,0.12); border-radius: 6px; padding: 8px 10px; font: 0.8rem/1.45 var(--sans); min-width: 160px; z-index: 5; }
+.tip .tr { display: flex; justify-content: space-between; gap: 14px; }
+.tip .tr span:last-child { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.tip .th { font-weight: 600; margin-bottom: 3px; }
+
+.filter { display: flex; gap: 6px; flex-wrap: wrap; }
+.claims { display: flex; flex-direction: column; gap: 10px; }
+.claim { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 0; }
+.claim summary { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 14px; padding: 14px 18px; color: var(--fg); font: 600 0.98rem/1.4 var(--sans); }
+.claim summary { list-style: none; cursor: pointer; }
+.claim .tag { font: 600 0.7rem/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; padding-top: 3px; }
+.claim.yes .tag { color: var(--good); } .claim.no .tag { color: var(--bad); } .claim.open .tag { color: var(--muted); }
+.claim .body { padding: 0 18px 16px calc(100px + 32px); }
+.claim summary .h::after { content: "  +"; color: var(--accent); font-family: var(--mono); font-weight: 500; }
+.claim[open] summary .h::after { content: "  −"; }
+@media (max-width: 560px) { .claim summary { grid-template-columns: 1fr; gap: 4px; } .claim .body { padding-left: 18px; } }
+
+.spec { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 760px) { .spec { grid-template-columns: 1fr; } }
+.spec .card { gap: 10px; }
+dl.kv { margin: 0; display: grid; grid-template-columns: minmax(110px, max-content) minmax(0, 1fr); gap: 7px 16px; font-size: 0.88rem; }
+dl.kv dt { color: var(--muted); }
+dl.kv dd { margin: 0; font-family: var(--mono); font-size: 0.84rem; font-variant-numeric: tabular-nums; min-width: 0; overflow-wrap: anywhere; }
+dl.kv dd small { font-family: var(--sans); color: var(--muted); font-size: 0.8rem; }
+.notes { display: flex; flex-direction: column; gap: 10px; }
+.notes .n { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; font-size: 0.92rem; color: var(--muted); }
+.notes .n b { color: var(--fg); font-weight: 600; }
+.notes .n .i { font: 600 0.78rem/1.6 var(--mono); color: var(--accent); }
+dl.arms { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 16px; font-size: 0.9rem; }
+dl.arms dt { font-family: var(--mono); font-size: 0.84rem; font-weight: 500; }
+dl.arms dd { margin: 0; color: var(--muted); }
+ul.plain { margin: 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: 6px; color: var(--muted); font-size: 0.92rem; }
+ul.plain b { color: var(--fg); font-weight: 600; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--rule); }
+th { font: 500 0.7rem/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.tablewrap td { font-family: var(--mono); font-size: 0.82rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tablewrap tr.grp td { background: var(--bg); font: 500 0.7rem/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.note { font-size: 0.8rem; color: var(--muted); }
+footer { border-top: 1px solid var(--rule); padding-top: 18px; font-size: 0.82rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+
+<header class="top gut"><div class="inner">
+  <div class="eyebrow">Multi-exit curricula · v3 · Gate 0 report</div>
+  <h1>Frontier Conflict Gate 0</h1>
+  <div class="meta"><span><b>CIFAR-100</b></span><span><b>4-exit ResNet-18</b></span><span>45 runs · 5 paired seeds</span><span>1× RTX 4090</span><span>pre-registered</span><span>30 Nov 2026</span></div>
+</div></header>
+
+<nav class="tabs gut" aria-label="Report sections"><div class="inner">
+  <a href="#overview" data-tab="overview">Overview</a>
+  <a href="#evidence" data-tab="evidence">Evidence</a>
+  <a href="#claims" data-tab="claims">Claims</a>
+  <a href="#hardware" data-tab="hardware">Hardware</a>
+  <a href="#method" data-tab="method">Method &amp; data</a>
+</div></nav>
+
+<main class="gut"><div class="inner">
+
+<!-- ======================= OVERVIEW ======================= -->
+<div class="view" id="v-overview">
+  <p class="read" style="font-size:1.08rem">We asked two things. Do the exits of a jointly trained early-exit network learn from different images? And does giving each exit its own curriculum help? <b>The exits do diverge. The curriculum does not help.</b></p>
+  <div class="tiles">
+    <button class="tile" data-goto="1"><span class="q">Do the exits' frontiers diverge?</span><span class="a"><span class="big yes">Yes</span><span class="sub">ρ(exit 1, exit 4) = −0.11</span></span><span class="go">See figure 1 →</span></button>
+    <button class="tile" data-goto="3"><span class="q">Does per-exit weighting (ours) improve accuracy vs compute?</span><span class="a"><span class="big no">No</span><span class="sub">AUC −1.11 pt vs baseline</span></span><span class="go">See figure 3 →</span></button>
+    <button class="tile" data-goto="2"><span class="q">Did any curriculum beat plain shuffled training?</span><span class="a"><span class="big no">No</span><span class="sub">4 ties, 2 worse, 0 better</span></span><span class="go">See figure 2 →</span></button>
+  </div>
+
+  <section class="card">
+    <div class="stack"><h2>Every curriculum against its baseline</h2>
+      <p class="muted read">Change in anytime AUC (accuracy vs compute), mean of 5 paired seeds, with 95% CI. A win needs the whole bar right of the baseline line and a gain of at least 0.3 pt (grey band).</p></div>
+    <div class="forest" id="forest"></div>
+    <details class="more"><summary>The one positive result, and the per-budget check</summary><div class="body">
+      <p><b>Frozen backbone, global curriculum, exit 1: +0.29 pt</b> (CI +0.02 to +0.56). This is the only statistically positive result in the run. It is below the pre-registered minimum effect (0.65 pt here) and was offset by −0.56 and −0.48 pt at exits 2 and 3, so that model's AUC was unchanged (+0.08).</p>
+      <p><b>Every compute budget from 0.30 to 1.00 was checked separately.</b> No curriculum is significantly above shuffled at any budget. The largest mean gain is +0.22 pt for the mild global curriculum at budget 0.45, with a CI of −0.70 to +1.15.</p>
+    </div></details>
+  </section>
+
+  <section class="card">
+    <div class="stack"><h2>Pre-registered rules</h2>
+      <p class="muted read">Committed before any run (<code>fbddc70</code>) and applied by script to last-epoch models on the 10k test set.</p></div>
+    <div class="rules" id="rules"></div>
+    <p class="read" style="border-left:3px solid var(--accent);padding-left:14px"><b>Pre-registered decision:</b> “Any other combination: report rule by rule; no reinterpretation.” <span class="muted">So there is no scale-up of the method and no mechanism-only result.</span></p>
+  </section>
+</div>
+
+<!-- ======================= EVIDENCE ======================= -->
+<div class="view" id="v-evidence" hidden>
+  <div class="stepper" id="stepper">
+    <button class="step" data-fig="1"><span class="n">Figure 1 · H0</span><span class="l">Frontiers diverge</span></button>
+    <button class="step" data-fig="2"><span class="n">Figure 2 · H1, H3</span><span class="l">Accuracy at each exit</span></button>
+    <button class="step" data-fig="3"><span class="n">Figure 3 · H2</span><span class="l">Accuracy vs compute</span></button>
+    <button class="step" data-fig="4"><span class="n">Figure 4 · H4</span><span class="l">Dose and harm</span></button>
+  </div>
+
+  <figure class="fig" data-fig="1">
+    <div class="fq">Do the exits agree on which training images are “on the edge”?</div>
+    <div class="cmp">
+      <div><span class="k">Shows</span><span class="v">Shuffled baseline only, before any curriculum</span></div>
+      <div><span class="k">Compared against</span><span class="v">Pass ρ(1,4) ≤ 0.20 · kill ≥ 0.50, over epochs 10–30</span></div>
+      <div><span class="k">Where we are</span><span class="v">Mean ρ = −0.11 <span class="pill pass">PASS</span></span></div>
+    </div>
+    <div class="controls"><span class="lbl">Show pairs</span><div class="chips" id="c1"></div></div>
+    <div class="chart" id="ch1"></div>
+    <p class="take"><b>Exit 1 and exit 4 stop agreeing by about epoch 12 and stay slightly opposed.</b> Neighbouring exits 3 and 4 stay aligned throughout.</p>
+    <details class="more"><summary>How to read this chart</summary><div class="body">
+      <p>For every training image and exit we track a <b>frontier score</b> <code>4p(1−p)</code>, where <code>p</code> is that exit's running probability on the true label. It is 1 when the exit is at 50/50 and 0 when the image is learned or hopeless for that exit.</p>
+      <p>Each line is the Spearman rank correlation between two exits' scores over all 45,000 training images, mean ± 1 SD over 5 seeds. The shaded region is the pre-registered window. The dashed blue segment is the H0 statistic, the window mean for exits 1 and 4 (per seed −0.08 to −0.14). The overlap of the two exits' top-30% sets is 0.13, against 0.18 by chance.</p>
+    </div></details>
+  </figure>
+
+  <figure class="fig" data-fig="2" hidden>
+    <div class="fq">How much does each curriculum change accuracy at each exit?</div>
+    <div class="cmp">
+      <div><span class="k">Ours</span><span class="v"><i class="sw bg1"></i>Per-exit frontier weighting (blue)</span></div>
+      <div><span class="k">Compared against</span><span class="v">Shuffled baseline = the 0 line (J_shuffled · F_shuffled)</span></div>
+      <div><span class="k">Where we are</span><span class="v">0.8–1.2 pt below baseline at every exit <span class="pill fail">H3 FAIL</span></span></div>
+    </div>
+    <div class="controls">
+      <span class="lbl">Dose φ</span><div class="seg" id="dose2"><button data-v="25" aria-pressed="true">0.25 · primary</button><button data-v="50" aria-pressed="false">0.5</button></div>
+      <span class="lbl">Arms</span><div class="chips" id="c2"></div>
+    </div>
+    <div class="panels">
+      <div><div class="ptitle">Joint training · 0 = J_shuffled</div><div class="chart" id="ch2a"></div></div>
+      <div><div class="ptitle" id="p2b">Frozen backbone · 0 = F_shuffled</div><div class="chart" id="ch2b"></div></div>
+    </div>
+    <p class="take" id="take2"></p>
+    <details class="more"><summary>How to read this chart</summary><div class="body">
+      <p>Each bar is the change in test accuracy at one exit relative to the matching shuffled arm, averaged over 5 paired seeds (same initialization and same batches). Whiskers are 95% CIs of the paired difference. The grey band is ±0.3 pt, the pre-registered minimum effect.</p>
+      <p><b>Joint training</b> trains all four exits together on a shared backbone. <b>Frozen backbone</b> trains only exits 1–3 on top of a fixed network, so they cannot affect each other. The frozen comparison was run only at φ = 0.25.</p>
+      <p>With the backbone frozen, the global curriculum lowers exits 2–3 by about half a point. Those drops are statistically clear (Holm p = 0.003, 0.007) but sit just under the size threshold, so H1b passes only narrowly. Exit 3 missed the threshold by 0.002 pt.</p>
+    </div></details>
+  </figure>
+
+  <figure class="fig" data-fig="3" hidden>
+    <div class="fq">Does any curriculum buy more accuracy for the same compute?</div>
+    <div class="cmp">
+      <div><span class="k">Ours</span><span class="v"><i class="sw line bg1"></i>Per-exit weighting, φ = 0.25 (blue)</span></div>
+      <div><span class="k">Compared against</span><span class="v">Shuffled baseline = grey 0 line</span></div>
+      <div><span class="k">Where we are</span><span class="v">AUC 67.8% vs 68.9%: −1.11 pt <span class="pill fail">H2a FAIL</span></span></div>
+    </div>
+    <div class="controls">
+      <span class="lbl">Arms</span><div class="chips" id="c3"></div>
+      <button class="chip" id="ci3" aria-pressed="true"><i class="sw bg1" style="opacity:.35"></i>95% CI band</button>
+    </div>
+    <div class="chart" id="ch3"></div>
+    <p class="take"><b>Ours sits about one point below the baseline at every budget.</b> The global curriculum costs about half a point at larger budgets. The routing surrogate tracks the baseline.</p>
+    <details class="more"><summary>How to read this chart</summary><div class="body">
+      <p>At inference an image leaves at the first exit whose confidence passes a threshold θ. Sweeping θ gives an accuracy-vs-compute curve. For each budget (fraction of one full ResNet-18 pass) we take the best accuracy any θ achieves within it. The <b>anytime AUC</b> is the mean over the 15 budgets 0.30, 0.35, …, 1.00.</p>
+      <p>Exit 1 alone costs 0.29 of a full pass and running all four exits costs 1.03. Hover the chart for the baseline's absolute accuracy at each budget.</p>
+    </div></details>
+  </figure>
+
+  <figure class="fig" data-fig="4" hidden>
+    <div class="fq">Does a stronger curriculum help more, or hurt more?</div>
+    <div class="cmp">
+      <div><span class="k">Ours</span><span class="v"><i class="sw dot bg1"></i>Per-exit weighting at both doses (blue)</span></div>
+      <div><span class="k">Compared against</span><span class="v">Shuffled baseline = grey diamond (ESS 1.0, Δ 0)</span></div>
+      <div><span class="k">Where we are</span><span class="v">Most uneven weights (ESS 0.86) and the largest loss</span></div>
+    </div>
+    <div class="legend">
+      <span><i class="sw dot bg1"></i>Per-exit (ours)</span><span><i class="sw dot bg2"></i>Global</span><span><i class="sw dot bg3"></i>Routing</span>
+      <span><i class="sw ring" style="border-color:var(--muted)"></i>hollow = φ 0.5</span>
+      <span><i class="sw bgb" style="transform:rotate(45deg);width:10px;height:10px;border-radius:1px"></i>Shuffled baseline</span>
+    </div>
+    <div class="chart" id="ch4"></div>
+    <p class="take"><b>The more uneven the weights, the larger the loss, whichever score sets them.</b> The stronger dose hurt more for both curricula (H4, report only).</p>
+    <details class="more"><summary>How to read this chart</summary><div class="body">
+      <p>ESS (effective sample size per batch) measures how uneven the loss weights are. 1.0 means every image counts equally; lower means the batch behaves as if it had fewer images.</p>
+      <p>The trend across arms is <b>exploratory</b> and was not a pre-registered test. It suggests that at these doses the weighting mostly costs effective sample size, and that which images it up-weights matters less. A dose-matched comparison would test this.</p>
+    </div></details>
+  </figure>
+
+  <div class="pager"><button class="btn" id="prev">← Previous</button><button class="btn" id="next">Next →</button></div>
+</div>
+
+<!-- ======================= CLAIMS ======================= -->
+<div class="view" id="v-claims" hidden>
+  <div class="stack read"><h2>What this run supports, and what it does not</h2>
+    <p class="muted">Scope for every claim: CIFAR-100, a 4-exit ResNet-18, 40 epochs, 5 seeds, loss-weight curricula at φ ∈ {0.5, 0.25}, on one RTX 4090. Click a claim for the evidence.</p></div>
+  <div class="filter" id="cf">
+    <button class="chip" data-f="all" aria-pressed="true">All 6</button>
+    <button class="chip" data-f="yes" aria-pressed="false">Supported 3</button>
+    <button class="chip" data-f="no" aria-pressed="false">Not shown 2</button>
+    <button class="chip" data-f="open" aria-pressed="false">Open 1</button>
+  </div>
+  <div class="claims">
+    <details class="claim yes"><summary><span class="tag">Supported</span><span class="h">Exits in a jointly trained network have different learning frontiers.</span></summary><div class="body"><p>Exit 1 and exit 4 rank training images in nearly unrelated, slightly opposite orders from about epoch 12 (<b>ρ = −0.107</b>, all five seeds between −0.08 and −0.14, pass bar ≤ 0.20). The premise of frontier conflict is real.</p><button class="link" data-goto="1" style="padding-left:0">Figure 1 →</button></div></details>
+    <details class="claim yes"><summary><span class="tag">Supported</span><span class="h">Per-exit frontier loss weighting, as specified, makes the network worse.</span></summary><div class="body"><p>It lowers anytime AUC against every comparison: <b>−1.11</b> pt vs shuffled (CI −1.47 to −0.74), <b>−0.53</b> vs the global curriculum, <b>−0.96</b> vs the routing surrogate. It also lowers each exit by <b>0.8–1.2</b> pt. Prediction (c) of the hypothesis is refuted in this setting.</p><button class="link" data-goto="3" style="padding-left:0">Figure 3 →</button></div></details>
+    <details class="claim yes"><summary><span class="tag">Supported</span><span class="h">Stronger frontier weighting does more harm, not more good.</span></summary><div class="body"><p>Moving φ from 0.5 to 0.25 made the global curriculum's worst exit drop from −0.21 to −0.62 pt, and the per-exit method's AUC change from −0.37 to −1.11 pt (H4, reported without decision weight).</p><button class="link" data-goto="4" style="padding-left:0">Figure 4 →</button></div></details>
+    <details class="claim no"><summary><span class="tag">Not shown</span><span class="h">A global curriculum trades accuracy between exits.</span></summary><div class="body"><p>At φ = 0.25 every exit moved down slightly (−0.2 to −0.6 pt), so exit 1 did not gain, and no exit passed the corrected test (H1a; closest Holm p = 0.056). The v2 trade-off did not reproduce at this dose. v2's strongest arm had lower ESS (≈0.71 vs 0.91 here), so a stronger dose might still show it.</p><button class="link" data-goto="2" style="padding-left:0">Figure 2 →</button></div></details>
+    <details class="claim no"><summary><span class="tag">Not shown</span><span class="h">Joint training, and not the curriculum itself, is what causes harm.</span></summary><div class="body"><p>H1b passed, but narrowly: with a frozen backbone the global curriculum still lowered exits 2 and 3 by about half a point (Holm p = 0.003, 0.007), just under the size threshold. Because H1a also failed, the joint-vs-frozen contrast that prediction (b) relies on is absent.</p><button class="link" data-goto="2" style="padding-left:0">Figure 2 →</button></div></details>
+    <details class="claim open"><summary><span class="tag">Open</span><span class="h">The loss comes from uneven weights, not from the choice of images.</span></summary><div class="body"><p>All five weighted arms line up by ESS. This is exploratory and untested. A dose-matched comparison, with φ tuned per score to the same ESS, would separate <i>which</i> images are emphasized from <i>how much</i>.</p><button class="link" data-goto="4" style="padding-left:0">Figure 4 →</button></div></details>
+  </div>
+</div>
+
+<!-- ======================= HARDWARE ======================= -->
+<div class="view" id="v-hardware" hidden>
+  <div class="stack read"><h2>Hardware and software</h2>
+    <p class="muted">All 45 runs and every evaluation ran on <b style="color:var(--fg)">one GPU in one container</b>, with one software stack, so no comparison in this report crosses hardware. Values were queried from the machine itself.</p></div>
+  <div class="spec">
+    <div class="card"><h3>Accelerator</h3><dl class="kv">
+      <dt>GPU</dt><dd>1× NVIDIA GeForce RTX 4090 <small>(Ada Lovelace)</small></dd>
+      <dt>Memory</dt><dd>24,564 MiB GDDR6X <small>(23.54 GiB usable)</small></dd>
+      <dt>Compute</dt><dd>128 SMs · capability 8.9</dd>
+      <dt>Power limit</dt><dd>350 W <small>(host-set; stock board power 450 W)</small></dd>
+      <dt>Max clocks</dt><dd>SM 3,165 MHz · mem 10,501 MHz</dd>
+      <dt>Interconnect</dt><dd>PCIe Gen4 ×16 <small>(max link)</small></dd>
+      <dt>Driver / VBIOS</dt><dd>610.57.04 · 95.02.18.C0.A7</dd>
+    </dl></div>
+    <div class="card"><h3>Host and container</h3><dl class="kv">
+      <dt>Provider</dt><dd>Vast.ai · container 63231368</dd>
+      <dt>CPU</dt><dd>AMD EPYC 7402, 24 cores / 48 threads</dd>
+      <dt>CPU quota</dt><dd>11.52 CPUs <small>(cgroup; nproc reports 48)</small></dd>
+      <dt>RAM</dt><dd>120.7 GiB limit <small>(host 251 GB)</small></dd>
+      <dt>Disk</dt><dd>16 GB overlay <small>(ephemeral)</small></dd>
+      <dt>OS</dt><dd>Ubuntu 24.04.5 LTS · kernel 6.8.0-138</dd>
+    </dl></div>
+    <div class="card"><h3>Software stack</h3><dl class="kv">
+      <dt>Python</dt><dd>3.12.16</dd>
+      <dt>PyTorch</dt><dd>2.14.1+cu132</dd>
+      <dt>CUDA / cuDNN</dt><dd>13.2 · 9.24.0</dd>
+      <dt>torchvision</dt><dd>0.29.1+cu132</dd>
+      <dt>NumPy / SciPy</dt><dd>2.5.5 · 1.18.1</dd>
+      <dt>Full list</dt><dd>87 packages <small>(logs/pip_freeze.txt)</small></dd>
+    </dl></div>
+    <div class="card"><h3>Execution and cost</h3><dl class="kv">
+      <dt>Concurrency</dt><dd>3 runs share the GPU <small>(fixed before the first run)</small></dd>
+      <dt>Data pipeline</dt><dd>GPU-resident · 0 loader workers</dd>
+      <dt>Precision</dt><dd>bf16 autocast · fp32 weights, loss, softmax · TF32 on</dd>
+      <dt>Epoch time</dt><dd>joint 7.8 s · F0 6.8 s · F1 3.2 s <small>(median, 3 concurrent)</small></dd>
+      <dt>GPU memory</dt><dd>≈ 6.7 GiB for 3 concurrent runs</dd>
+      <dt>Wall clock</dt><dd>72 min for 45 runs <small>(204 run-minutes)</small></dd>
+      <dt>Cost</dt><dd>≈ $0.54 <small>(1.2 GPU-h × $0.45/h)</small></dd>
+    </dl></div>
+  </div>
+  <section class="card">
+    <h3>What the hardware means for the results</h3>
+    <div class="notes">
+      <div class="n"><span class="i">01</span><span><b>Every comparison is within one machine.</b> All arms and seeds ran on the same GPU, driver, CUDA, cuDNN and PyTorch build, so hardware cannot explain any arm-vs-arm difference.</span></div>
+      <div class="n"><span class="i">02</span><span><b>Runs are paired, not bit-identical.</b> For a given seed every arm gets the same initialization, batches and augmentations, generated from (seed, epoch, image) and not from loader workers or concurrency. GPU kernels are not bit-deterministic (cuDNN autotuning, bf16), so repeating one run gives slightly different numbers. That noise sits inside the seed-to-seed SDs the rules already use.</span></div>
+      <div class="n"><span class="i">03</span><span><b>Sharing the GPU changes speed, not maths.</b> Three runs at once share compute but not memory or state. The number of parallel runs was chosen from a timing test that recorded speed only, and it was fixed before any result existed.</span></div>
+      <div class="n"><span class="i">04</span><span><b>The 350 W power cap only affects speed.</b> It slows the card relative to a stock 4090 and has no effect on numerics.</span></div>
+      <div class="n"><span class="i">05</span><span><b>CPU-light by design.</b> The container exposes 48 threads but may use only 11.5. Keeping data on the GPU avoids a CPU bottleneck and keeps augmentation identical across arms.</span></div>
+      <div class="n"><span class="i">06</span><span><b>Cross-version numbers are confounded.</b> v2 ran on L40S/A100 GPUs with different code and a different split. Absolute accuracies are not comparable with v2; only within-v3 comparisons are claims.</span></div>
+      <div class="n"><span class="i">07</span><span><b>To reproduce:</b> code <code>13e5b98</code>, pre-registration <code>fbddc70</code>, split checksums in NOTES.md, the package list, then <code>scripts/run_local.sh tasks_phase1.txt 3</code> followed by phase 2. Expect agreement within seed noise, not bit-exact numbers.</span></div>
+    </div>
+  </section>
+</div>
+
+<!-- ======================= METHOD & DATA ======================= -->
+<div class="view" id="v-method" hidden>
+  <div class="stack read"><h2>Method and full numbers</h2></div>
+  <section class="card"><h3>Arms</h3><dl class="arms">
+    <dt>J_shuffled</dt><dd>Joint training, uniform loss weights. The baseline.</dd>
+    <dt>J_exit_f25 / f50</dt><dd>Each exit's loss weighted by its <i>own</i> frontier score. The proposed method.</dd>
+    <dt>J_global_f25 / f50</dt><dd>Every exit weighted by the mean frontier score over exits. One global curriculum.</dd>
+    <dt>J_routing_f25</dt><dd>Exit k weighted by the soft chance a sample reaches it. A simple surrogate, not CGT or L2W.</dd>
+    <dt>F0_backbone</dt><dd>Final-exit loss only. Becomes the frozen backbone.</dd>
+    <dt>F_shuffled / F_global_f25</dt><dd>Backbone frozen; heads 1–3 re-initialized and trained 15 epochs.</dd>
+  </dl></section>
+  <section class="card"><h3>All arms, mean ± SD over 5 seeds</h3>
+    <div class="tablewrap"><table id="armtable"></table></div>
+    <p class="note">Test accuracy and anytime AUC in %. ESS = mean per-batch effective sample size of the loss weights over epochs 1+, averaged over loss-carrying exits. F0_backbone trains only the final exit, so its exits 1–3 are untrained (≈1%).</p>
+  </section>
+  <details class="card"><summary>Training and analysis details</summary><div class="body"><ul class="plain">
+    <li>Weight per image and exit: <code>φ + (1−φ)·score</code>, rescaled to mean 1 in each batch, so max/mean ≤ 1/φ. Uniform in epoch 0. Scores use a 0.5-rate running average.</li>
+    <li>SGD (lr 0.1, momentum 0.9, Nesterov, wd 5e-4), cosine schedule per step, batch 128, 40 epochs, uniform sampling without replacement. Split 45k / 5k / 10k.</li>
+    <li>“A beats B” needs a mean gain ≥ max(pooled SD, 0.3 pt) and a paired 95% CI above 0. “A lowers exit k” needs a drop of that size and a Holm-corrected p &lt; 0.05.</li>
+    <li>Last-epoch models only. The test set was used once, in the final evaluation.</li>
+  </ul></div></details>
+  <details class="card"><summary>Deviations from the plan (logged before any run)</summary><div class="body"><ul class="plain">
+    <li><b>New split and codebase.</b> The v2 code and split could not be recovered, so v3 has its own fixed split. Rules compare v3 arms with each other.</li>
+    <li><b>Rebuilt model details.</b> Exit heads are conv1×1 → BN → ReLU → pool → linear. Cost is 0.29 of a full pass at exit 1 and 1.03 for all exits.</li>
+    <li><b>GPU-resident data pipeline</b> with 0 loader workers, and tracking buffers on the GPU. Values are identical; pairing is exact.</li>
+    <li><b>Package list captured after the runs</b> rather than before. The environment was not modified in between.</li>
+  </ul></div></details>
+  <details class="card"><summary>Possible follow-ups (not yet approved)</summary><div class="body"><ul class="plain">
+    <li><b>Dose-matched comparison:</b> φ tuned per score so all arms sit at the same weight ESS.</li>
+    <li><b>Re-test the v2 trade-off at v2's dose:</b> a sampler-based arm or φ = 0, reaching ESS ≈ 0.71.</li>
+    <li>Scale-up (other datasets, MSDNet, ViT, faithful CGT or L2W) waits on the above.</li>
+  </ul></div></details>
+</div>
+
+<footer>Gate 0 of the v3 frontier-conflict study. Figures are drawn from the run's summary.csv, eval.json files and per-epoch score dumps. Verdicts come from check_expectations_v3.py, run once on the final results.</footer>
+</div></main>
+
+<script>
+const D = {"spearman":{"1-4":[[0,0.8028,0.0134],[1,0.8275,0.0141],[2,0.8052,0.0123],[3,0.7623,0.0148],[4,0.6971,0.0222],[5,0.609,0.0295],[6,0.5192,0.0342],[7,0.4346,0.0358],[8,0.3579,0.0349],[9,0.2919,0.0355],[10,0.2312,0.0362],[11,0.1808,0.0337],[12,0.1349,0.0336],[13,0.0893,0.0309],[14,0.0478,0.0282],[15,0.0105,0.0251],[16,-0.0208,0.0253],[17,-0.0537,0.0231],[18,-0.0842,0.0205],[19,-0.1126,0.0194],[20,-0.1409,0.0171],[21,-0.1671,0.0168],[22,-0.1914,0.0168],[23,-0.2162,0.0148],[24,-0.2396,0.0134],[25,-0.2598,0.0106],[26,-0.2768,0.0128],[27,-0.2913,0.0125],[28,-0.2979,0.0109],[29,-0.301,0.0104],[30,-0.2976,0.0115],[31,-0.287,0.0103],[32,-0.2714,0.0102],[33,-0.2557,0.0116],[34,-0.24,0.0113],[35,-0.2252,0.0113],[36,-0.2125,0.0108],[37,-0.2029,0.0128],[38,-0.1926,0.0145],[39,-0.1845,0.0136]],"1-2":[[0,0.9533,0.009],[1,0.9529,0.0116],[2,0.938,0.0098],[3,0.9166,0.01],[4,0.8937,0.0122],[5,0.8603,0.0172],[6,0.8188,0.0225],[7,0.7737,0.0271],[8,0.7305,0.0297],[9,0.6895,0.033],[10,0.6522,0.0343],[11,0.618,0.0366],[12,0.5853,0.0358],[13,0.5526,0.0343],[14,0.5239,0.0352],[15,0.4961,0.0345],[16,0.473,0.0335],[17,0.4494,0.0334],[18,0.4244,0.0318],[19,0.4021,0.0315],[20,0.3783,0.0325],[21,0.3551,0.0308],[22,0.3322,0.031],[23,0.3071,0.0318],[24,0.2851,0.0302],[25,0.2606,0.029],[26,0.2366,0.0309],[27,0.2125,0.0307],[28,0.1864,0.0299],[29,0.1599,0.0292],[30,0.1343,0.0294],[31,0.1122,0.0286],[32,0.0903,0.0264],[33,0.0706,0.0284],[34,0.0529,0.0271],[35,0.0399,0.0264],[36,0.0277,0.0253],[37,0.0187,0.0264],[38,0.0147,0.0272],[39,0.0114,0.0276]],"2-3":[[0,0.9555,0.003],[1,0.9594,0.0033],[2,0.9493,0.0043],[3,0.9354,0.0065],[4,0.9076,0.0106],[5,0.8683,0.0148],[6,0.8272,0.018],[7,0.7895,0.0205],[8,0.755,0.0194],[9,0.7244,0.0189],[10,0.6961,0.022],[11,0.6725,0.0212],[12,0.6506,0.0208],[13,0.6309,0.02],[14,0.6104,0.0192],[15,0.5921,0.0181],[16,0.5759,0.0179],[17,0.5603,0.018],[18,0.5453,0.0182],[19,0.5284,0.0169],[20,0.5131,0.0149],[21,0.4982,0.0127],[22,0.4839,0.0142],[23,0.4705,0.0141],[24,0.4546,0.0121],[25,0.4413,0.012],[26,0.4258,0.0101],[27,0.4123,0.0078],[28,0.4044,0.0079],[29,0.4009,0.0087],[30,0.3994,0.0071],[31,0.4033,0.0074],[32,0.412,0.0053],[33,0.4266,0.006],[34,0.4414,0.0034],[35,0.4563,0.0028],[36,0.4701,0.0029],[37,0.4797,0.0026],[38,0.4863,0.0035],[39,0.4906,0.0039]],"3-4":[[0,0.9035,0.007],[1,0.9514,0.0032],[2,0.962,0.0019],[3,0.9606,0.0018],[4,0.9531,0.0021],[5,0.9436,0.0023],[6,0.9361,0.0031],[7,0.9301,0.0037],[8,0.9251,0.0047],[9,0.9221,0.0043],[10,0.9199,0.0043],[11,0.9183,0.0051],[12,0.9172,0.0055],[13,0.9169,0.0056],[14,0.9156,0.0069],[15,0.9155,0.0065],[16,0.9138,0.0061],[17,0.9137,0.0062],[18,0.9133,0.0067],[19,0.9131,0.0062],[20,0.9119,0.0069],[21,0.9117,0.0068],[22,0.9119,0.0066],[23,0.912,0.0064],[24,0.9127,0.006],[25,0.9126,0.0069],[26,0.9139,0.0067],[27,0.9154,0.0067],[28,0.9187,0.007],[29,0.9221,0.0061],[30,0.9271,0.0059],[31,0.932,0.005],[32,0.936,0.0047],[33,0.9383,0.0042],[34,0.9381,0.0037],[35,0.9364,0.0037],[36,0.9337,0.0036],[37,0.9309,0.0036],[38,0.9275,0.0039],[39,0.9248,0.004]]},"joint_delta":{"J_global_f25":[[-0.202,-0.816,0.412],[-0.484,-0.806,-0.162],[-0.448,-1.324,0.428],[-0.62,-1.456,0.216]],"J_exit_f25":[[-1.072,-1.286,-0.858],[-0.94,-1.61,-0.27],[-0.828,-1.441,-0.215],[-1.152,-1.714,-0.59]],"J_routing_f25":[[-0.536,-0.977,-0.095],[-0.24,-0.586,0.106],[-0.166,-0.767,0.435],[-0.112,-0.918,0.694]],"J_global_f50":[[0.04,-0.481,0.561],[0.06,-0.577,0.697],[-0.074,-0.831,0.683],[-0.212,-0.651,0.227]],"J_exit_f50":[[-0.75,-1.102,-0.398],[-0.236,-0.855,0.383],[-0.284,-1.215,0.647],[-0.332,-1.222,0.558]]},"frozen_delta":{"F_global_f25":[[0.29,0.016,0.564],[-0.556,-0.736,-0.376],[-0.476,-0.692,-0.26]]},"grid":[0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95,1.0],"budget_delta":{"J_global_f25":[[-0.276,-0.757,0.205],[-0.344,-0.686,-0.002],[-0.906,-1.431,-0.381],[-0.428,-0.909,0.053],[-0.712,-1.259,-0.165],[-0.54,-1.067,-0.013],[-0.682,-1.364,0.0],[-0.682,-1.491,0.127],[-0.54,-1.42,0.34],[-0.564,-1.359,0.231],[-0.58,-1.467,0.307],[-0.578,-1.449,0.293],[-0.586,-1.45,0.278],[-0.584,-1.443,0.275],[-0.584,-1.443,0.275]],"J_exit_f25":[[-1.044,-1.301,-0.787],[-0.864,-1.281,-0.447],[-0.954,-1.776,-0.132],[-0.946,-1.643,-0.249],[-1.02,-1.551,-0.489],[-1.214,-1.434,-0.994],[-1.318,-1.618,-1.018],[-1.266,-1.971,-0.561],[-1.188,-1.743,-0.633],[-1.13,-1.557,-0.703],[-1.164,-1.636,-0.692],[-1.116,-1.624,-0.608],[-1.12,-1.63,-0.61],[-1.12,-1.63,-0.61],[-1.12,-1.63,-0.61]],"J_routing_f25":[[-0.49,-1.134,0.154],[-0.456,-0.935,0.023],[-0.292,-0.67,0.086],[-0.206,-0.717,0.305],[-0.204,-0.719,0.311],[-0.006,-0.487,0.475],[-0.096,-0.654,0.462],[-0.13,-0.797,0.537],[-0.054,-0.821,0.713],[-0.02,-0.865,0.825],[-0.026,-0.875,0.823],[-0.032,-0.873,0.809],[-0.04,-0.867,0.787],[-0.04,-0.867,0.787],[-0.04,-0.867,0.787]]},"budget_shuffled_abs":[52.66,57.42,61.76,65.01,67.91,70.03,71.6,72.55,73.12,73.41,73.52,73.54,73.55,73.55,73.55],"dose":{"J_global_f50":{"ess":0.9747,"dauc":[-0.097,-0.612,0.419]},"J_global_f25":{"ess":0.9141,"dauc":[-0.572,-1.158,0.013]},"J_exit_f50":{"ess":0.9553,"dauc":[-0.37,-0.891,0.151]},"J_exit_f25":{"ess":0.8569,"dauc":[-1.106,-1.468,-0.743]},"J_routing_f25":{"ess":0.9536,"dauc":[-0.142,-0.651,0.366]}},"arms":{"F_global_f25":{"acc":[[28.77,0.58],[45.3,0.57],[64.44,0.54],[74.34,0.11]],"auc":[57.29,0.3],"ess":[0.926,0.926,0.926,null],"epochs":15},"J_routing_f25":{"acc":[[51.14,0.52],[67.68,0.34],[72.95,0.25],[73.41,0.36]],"auc":[68.74,0.19],"ess":[1.0,0.959,0.918,0.938],"epochs":40},"F0_backbone":{"acc":[[1.01,0.21],[0.95,0.3],[0.98,0.34],[74.33,0.11]],"auc":[10.07,2.89],"ess":[null,null,null,1.0],"epochs":40},"J_exit_f25":{"acc":[[50.6,0.3],[66.98,0.33],[72.29,0.41],[72.37,0.47]],"auc":[67.77,0.25],"ess":[0.854,0.867,0.856,0.85],"epochs":40},"J_global_f50":{"acc":[[51.71,0.57],[67.98,0.4],[73.04,0.48],[73.31,0.36]],"auc":[68.78,0.32],"ess":[0.975,0.975,0.975,0.975],"epochs":40},"J_global_f25":{"acc":[[51.47,0.75],[67.44,0.35],[72.67,0.64],[72.9,0.51]],"auc":[68.31,0.26],"ess":[0.914,0.914,0.914,0.914],"epochs":40},"J_exit_f50":{"acc":[[50.92,0.54],[67.69,0.64],[72.83,0.51],[73.19,0.47]],"auc":[68.51,0.17],"ess":[0.955,0.957,0.954,0.954],"epochs":40},"F_shuffled":{"acc":[[28.48,0.72],[45.86,0.64],[64.92,0.4],[74.34,0.11]],"auc":[57.21,0.36],"ess":[1.0,1.0,1.0,null],"epochs":15},"J_shuffled":{"acc":[[51.67,0.38],[67.92,0.22],[73.11,0.35],[73.52,0.36]],"auc":[68.88,0.27],"ess":[1.0,1.0,1.0,1.0],"epochs":40}},"cum_cost":[0.29,0.539,0.785,1.026]};
+D.frozen_auc = [0.08, -0.10, 0.26];
+const NS = "http://www.w3.org/2000/svg";
+const ARM = {
+  J_exit_f25: { name: "Per-exit (ours)", c: 1 }, J_global_f25: { name: "Global curriculum", c: 2 }, J_routing_f25: { name: "Routing surrogate", c: 3 },
+  J_exit_f50: { name: "Per-exit (ours)", c: 1 }, J_global_f50: { name: "Global curriculum", c: 2 },
+};
+const S = { fig: 1, pairs: new Set(["1-4", "1-2", "2-3", "3-4"]), dose: "25", arms2: new Set(["exit", "global", "routing"]), arms3: new Set(["exit", "global", "routing"]), ci3: true };
+
+function el(tag, attrs, parent, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) if (attrs[k] != null) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function scale(d0, d1, r0, r1) { const f = v => r0 + (v - d0) / (d1 - d0) * (r1 - r0); f.inv = p => d0 + (p - r0) / (r1 - r0) * (d1 - d0); return f; }
+function fmt(v, n = 2, sign = true) { const s = v.toFixed(n).replace("-", "−"); return sign && v > 0 ? "+" + s : s; }
+function visible(host) { return host && host.offsetParent !== null && host.clientWidth > 0; }
+function frame(host, H, M) {
+  host.innerHTML = "";
+  const W = Math.max(280, Math.floor(host.clientWidth));
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: W, height: H }, host);
+  const tip = document.createElement("div"); tip.className = "tip"; tip.hidden = true; host.appendChild(tip);
+  return { svg, W, H, M, iw: W - M.l - M.r, ih: H - M.t - M.b, tip };
+}
+function showTip(f, x, y, html) {
+  f.tip.innerHTML = html; f.tip.hidden = false;
+  const tw = f.tip.offsetWidth, th = f.tip.offsetHeight;
+  let left = x + 14; if (left + tw > f.W) left = x - tw - 14; if (left < 0) left = 2;
+  let top = Math.max(0, Math.min(y - th / 2, f.H - th));
+  f.tip.style.left = left + "px"; f.tip.style.top = top + "px";
+}
+function yAxis(f, sy, ticks, tf, title) {
+  for (const t of ticks) {
+    el("line", { x1: f.M.l, x2: f.W - f.M.r, y1: sy(t), y2: sy(t), class: t === 0 ? "zero" : "grid" }, f.svg);
+    el("text", { x: f.M.l - 8, y: sy(t) + 4, "text-anchor": "end" }, f.svg, tf(t));
+  }
+  if (title) el("text", { x: 12, y: f.M.t + f.ih / 2, transform: `rotate(-90 12 ${f.M.t + f.ih / 2})`, "text-anchor": "middle", class: "ttl" }, f.svg, title);
+}
+function xAxis(f, sx, ticks, tf, title) {
+  for (const t of ticks) el("text", { x: sx(t), y: f.H - f.M.b + 18, "text-anchor": "middle" }, f.svg, tf(t));
+  if (title) el("text", { x: f.M.l + f.iw / 2, y: f.H - 6, "text-anchor": "middle", class: "ttl" }, f.svg, title);
+}
+function spread(items, gap, hi) {
+  items.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < items.length; i++) if (items[i].y - items[i - 1].y < gap) items[i].y = items[i - 1].y + gap;
+  const over = items.length ? items[items.length - 1].y - hi : 0;
+  if (over > 0) items.forEach(it => it.y -= over);
+  return items;
+}
+function hover(f, hit, cross, onX) {
+  const move = ev => { const r = f.svg.getBoundingClientRect(); onX((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left); };
+  hit.addEventListener("mousemove", move); hit.addEventListener("touchstart", move, { passive: true });
+  hit.addEventListener("mouseleave", () => { f.tip.hidden = true; if (cross) cross.setAttribute("visibility", "hidden"); });
+}
+function chipRow(id, items, set, redraw) {
+  const host = document.getElementById(id);
+  host.innerHTML = items.map(([k, label, cls]) => `<button class="chip" data-k="${k}" aria-pressed="${set.has(k)}"><i class="sw ${cls}"></i>${label}</button>`).join("");
+  host.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+    const k = b.dataset.k;
+    if (set.has(k)) { if (set.size > 1) set.delete(k); } else set.add(k);
+    host.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", set.has(x.dataset.k)));
+    redraw();
+  }));
+}
+
+/* ---------- Figure 1 ---------- */
+const PAIRS = [["1-4", "exit 1 vs 4", 1], ["1-2", "exit 1 vs 2", 2], ["2-3", "exit 2 vs 3", 3], ["3-4", "exit 3 vs 4", 4]];
+function fig1() {
+  const host = document.getElementById("ch1"); if (!visible(host)) return;
+  const narrow = host.clientWidth < 520;
+  const f = frame(host, 320, { l: 48, r: narrow ? 16 : 92, t: 14, b: 42 });
+  const sx = scale(0, 39, f.M.l, f.M.l + f.iw), sy = scale(-0.4, 1.0, f.M.t + f.ih, f.M.t);
+  el("rect", { x: sx(10), y: f.M.t, width: sx(30) - sx(10), height: f.ih, class: "win" }, f.svg);
+  el("text", { x: sx(20), y: f.M.t + 14, "text-anchor": "middle" }, f.svg, "H0 window · epochs 10–30");
+  yAxis(f, sy, [-0.4, -0.2, 0, 0.2, 0.4, 0.6, 0.8, 1.0], t => t.toFixed(1).replace("-", "−"), "Spearman ρ");
+  xAxis(f, sx, [0, 5, 10, 15, 20, 25, 30, 35, 39], t => t, "epoch (0-based)");
+  el("line", { x1: f.M.l, x2: f.W - f.M.r, y1: sy(0.2), y2: sy(0.2), class: "ref2" }, f.svg);
+  el("line", { x1: f.M.l, x2: f.W - f.M.r, y1: sy(0.5), y2: sy(0.5), class: "ref" }, f.svg);
+  el("text", { x: sx(39) - 2, y: sy(0.2) - 5, "text-anchor": "end" }, f.svg, "pass ≤ 0.20");
+  el("text", { x: sx(39) - 2, y: sy(0.5) - 5, "text-anchor": "end" }, f.svg, "kill ≥ 0.50");
+  const ends = [];
+  for (const [key, label, c] of PAIRS) {
+    if (!S.pairs.has(key)) continue;
+    const pts = D.spearman[key];
+    const up = pts.map(p => `${sx(p[0])},${sy(p[1] + p[2])}`), dn = pts.slice().reverse().map(p => `${sx(p[0])},${sy(p[1] - p[2])}`);
+    el("polygon", { points: up.concat(dn).join(" "), class: `f${c}`, opacity: 0.16 }, f.svg);
+    el("polyline", { points: pts.map(p => `${sx(p[0])},${sy(p[1])}`).join(" "), fill: "none", class: `c${c}`, "stroke-width": key === "1-4" ? 2.6 : 2, "stroke-linejoin": "round" }, f.svg);
+    ends.push({ y: sy(pts[pts.length - 1][1]), label });
+  }
+  if (!narrow) spread(ends, 14, f.M.t + f.ih).forEach(e => el("text", { x: f.W - f.M.r + 8, y: e.y + 4, class: "lab" }, f.svg, e.label));
+  if (S.pairs.has("1-4")) {
+    const h0 = D.spearman["1-4"].filter(p => p[0] >= 10 && p[0] <= 30).reduce((s, p) => s + p[1], 0) / 21;
+    el("line", { x1: sx(10), x2: sx(30), y1: sy(h0), y2: sy(h0), class: "c1", "stroke-width": 2, "stroke-dasharray": "6 3" }, f.svg);
+    el("circle", { cx: sx(10), cy: sy(h0), r: 4, class: "f1" }, f.svg);
+    el("circle", { cx: sx(30), cy: sy(h0), r: 4, class: "f1" }, f.svg);
+    el("text", { x: sx(10) + 6, y: sy(h0) + 16, class: "lab" }, f.svg, `H0: mean ρ = ${fmt(h0, 2, false)}`);
+  }
+  const cross = el("line", { y1: f.M.t, y2: f.M.t + f.ih, class: "cross", visibility: "hidden" }, f.svg);
+  const hit = el("rect", { x: f.M.l, y: f.M.t, width: f.iw, height: f.ih, class: "hit" }, f.svg);
+  hover(f, hit, cross, px => {
+    const ep = Math.max(0, Math.min(39, Math.round(sx.inv(px))));
+    cross.setAttribute("x1", sx(ep)); cross.setAttribute("x2", sx(ep)); cross.setAttribute("visibility", "visible");
+    const rows = PAIRS.filter(p => S.pairs.has(p[0])).map(([k, l, c]) => { const p = D.spearman[k][ep]; return `<div class="tr"><span><i class="sw line bg${c}" style="margin-right:6px;vertical-align:middle"></i>${l}</span><span>${fmt(p[1], 3, false)} ± ${p[2].toFixed(3)}</span></div>`; }).join("");
+    showTip(f, sx(ep), f.M.t + f.ih / 2, `<div class="th">Epoch ${ep}${ep >= 10 && ep <= 30 ? " · H0 window" : ""}</div>${rows}`);
+  });
+}
+
+/* ---------- Figure 2 ---------- */
+function bars(hostId, groups, series, H) {
+  const host = document.getElementById(hostId); if (!visible(host)) return;
+  const f = frame(host, H, { l: 46, r: 8, t: 10, b: 36 });
+  const sy = scale(-1.8, 0.8, f.M.t + f.ih, f.M.t);
+  el("rect", { x: f.M.l, y: sy(0.3), width: f.iw, height: sy(-0.3) - sy(0.3), class: "mez" }, f.svg);
+  yAxis(f, sy, [-1.5, -1.0, -0.5, 0, 0.5], t => fmt(t, 1), "Δ vs baseline (pt)");
+  if (!series.length) return;
+  const gw = f.iw / groups.length, bw = Math.min(26, (gw - 16) / series.length - 4);
+  groups.forEach((g, gi) => {
+    const cx = f.M.l + gw * gi + gw / 2;
+    el("text", { x: cx, y: f.H - f.M.b + 18, "text-anchor": "middle" }, f.svg, g);
+    series.forEach((s, si) => {
+      const [m, lo, hi] = s.vals[gi];
+      const x = cx + (si - (series.length - 1) / 2) * (bw + 4) - bw / 2, mid = x + bw / 2, y0 = sy(0), y1 = sy(m);
+      el("rect", { x, y: Math.min(y0, y1), width: bw, height: Math.max(1, Math.abs(y1 - y0)), rx: 3, class: `f${s.c}` }, f.svg);
+      for (const [a, b] of [[[mid, sy(lo)], [mid, sy(hi)]], [[mid - 4, sy(lo)], [mid + 4, sy(lo)]], [[mid - 4, sy(hi)], [mid + 4, sy(hi)]]])
+        el("line", { x1: a[0], y1: a[1], x2: b[0], y2: b[1], class: "whisk" }, f.svg);
+      const h = el("rect", { x: x - 2, y: f.M.t, width: bw + 4, height: f.ih, class: "hit" }, f.svg);
+      const show = () => showTip(f, mid, Math.min(y0, y1), `<div class="th">${s.name} · ${g}</div><div class="tr"><span>Δ vs ${s.base}</span><span>${fmt(m)} pt</span></div><div class="tr"><span>95% CI</span><span>${fmt(lo)} to ${fmt(hi)}</span></div>`);
+      h.addEventListener("mouseenter", show); h.addEventListener("touchstart", show, { passive: true });
+      h.addEventListener("mouseleave", () => { f.tip.hidden = true; });
+    });
+  });
+}
+function fig2() {
+  const d = S.dose;
+  const pick = { exit: `J_exit_f${d}`, global: `J_global_f${d}`, routing: `J_routing_f${d}` };
+  const series = ["exit", "global", "routing"].filter(k => S.arms2.has(k) && D.joint_delta[pick[k]])
+    .map(k => ({ name: `${ARM[pick[k]].name}, φ=0.${d}`, c: ARM[pick[k]].c, base: "J_shuffled", vals: D.joint_delta[pick[k]] }));
+  bars("ch2a", ["exit 1", "exit 2", "exit 3", "exit 4"], series, 300);
+  const frozenOn = d === "25" && S.arms2.has("global");
+  bars("ch2b", ["exit 1", "exit 2", "exit 3"], frozenOn ? [{ name: "Global curriculum, frozen", c: 2, base: "F_shuffled", vals: D.frozen_delta.F_global_f25 }] : [], 300);
+  document.getElementById("p2b").textContent = d === "25" ? "Frozen backbone · 0 = F_shuffled" : "Frozen backbone · run at φ = 0.25 only";
+  document.getElementById("take2").innerHTML = d === "25"
+    ? "<b>Ours lowers all four exits by 0.8–1.2 pt, and every confidence interval excludes zero.</b> The global curriculum lowers every exit a little (0.2–0.6 pt): a uniform loss, not v2's trade-off."
+    : "<b>At the weaker dose the losses shrink, but nothing turns into a gain.</b> Ours is 0.2–0.8 pt below baseline (clearly so at exit 1). The global curriculum is within ±0.2 pt, a tie. The routing surrogate was run only at φ = 0.25.";
+}
+
+/* ---------- Figure 3 ---------- */
+function fig3() {
+  const host = document.getElementById("ch3"); if (!visible(host)) return;
+  const narrow = host.clientWidth < 520;
+  const f = frame(host, 310, { l: 48, r: narrow ? 16 : 140, t: 14, b: 42 });
+  const sx = scale(0.30, 1.00, f.M.l, f.M.l + f.iw), sy = scale(-2.0, 0.8, f.M.t + f.ih, f.M.t);
+  el("rect", { x: f.M.l, y: sy(0.3), width: f.iw, height: sy(-0.3) - sy(0.3), class: "mez" }, f.svg);
+  yAxis(f, sy, [-2, -1.5, -1, -0.5, 0, 0.5], t => fmt(t, 1), "Δ vs baseline (pt)");
+  xAxis(f, sx, [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0], t => t.toFixed(1), "compute budget (fraction of one full ResNet-18 pass)");
+  el("line", { x1: f.M.l, x2: f.W - f.M.r, y1: sy(0), y2: sy(0), class: "cb", "stroke-width": 2 }, f.svg);
+  const g = D.grid, key = { exit: "J_exit_f25", global: "J_global_f25", routing: "J_routing_f25" };
+  if (S.ci3 && S.arms3.has("exit")) {
+    const ex = D.budget_delta.J_exit_f25;
+    const up = g.map((c, i) => `${sx(c)},${sy(ex[i][2])}`), dn = g.map((c, i) => `${sx(c)},${sy(ex[i][1])}`).reverse();
+    el("polygon", { points: up.concat(dn).join(" "), class: "f1", opacity: 0.14 }, f.svg);
+  }
+  const ends = [{ y: sy(0), label: "Shuffled baseline" }];
+  for (const k of ["routing", "global", "exit"]) {
+    if (!S.arms3.has(k)) continue;
+    const a = key[k], v = D.budget_delta[a];
+    el("polyline", { points: g.map((c, i) => `${sx(c)},${sy(v[i][0])}`).join(" "), fill: "none", class: `c${ARM[a].c}`, "stroke-width": k === "exit" ? 2.6 : 2, "stroke-linejoin": "round" }, f.svg);
+    g.forEach((c, i) => el("circle", { cx: sx(c), cy: sy(v[i][0]), r: 2.6, class: `f${ARM[a].c}` }, f.svg));
+    ends.push({ y: sy(v[v.length - 1][0]), label: ARM[a].name });
+  }
+  if (!narrow) spread(ends, 15, f.M.t + f.ih).forEach(e => el("text", { x: f.W - f.M.r + 8, y: e.y + 4, class: "lab" }, f.svg, e.label));
+  const cross = el("line", { y1: f.M.t, y2: f.M.t + f.ih, class: "cross", visibility: "hidden" }, f.svg);
+  const hit = el("rect", { x: f.M.l - 6, y: f.M.t, width: f.iw + 12, height: f.ih, class: "hit" }, f.svg);
+  hover(f, hit, cross, px => {
+    let i = Math.max(0, Math.min(g.length - 1, Math.round((sx.inv(px) - 0.30) / 0.05)));
+    cross.setAttribute("x1", sx(g[i])); cross.setAttribute("x2", sx(g[i])); cross.setAttribute("visibility", "visible");
+    const rows = ["exit", "global", "routing"].filter(k => S.arms3.has(k)).map(k => { const a = key[k]; return `<div class="tr"><span><i class="sw line bg${ARM[a].c}" style="margin-right:6px;vertical-align:middle"></i>${ARM[a].name}</span><span>${fmt(D.budget_delta[a][i][0])}</span></div>`; }).join("");
+    showTip(f, sx(g[i]), f.M.t + f.ih / 2, `<div class="th">Budget ≤ ${g[i].toFixed(2)}</div><div class="tr"><span>Baseline accuracy</span><span>${D.budget_shuffled_abs[i].toFixed(2)}%</span></div>${rows}`);
+  });
+}
+
+/* ---------- Figure 4 ---------- */
+function fig4() {
+  const host = document.getElementById("ch4"); if (!visible(host)) return;
+  const f = frame(host, 320, { l: 48, r: 20, t: 14, b: 42 });
+  const sx = scale(0.84, 1.008, f.M.l, f.M.l + f.iw), sy = scale(-1.6, 0.6, f.M.t + f.ih, f.M.t);
+  yAxis(f, sy, [-1.5, -1.0, -0.5, 0, 0.5], t => fmt(t, 1), "Δ anytime AUC (pt)");
+  xAxis(f, sx, [0.85, 0.88, 0.91, 0.94, 0.97, 1.0], t => t.toFixed(2), "weight ESS per batch (1.0 = uniform)");
+  el("line", { x1: f.M.l, x2: f.W - f.M.r, y1: sy(0), y2: sy(0), class: "cb", "stroke-width": 1.5, "stroke-dasharray": "5 4" }, f.svg);
+  const narrow = f.iw < 420;
+  const short = { J_exit_f25: "ours, φ=.25", J_exit_f50: "ours, φ=.5", J_global_f25: "global φ=.25", J_global_f50: "global φ=.5", J_routing_f25: "routing φ=.25" };
+  const pts = Object.entries(D.dose).map(([a, d]) => ({ a, ess: d.ess, m: d.dauc[0], lo: d.dauc[1], hi: d.dauc[2], c: ARM[a].c, hollow: a.endsWith("f50") }));
+  for (const p of pts) {
+    const x = sx(p.ess);
+    el("line", { x1: x, x2: x, y1: sy(p.lo), y2: sy(p.hi), class: `c${p.c}`, "stroke-width": 1.5, opacity: 0.6 }, f.svg);
+    el("circle", { cx: x, cy: sy(p.m), r: 6.5, class: p.hollow ? `c${p.c}` : `f${p.c}`, style: p.hollow ? "fill: var(--surface); stroke-width: 2.2" : "stroke: var(--surface); stroke-width: 1.5" }, f.svg);
+    if (!narrow) { const left = p.ess > 0.95; el("text", { x: x + (left ? -11 : 11), y: sy(p.m) + 4, "text-anchor": left ? "end" : "start", class: "lab" }, f.svg, short[p.a]); }
+  }
+  el("rect", { x: sx(1.0) - 6, y: sy(0) - 6, width: 12, height: 12, transform: `rotate(45 ${sx(1.0)} ${sy(0)})`, class: "fb" }, f.svg);
+  el("text", { x: sx(1.0) - 12, y: sy(0) - 10, "text-anchor": "end", class: "lab" }, f.svg, "shuffled baseline");
+  for (const p of pts) {
+    const x = sx(p.ess), h = el("circle", { cx: x, cy: sy(p.m), r: 14, class: "hit" }, f.svg);
+    const show = () => showTip(f, x, sy(p.m), `<div class="th">${ARM[p.a].name}, φ=${p.hollow ? "0.5" : "0.25"}</div><div class="tr"><span>Weight ESS</span><span>${p.ess.toFixed(3)}</span></div><div class="tr"><span>Δ AUC vs baseline</span><span>${fmt(p.m)} pt</span></div><div class="tr"><span>95% CI</span><span>${fmt(p.lo)} to ${fmt(p.hi)}</span></div>`);
+    h.addEventListener("mouseenter", show); h.addEventListener("touchstart", show, { passive: true });
+    h.addEventListener("mouseleave", () => { f.tip.hidden = true; });
+  }
+}
+
+/* ---------- Overview: forest + rules ---------- */
+function forest() {
+  const rows = [
+    ["J_global_f50", "Global curriculum", "joint · φ 0.5", 2, true, "J_shuffled"], ["J_routing_f25", "Routing surrogate", "joint · φ 0.25", 3, false, "J_shuffled"],
+    ["J_exit_f50", "Per-exit (ours)", "joint · φ 0.5", 1, true, "J_shuffled"], ["J_global_f25", "Global curriculum", "joint · φ 0.25", 2, false, "J_shuffled"],
+    ["J_exit_f25", "Per-exit (ours)", "joint · φ 0.25 · primary", 1, false, "J_shuffled"], ["F_global_f25", "Global curriculum", "frozen backbone · φ 0.25", 2, false, "F_shuffled"],
+  ];
+  const lo = -1.6, hi = 0.8, pct = v => ((v - lo) / (hi - lo) * 100).toFixed(2) + "%";
+  const axis = [-1.5, -1.0, -0.5, 0, 0.5].map(t => `<span style="left:${pct(t)}">${t === 0 ? "0 = baseline" : fmt(t, 1)}</span>`).join("");
+  let h = `<div class="hd">Curriculum</div><div class="hd ax">${axis}</div><div class="hd">Δ AUC vs baseline</div>`;
+  for (const [a, name, sub, c, hollow, base] of rows) {
+    const [m, l, u] = a === "F_global_f25" ? D.frozen_auc : D.dose[a].dauc;
+    const read = u < 0 ? "worse" : (l > 0 && m >= 0.3 ? "better" : "tie");
+    h += `<div class="cell nm"><b>${name}</b><small>${sub} · vs ${base}</small></div>
+      <div class="cell trk"><div class="track"><div class="mz" style="left:${pct(-0.3)};width:calc(${pct(0.3)} - ${pct(-0.3)})"></div><div class="z" style="left:${pct(0)}"></div>
+      <div class="ci bg${c}" style="left:${pct(l)};width:calc(${pct(u)} - ${pct(l)})"></div><div class="pt bg${c} ${hollow ? "hollow bc" + c : ""}" style="left:${pct(m)}"></div></div></div>
+      <div class="cell val"><b>${fmt(m)}</b> [${fmt(l)}, ${fmt(u)}] · ${read}</div>`;
+  }
+  document.getElementById("forest").innerHTML = h;
+}
+const RULES = [
+  ["S1", "Shuffled baseline is sane", "final exit 73.5%, rising exit 1→4", "pass", null],
+  ["S2", "Backbone-only model is sane", "final exit 74.3%", "pass", null],
+  ["H0", "Exit 1 and exit 4 frontiers diverge", "ρ = −0.11 (needs ≤ 0.20)", "pass", 1],
+  ["H1a", "Global curriculum lowers some exit (joint)", "all −0.2 to −0.6 pt; none significant (closest p = 0.056)", "fail", 2],
+  ["H1b", "Global curriculum harmless (frozen)", "no exit crossed the bar; exit 3 missed by 0.002 pt", "pass", 2],
+  ["H2a", "Ours improves accuracy vs compute", "AUC −1.11 vs shuffled, −0.53 vs global", "fail", 3],
+  ["H2b", "Ours beats routing weighting", "−0.96 pt vs routing surrogate", "fail", 3],
+  ["H3", "Ours costs no exit", "every exit −0.8 to −1.2 pt", "fail", 2],
+  ["H4", "Stronger dose does more", "it did more harm, for both curricula", "neu", 4],
+];
+function rules() {
+  document.getElementById("rules").innerHTML = RULES.map(([id, q, m, v, fig]) =>
+    `<div class="rule"><span class="id">${id}</span><span class="t">${q}<small>${m}</small></span><span class="pill ${v}">${v === "neu" ? "REPORT" : v.toUpperCase()}</span>${fig ? `<button class="link" data-goto="${fig}">Figure ${fig} →</button>` : "<span></span>"}</div>`).join("");
+}
+function table() {
+  const groups = [["Joint training · 40 epochs", ["J_shuffled", "J_exit_f25", "J_exit_f50", "J_global_f25", "J_global_f50", "J_routing_f25"]], ["Frozen backbone", ["F0_backbone", "F_shuffled", "F_global_f25"]]];
+  let h = "<thead><tr><th>Arm</th><th>Exit 1</th><th>Exit 2</th><th>Exit 3</th><th>Exit 4</th><th>Anytime AUC</th><th>Weight ESS</th></tr></thead><tbody>";
+  for (const [g, arms] of groups) {
+    h += `<tr class="grp"><td colspan="7">${g}</td></tr>`;
+    for (const a of arms) {
+      const t = D.arms[a], ess = t.ess.filter(v => v != null);
+      h += `<tr><td>${a}</td>${t.acc.map(([m, s]) => `<td>${m.toFixed(2)} ± ${s.toFixed(2)}</td>`).join("")}<td>${t.auc[0].toFixed(2)} ± ${t.auc[1].toFixed(2)}</td><td>${ess.length ? (ess.reduce((s, v) => s + v, 0) / ess.length).toFixed(3) : "—"}</td></tr>`;
+    }
+  }
+  document.getElementById("armtable").innerHTML = h + "</tbody>";
+}
+
+/* ---------- Navigation ---------- */
+const TABS = ["overview", "evidence", "claims", "hardware", "method"];
+function showTab(name) {
+  if (!TABS.includes(name)) name = "overview";
+  TABS.forEach(t => { document.getElementById("v-" + t).hidden = t !== name; });
+  document.querySelectorAll("nav.tabs a").forEach(a => a.toggleAttribute("aria-current", false) || (a.dataset.tab === name && a.setAttribute("aria-current", "page")));
+  drawVisible();
+}
+function showFig(n) {
+  S.fig = n;
+  document.querySelectorAll("figure.fig").forEach(f => { f.hidden = +f.dataset.fig !== n; });
+  document.querySelectorAll(".step").forEach(b => b.setAttribute("aria-pressed", +b.dataset.fig === n));
+  document.getElementById("prev").disabled = n === 1; document.getElementById("next").disabled = n === 4;
+  drawVisible();
+}
+function goto(n) {
+  showFig(n);
+  if (location.hash !== "#evidence") location.hash = "evidence"; else showTab("evidence");
+  window.scrollTo({ top: 0 });
+}
+function drawVisible() { fig1(); fig2(); fig3(); fig4(); }
+
+document.addEventListener("click", e => { const g = e.target.closest("[data-goto]"); if (g) { e.preventDefault(); goto(+g.dataset.goto); } });
+document.querySelectorAll(".step").forEach(b => b.addEventListener("click", () => showFig(+b.dataset.fig)));
+document.getElementById("prev").addEventListener("click", () => showFig(Math.max(1, S.fig - 1)));
+document.getElementById("next").addEventListener("click", () => showFig(Math.min(4, S.fig + 1)));
+document.querySelectorAll("#dose2 button").forEach(b => b.addEventListener("click", () => {
+  S.dose = b.dataset.v; document.querySelectorAll("#dose2 button").forEach(x => x.setAttribute("aria-pressed", x === b)); fig2();
+}));
+document.getElementById("ci3").addEventListener("click", e => { S.ci3 = !S.ci3; e.currentTarget.setAttribute("aria-pressed", S.ci3); fig3(); });
+document.querySelectorAll("#cf .chip").forEach(b => b.addEventListener("click", () => {
+  const v = b.dataset.f;
+  document.querySelectorAll("#cf .chip").forEach(x => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll(".claim").forEach(c => { c.hidden = v !== "all" && !c.classList.contains(v); });
+}));
+chipRow("c1", PAIRS.map(([k, l, c]) => [k, l, `line bg${c}`]), S.pairs, fig1);
+chipRow("c2", [["exit", "Per-exit (ours)", "bg1"], ["global", "Global", "bg2"], ["routing", "Routing", "bg3"]], S.arms2, fig2);
+chipRow("c3", [["exit", "Per-exit (ours)", "line bg1"], ["global", "Global", "line bg2"], ["routing", "Routing", "line bg3"]], S.arms3, fig3);
+
+forest(); rules(); table();
+window.addEventListener("hashchange", () => showTab(location.hash.slice(1)));
+showTab(location.hash.slice(1)); showFig(1);
+let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(drawVisible, 120); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawVisible);
+</script>

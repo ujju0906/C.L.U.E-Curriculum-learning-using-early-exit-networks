@@ -1,0 +1,2 @@
+J_exit_f25 0 configs/generated/timing/mp2_copy0.yaml results/timing/mp2/copy0
+J_exit_f25 0 configs/generated/timing/mp2_copy1.yaml results/timing/mp2/copy1

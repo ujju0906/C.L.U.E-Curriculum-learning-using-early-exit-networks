@@ -1,0 +1,31 @@
+# v3 frontier-conflict Gate 0 sweep (brief sections 3.4, 4, 6.1). Expanded by scripts/make_sweep.py.
+name: frontier_v3
+results_root: results/frontier_v3
+data_root: /workspace/data
+split_path: data/splits/cifar100_split_v3.npz
+seeds: [0, 1, 2, 3, 4]
+
+common:
+  lr: 0.1
+  momentum: 0.9
+  nesterov: true
+  weight_decay: 0.0005
+  batch_size: 128
+  ckpt_every: 5
+  num_workers: 0   # GPU-resident data pipeline, no loader workers (NOTES.md DEVIATION D3)
+
+epochs:
+  joint: 40
+  backbone: 40
+  frozen: 15
+
+arms:
+  - {name: F0_backbone,   regime: backbone, score: none,    phi: null}
+  - {name: J_shuffled,    regime: joint,    score: none,    phi: null}
+  - {name: J_global_f50,  regime: joint,    score: global,  phi: 0.5}
+  - {name: J_global_f25,  regime: joint,    score: global,  phi: 0.25}
+  - {name: J_exit_f50,    regime: joint,    score: exit,    phi: 0.5}
+  - {name: J_exit_f25,    regime: joint,    score: exit,    phi: 0.25}
+  - {name: J_routing_f25, regime: joint,    score: routing, phi: 0.25}
+  - {name: F_shuffled,    regime: frozen,   score: none,    phi: null}
+  - {name: F_global_f25,  regime: frozen,   score: global,  phi: 0.25}

@@ -1,0 +1,5 @@
+# torch / torchvision / numpy / pyyaml: use the Vast.ai template's preinstalled versions (do not reinstall torch)
+scipy
+pandas
+matplotlib
+pytest

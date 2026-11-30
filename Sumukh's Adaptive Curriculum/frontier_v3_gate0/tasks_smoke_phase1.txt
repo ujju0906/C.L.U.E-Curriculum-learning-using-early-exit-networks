@@ -1,0 +1,7 @@
+F0_backbone 0 configs/generated/smoke/F0_backbone_s0.yaml results/smoke/F0_backbone/s0
+J_shuffled 0 configs/generated/smoke/J_shuffled_s0.yaml results/smoke/J_shuffled/s0
+J_global_f50 0 configs/generated/smoke/J_global_f50_s0.yaml results/smoke/J_global_f50/s0
+J_global_f25 0 configs/generated/smoke/J_global_f25_s0.yaml results/smoke/J_global_f25/s0
+J_exit_f50 0 configs/generated/smoke/J_exit_f50_s0.yaml results/smoke/J_exit_f50/s0
+J_exit_f25 0 configs/generated/smoke/J_exit_f25_s0.yaml results/smoke/J_exit_f25/s0
+J_routing_f25 0 configs/generated/smoke/J_routing_f25_s0.yaml results/smoke/J_routing_f25/s0

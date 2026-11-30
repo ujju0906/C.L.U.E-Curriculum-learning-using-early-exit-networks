@@ -1,0 +1,19 @@
+{
+ "arm": "J_global_f25",
+ "batch_size": 128,
+ "ckpt_every": 5,
+ "data_root": "/workspace/data",
+ "epochs": 40,
+ "lr": 0.1,
+ "momentum": 0.9,
+ "nesterov": true,
+ "num_workers": 0,
+ "out_dir": "results/frontier_v3/J_global_f25/s0",
+ "phi": 0.25,
+ "regime": "joint",
+ "score": "global",
+ "seed": 0,
+ "split_path": "data/splits/cifar100_split_v3.npz",
+ "train_subset": null,
+ "weight_decay": 0.0005
+}

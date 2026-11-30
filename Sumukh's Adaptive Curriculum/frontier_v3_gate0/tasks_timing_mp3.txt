@@ -1,0 +1,3 @@
+J_exit_f25 0 configs/generated/timing/mp3_copy0.yaml results/timing/mp3/copy0
+J_exit_f25 0 configs/generated/timing/mp3_copy1.yaml results/timing/mp3/copy1
+J_exit_f25 0 configs/generated/timing/mp3_copy2.yaml results/timing/mp3/copy2
